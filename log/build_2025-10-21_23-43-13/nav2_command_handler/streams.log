@@ -1,0 +1,71 @@
+[0.007s] Invoking command in '/home/rm/fzsd2025_V2/build/nav2_command_handler': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_sentry_nav/nav2_command_handler -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/nav2_command_handler
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.137s] -- The CXX compiler identification is GNU 11.4.0
+[0.146s] -- Detecting C compiler ABI info
+[0.225s] -- Detecting C compiler ABI info - done
+[0.236s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.236s] -- Detecting C compile features
+[0.237s] -- Detecting C compile features - done
+[0.241s] -- Detecting CXX compiler ABI info
+[0.335s] -- Detecting CXX compiler ABI info - done
+[0.345s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.345s] -- Detecting CXX compile features
+[0.346s] -- Detecting CXX compile features - done
+[0.348s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.534s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.620s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.650s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.704s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.709s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.720s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.735s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.755s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.812s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.814s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.990s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.057s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.144s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.165s] -- Looking for pthread.h
+[1.349s] -- Looking for pthread.h - found
+[1.350s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.526s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.527s] -- Found Threads: TRUE  
+[1.609s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.633s] -- Found nav2_msgs: 1.1.18 (/opt/ros/humble/share/nav2_msgs/cmake)
+[1.757s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.933s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.933s] -- Configured cppcheck include dirs: 
+[1.933s] -- Configured cppcheck exclude dirs and/or files: 
+[1.934s] -- Added test 'lint_cmake' to check CMake code style
+[1.935s] -- Added test 'uncrustify' to check C / C++ code style
+[1.935s] -- Configured uncrustify additional arguments: 
+[1.940s] -- Added test 'xmllint' to check XML markup files
+[1.941s] -- Configuring done
+[1.965s] -- Generating done
+[1.975s] -- Build files have been written to: /home/rm/fzsd2025_V2/build/nav2_command_handler
+[1.997s] Invoked command in '/home/rm/fzsd2025_V2/build/nav2_command_handler' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_sentry_nav/nav2_command_handler -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/nav2_command_handler
+[1.999s] Invoking command in '/home/rm/fzsd2025_V2/build/nav2_command_handler': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/nav2_command_handler -- -j16 -l16
+[2.143s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_command_handler_node.dir/src/nav2_command_handler_node.cpp.o[0m
+[11.803s] [100%] [32m[1mLinking CXX executable nav2_command_handler_node[0m
+[11.968s] [100%] Built target nav2_command_handler_node
+[11.980s] Invoked command in '/home/rm/fzsd2025_V2/build/nav2_command_handler' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/nav2_command_handler -- -j16 -l16
+[11.981s] Invoking command in '/home/rm/fzsd2025_V2/build/nav2_command_handler': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/nav2_command_handler
+[11.989s] -- Install configuration: "Release"
+[11.990s] -- Execute custom install script
+[11.990s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/lib/nav2_command_handler/nav2_command_handler_node
+[12.000s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/ament_index/resource_index/package_run_dependencies/nav2_command_handler
+[12.009s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/ament_index/resource_index/parent_prefix_path/nav2_command_handler
+[12.018s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/environment/ament_prefix_path.sh
+[12.028s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/environment/ament_prefix_path.dsv
+[12.037s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/environment/path.sh
+[12.047s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/environment/path.dsv
+[12.056s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/local_setup.bash
+[12.065s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/local_setup.sh
+[12.074s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/local_setup.zsh
+[12.083s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/local_setup.dsv
+[12.092s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/package.dsv
+[12.101s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/ament_index/resource_index/packages/nav2_command_handler
+[12.111s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/cmake/nav2_command_handlerConfig.cmake
+[12.120s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/cmake/nav2_command_handlerConfig-version.cmake
+[12.129s] -- Symlinking: /home/rm/fzsd2025_V2/install/nav2_command_handler/share/nav2_command_handler/package.xml
+[12.139s] Invoked command in '/home/rm/fzsd2025_V2/build/nav2_command_handler' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/nav2_command_handler

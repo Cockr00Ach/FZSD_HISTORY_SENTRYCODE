@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-ba1036fec0a738b97db2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "fzsd_rm_interfaces__py",
+					"jsonFile" : "directory-fzsd_rm_interfaces__py-Release-31fcf791b07b8c774ddd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rm/fzsd2025_V2/build/fzsd_rm_interfaces/fzsd_rm_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "fzsd_rm_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_fzsd_rm_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_fzsd_rm_interfaces_egg-Release-ef4aa4b5ab8354604191.json",
+					"name" : "ament_cmake_python_build_fzsd_rm_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_fzsd_rm_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_fzsd_rm_interfaces-Release-e92602f07c067f5b33a6.json",
+					"name" : "ament_cmake_python_symlink_fzsd_rm_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces-Release-ed15453ae3919d5501bb.json",
+					"name" : "fzsd_rm_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__cpp-Release-bb3e5f09152047c76dce.json",
+					"name" : "fzsd_rm_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "fzsd_rm_interfaces__py::@8283a8bd3d97f7015e7e",
+					"jsonFile" : "target-fzsd_rm_interfaces__py-Release-61f7d9899656c492e07a.json",
+					"name" : "fzsd_rm_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_generator_c-Release-53ded7d836188159414d.json",
+					"name" : "fzsd_rm_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_generator_py-Release-40b337cb28a1988e41a8.json",
+					"name" : "fzsd_rm_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_c-Release-24c95888360e88634029.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_c__pyext-Release-1587d1b2f4a72a4493a0.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_cpp-Release-265b1534b552a89a94c8.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c-Release-f96707e3783997ca3471.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c__pyext-Release-1b4ca46d9afee32714d3.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp-Release-94d9d3e1a4561807f08b.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_introspection_c-Release-0bf96f202d010083dd8f.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_introspection_c__pyext-Release-3f9febd19e37d215e158.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp-Release-f67d61ba9921db38164b.json",
+					"name" : "fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fzsd_rm_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fzsd_rm_interfaces_uninstall-Release-a88568860db24affef17.json",
+					"name" : "fzsd_rm_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-391764f3bd39cfd8ace5.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rm/fzsd2025_V2/build/fzsd_rm_interfaces",
+		"source" : "/home/rm/fzsd2025_V2/src/fzsd_rm_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

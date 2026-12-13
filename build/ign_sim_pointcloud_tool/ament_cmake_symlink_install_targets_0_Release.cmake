@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rm/fzsd2025_V2/build/ign_sim_pointcloud_tool/ign_sim_pointcloud_tool_node" "TARGETS" "ign_sim_pointcloud_tool_node" "DESTINATION" "lib/ign_sim_pointcloud_tool")

@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/fzsd2025_robot_description/ament_cmake_core/fzsd2025_robot_descriptionConfig-version.cmake

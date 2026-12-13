@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/rmoss_interfaces/rosidl_generator_cpp/rmoss_interfaces/srv/detail/set_mode__type_support.hpp

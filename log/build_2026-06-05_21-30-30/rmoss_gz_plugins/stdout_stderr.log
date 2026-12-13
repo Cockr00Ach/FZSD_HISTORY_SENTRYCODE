@@ -1,0 +1,10 @@
+[ 16%] [32mBuilding CXX object CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/MecanumDrive2.dir/plugins/mecanum_drive2/MecanumDrive2.cc.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o[0m
+[ 66%] [32m[1mLinking CXX shared library libMecanumDrive2.so[0m
+[ 66%] Built target MecanumDrive2
+gmake[2]: *** [CMakeFiles/LightBarController.dir/build.make:76: CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/LightBarController.dir/all] 中断
+gmake[2]: *** [CMakeFiles/ProjectileShooter.dir/build.make:76: CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ProjectileShooter.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

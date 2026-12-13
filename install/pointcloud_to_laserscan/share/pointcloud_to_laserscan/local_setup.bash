@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/pointcloud_to_laserscan/ament_cmake_environment_hooks/local_setup.bash

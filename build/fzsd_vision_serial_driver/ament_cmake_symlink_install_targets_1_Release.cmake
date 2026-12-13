@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rm/fzsd2025_V2/build/fzsd_vision_serial_driver/libfzsd_vision_serial_driver.so" "TARGETS" "fzsd_vision_serial_driver" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

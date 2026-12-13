@@ -1,0 +1,4 @@
+source;share/fzsd_rm_interfaces/local_setup.bash
+source;share/fzsd_rm_interfaces/local_setup.dsv
+source;share/fzsd_rm_interfaces/local_setup.sh
+source;share/fzsd_rm_interfaces/local_setup.zsh

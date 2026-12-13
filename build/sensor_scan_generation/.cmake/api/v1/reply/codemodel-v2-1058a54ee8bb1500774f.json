@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-8ec9166b44397ed385e9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "sensor_scan_generation",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "sensor_scan_generation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sensor_scan_generation-Release-d5a537ab438e2a095f84.json",
+					"name" : "sensor_scan_generation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sensor_scan_generation_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sensor_scan_generation_node-Release-db46e22e585876e96fff.json",
+					"name" : "sensor_scan_generation_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sensor_scan_generation_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sensor_scan_generation_uninstall-Release-7eb6927e6930da1e31f5.json",
+					"name" : "sensor_scan_generation_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-3d9a0f4419afade3dbb8.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rm/fzsd2025_V2/build/sensor_scan_generation",
+		"source" : "/home/rm/fzsd2025_V2/src/fzsd2025_sentry_nav/sensor_scan_generation"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,32 @@
+[35m[1mConsolidate compiler generated dependencies of target terrain_analysis_node[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/terrain_analysis.dir/src/terrain_analysis.cpp.o[0m
+[ 75%] Built target terrain_analysis_node
+[100%] [32m[1mLinking CXX shared library libterrain_analysis.so[0m
+[100%] Built target terrain_analysis
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/lib/terrain_analysis/terrain_analysis_node
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/include/terrain_analysis/terrain_analysis.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/library_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/library_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/lib/libterrain_analysis.so
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/launch/terrain_analysis_launch.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/package_run_dependencies/terrain_analysis
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/parent_prefix_path/terrain_analysis
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/ament_prefix_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.bash
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.zsh
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/package.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/packages/terrain_analysis
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/rclcpp_components/terrain_analysis
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/terrain_analysisConfig.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/terrain_analysisConfig-version.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/package.xml

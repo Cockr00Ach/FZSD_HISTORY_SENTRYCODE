@@ -1,0 +1,35 @@
+[35m[1mConsolidate compiler generated dependencies of target pointlio_mapping[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/parameters.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/li_initialization.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/Estimator.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/IMU_Processing.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/laserMapping.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable pointlio_mapping[0m
+[100%] Built target pointlio_mapping
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/lib/point_lio/pointlio_mapping
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/avia.yaml
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/horizon.yaml
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/mid360.yaml
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/ouster64.yaml
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/velody16.yaml
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/launch/point_lio.launch.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/rviz_cfg/.gitignore
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/rviz_cfg/loam_livox.rviz
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/ament_index/resource_index/package_run_dependencies/point_lio
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/ament_index/resource_index/parent_prefix_path/point_lio
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/ament_prefix_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.bash
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.zsh
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/package.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/ament_index/resource_index/packages/point_lio
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/cmake/point_lioConfig.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/cmake/point_lioConfig-version.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/package.xml

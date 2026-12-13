@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/rmoss_interfaces/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_c.h

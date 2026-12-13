@@ -1,0 +1,130 @@
+[0.006s] Invoking command in '/home/rm/fzsd2025_V2/build/sensor_scan_generation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_sentry_nav/sensor_scan_generation -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/sensor_scan_generation
+[0.049s] -- The C compiler identification is GNU 11.4.0
+[0.092s] -- The CXX compiler identification is GNU 11.4.0
+[0.098s] -- Detecting C compiler ABI info
+[0.156s] -- Detecting C compiler ABI info - done
+[0.165s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.165s] -- Detecting C compile features
+[0.165s] -- Detecting C compile features - done
+[0.167s] -- Detecting CXX compiler ABI info
+[0.228s] -- Detecting CXX compiler ABI info - done
+[0.235s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.235s] -- Detecting CXX compile features
+[0.235s] -- Detecting CXX compile features - done
+[0.237s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.344s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.389s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.481s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.484s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.490s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.498s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.510s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.542s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.543s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.614s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.640s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.672s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.678s] -- Looking for pthread.h
+[0.730s] -- Looking for pthread.h - found
+[0.730s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.785s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.786s] -- Found Threads: TRUE  
+[0.918s] -- Checking for module 'eigen3'
+[0.927s] --   Found eigen3, version 3.4.0
+[0.952s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.952s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.993s] -- Checking for module 'flann'
+[1.002s] --   Found flann, version 1.9.1
+[1.030s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.030s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.757s] -- Checking for module 'libusb-1.0'
+[1.768s] --   Found libusb-1.0, version 1.0.25
+[1.798s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.799s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.845s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.983s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.990s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.997s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.119s] -- Found Qhull version 8.0.2
+[2.242s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.354s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.355s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.356s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.356s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.357s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.358s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.358s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.358s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.359s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.360s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.360s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.361s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.362s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.362s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.363s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.364s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.365s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.365s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.366s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.367s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.368s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.368s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.368s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.369s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.369s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.388s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.389s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.389s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.452s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.469s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.470s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.470s] -- Configured cppcheck include dirs: /home/rm/fzsd2025_V2/src/fzsd2025_sentry_nav/sensor_scan_generation/include
+[2.470s] -- Configured cppcheck exclude dirs and/or files: 
+[2.471s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.471s] -- Configured cpplint exclude dirs and/or files: 
+[2.471s] -- Added test 'lint_cmake' to check CMake code style
+[2.471s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.472s] -- Added test 'xmllint' to check XML markup files
+[2.472s] -- Added test 'clang_format' to check C / C++ code style
+[2.473s] -- Added test 'black' to check Python code style
+[2.474s] -- Configuring done
+[2.502s] -- Generating done
+[2.510s] -- Build files have been written to: /home/rm/fzsd2025_V2/build/sensor_scan_generation
+[2.523s] Invoked command in '/home/rm/fzsd2025_V2/build/sensor_scan_generation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_sentry_nav/sensor_scan_generation -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/sensor_scan_generation
+[2.525s] Invoking command in '/home/rm/fzsd2025_V2/build/sensor_scan_generation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/sensor_scan_generation -- -j16 -l16
+[2.568s] [ 25%] [32mBuilding CXX object CMakeFiles/sensor_scan_generation_node.dir/rclcpp_components/node_main_sensor_scan_generation_node.cpp.o[0m
+[2.569s] [ 50%] [32mBuilding CXX object CMakeFiles/sensor_scan_generation.dir/src/sensor_scan_generation.cpp.o[0m
+[6.835s] [ 75%] [32m[1mLinking CXX executable sensor_scan_generation_node[0m
+[7.139s] [ 75%] Built target sensor_scan_generation_node
+[24.961s] [100%] [32m[1mLinking CXX shared library libsensor_scan_generation.so[0m
+[25.424s] [100%] Built target sensor_scan_generation
+[25.433s] Invoked command in '/home/rm/fzsd2025_V2/build/sensor_scan_generation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/sensor_scan_generation -- -j16 -l16
+[25.435s] Invoking command in '/home/rm/fzsd2025_V2/build/sensor_scan_generation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/sensor_scan_generation
+[25.441s] -- Install configuration: "Release"
+[25.441s] -- Execute custom install script
+[25.441s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/lib/sensor_scan_generation/sensor_scan_generation_node
+[25.448s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/include/sensor_scan_generation/sensor_scan_generation.hpp
+[25.454s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/environment/library_path.sh
+[25.460s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/environment/library_path.dsv
+[25.466s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/lib/libsensor_scan_generation.so
+[25.473s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/launch/sensor_scan_generation.launch.py
+[25.483s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/ament_index/resource_index/package_run_dependencies/sensor_scan_generation
+[25.490s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/ament_index/resource_index/parent_prefix_path/sensor_scan_generation
+[25.500s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/environment/ament_prefix_path.sh
+[25.510s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/environment/ament_prefix_path.dsv
+[25.517s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/environment/path.sh
+[25.527s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/environment/path.dsv
+[25.538s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/local_setup.bash
+[25.548s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/local_setup.sh
+[25.559s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/local_setup.zsh
+[25.569s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/local_setup.dsv
+[25.576s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/package.dsv
+[25.582s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/ament_index/resource_index/packages/sensor_scan_generation
+[25.591s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/ament_index/resource_index/rclcpp_components/sensor_scan_generation
+[25.598s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/cmake/ament_cmake_export_dependencies-extras.cmake
+[25.605s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/cmake/ament_cmake_export_include_directories-extras.cmake
+[25.611s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/cmake/ament_cmake_export_libraries-extras.cmake
+[25.618s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/cmake/sensor_scan_generationConfig.cmake
+[25.625s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/cmake/sensor_scan_generationConfig-version.cmake
+[25.632s] -- Symlinking: /home/rm/fzsd2025_V2/install/sensor_scan_generation/share/sensor_scan_generation/package.xml
+[25.641s] Invoked command in '/home/rm/fzsd2025_V2/build/sensor_scan_generation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/sensor_scan_generation

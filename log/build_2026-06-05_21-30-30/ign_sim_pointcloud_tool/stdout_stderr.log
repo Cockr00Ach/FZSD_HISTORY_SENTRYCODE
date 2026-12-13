@@ -1,0 +1,7 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool_node.dir/rclcpp_components/node_main_ign_sim_pointcloud_tool_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable ign_sim_pointcloud_tool_node[0m
+[ 75%] Built target ign_sim_pointcloud_tool_node
+gmake[2]: *** [CMakeFiles/ign_sim_pointcloud_tool.dir/build.make:76: CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/ign_sim_pointcloud_tool.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

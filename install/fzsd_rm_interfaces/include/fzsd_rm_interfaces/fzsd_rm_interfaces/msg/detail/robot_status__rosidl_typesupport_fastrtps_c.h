@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/fzsd_rm_interfaces/rosidl_typesupport_fastrtps_c/fzsd_rm_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h

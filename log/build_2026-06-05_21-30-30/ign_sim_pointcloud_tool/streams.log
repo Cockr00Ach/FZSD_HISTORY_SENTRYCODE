@@ -1,0 +1,8 @@
+[0.317s] Invoking command in '/home/rm/fzsd2025_V2/build/ign_sim_pointcloud_tool': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/ign_sim_pointcloud_tool -- -j16 -l16
+[0.516s] [ 25%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool_node.dir/rclcpp_components/node_main_ign_sim_pointcloud_tool_node.cpp.o[0m
+[0.543s] [ 50%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o[0m
+[9.191s] [ 75%] [32m[1mLinking CXX executable ign_sim_pointcloud_tool_node[0m
+[9.392s] [ 75%] Built target ign_sim_pointcloud_tool_node
+[16.953s] gmake[2]: *** [CMakeFiles/ign_sim_pointcloud_tool.dir/build.make:76: CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o] 中断
+[16.954s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/ign_sim_pointcloud_tool.dir/all] 中断
+[16.954s] gmake: *** [Makefile:146: all] 中断

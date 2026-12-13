@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/pb2025_nav_bringup/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rm/fzsd2025_V2/build/rmoss_gz_cam/gz_cam" "TARGETS" "gz_cam" "DESTINATION" "lib/rmoss_gz_cam")

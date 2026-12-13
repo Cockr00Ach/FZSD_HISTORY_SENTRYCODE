@@ -1,0 +1,63 @@
+[ 12%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_shoot_actuator.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_chassis_actuator.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_light_bar_cmd.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_odometry.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_imu.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_encoder.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/chassis_controller.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gimbal_controller.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_actuator.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/pid.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/shooter_controller.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/odometry_publisher.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/rmua19_robot_base_node.cpp.o[0m
+[ 87%] [32m[1mLinking CXX shared library librmoss_gz_base.so[0m
+[ 87%] Built target rmoss_gz_base
+[ 93%] [32mBuilding CXX object CMakeFiles/rmua19_robot_base.dir/src/rmua19_robot_base_main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable rmua19_robot_base[0m
+[100%] Built target rmua19_robot_base
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/chassis_controller.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gimbal_controller.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_chassis_actuator.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_gimbal_actuator.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_gimbal_encoder.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_gimbal_imu.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_light_bar_cmd.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_odometry.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/gz_shoot_actuator.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/hardware_interface.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/odometry_publisher.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/pid.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/rmua19_robot_base_node.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/include/rmoss_gz_base/shooter_controller.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/rmoss_gz_base/rmua19_robot_base
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/rmoss_gz_base/test_chassis_cmd.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/rmoss_gz_base/test_gimbal_cmd.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/rmoss_gz_base/test_gimbal_cmd2.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/rmoss_gz_base/test_shoot_cmd.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/environment/library_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/environment/library_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/ament_index/resource_index/package_run_dependencies/rmoss_gz_base
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/ament_index/resource_index/parent_prefix_path/rmoss_gz_base
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/environment/ament_prefix_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/environment/path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/environment/path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.bash
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.zsh
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/package.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/ament_index/resource_index/packages/rmoss_gz_base
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/ament_index/resource_index/rclcpp_components/rmoss_gz_base
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseConfig.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseConfig-version.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/package.xml
+-- Installing: /home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/librmoss_gz_base.so
+-- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_gz_base/lib/librmoss_gz_base.so" to ""
+-- Installing: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseExport.cmake
+-- Installing: /home/rm/fzsd2025_V2/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseExport-release.cmake

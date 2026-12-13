@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/loam_interface.dir/build.make:76: CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/loam_interface.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

@@ -1,0 +1,8 @@
+[0.029s] Invoking command in '/home/rm/fzsd2025_V2/build/loam_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/loam_interface -- -j16 -l16
+[0.303s] [ 25%] [32mBuilding CXX object CMakeFiles/loam_interface_node.dir/rclcpp_components/node_main_loam_interface_node.cpp.o[0m
+[0.329s] [ 50%] [32mBuilding CXX object CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o[0m
+[8.006s] [ 75%] [32m[1mLinking CXX executable loam_interface_node[0m
+[8.173s] [ 75%] Built target loam_interface_node
+[13.287s] gmake[2]: *** [CMakeFiles/loam_interface.dir/build.make:76: CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o] 中断
+[13.287s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/loam_interface.dir/all] 中断
+[13.288s] gmake: *** [Makefile:146: all] 中断

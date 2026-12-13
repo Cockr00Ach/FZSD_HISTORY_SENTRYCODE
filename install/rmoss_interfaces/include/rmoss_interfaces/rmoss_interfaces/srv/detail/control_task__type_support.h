@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/rmoss_interfaces/rosidl_generator_c/rmoss_interfaces/srv/detail/control_task__type_support.h

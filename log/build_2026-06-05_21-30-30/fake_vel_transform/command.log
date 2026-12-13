@@ -1,0 +1,1 @@
+Invoking command in '/home/rm/fzsd2025_V2/build/fake_vel_transform': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/fake_vel_transform -- -j16 -l16

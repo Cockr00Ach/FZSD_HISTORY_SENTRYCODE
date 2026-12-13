@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/ign_sim_pointcloud_tool.dir/build.make:76: CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/ign_sim_pointcloud_tool.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

@@ -1,0 +1,570 @@
+[0.019s] Invoking command in '/home/rm/fzsd2025_V2/build/rmoss_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/rmoss_interfaces -- -j16 -l16
+[0.304s] [  0%] Built target rmoss_interfaces__cpp
+[0.305s] [  0%] Built target ament_cmake_python_symlink_rmoss_interfaces
+[0.305s] [  1%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/rfid_status__functions.c.o[0m
+[0.305s] [  2%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/game_status__functions.c.o[0m
+[0.305s] [  2%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/robot_status__functions.c.o[0m
+[0.305s] [  3%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/rfid_status_array__functions.c.o[0m
+[0.305s] [  4%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/referee_cmd__functions.c.o[0m
+[0.305s] [  5%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/shoot_cmd__functions.c.o[0m
+[0.305s] [  5%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/gimbal_cmd__functions.c.o[0m
+[0.305s] [  6%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/gimbal__functions.c.o[0m
+[0.305s] [  7%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/chassis_cmd__functions.c.o[0m
+[0.305s] [  7%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/set_color__functions.c.o[0m
+[0.305s] [  7%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/msg/detail/exchange_ammon__functions.c.o[0m
+[0.305s] [  8%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/set_mode__functions.c.o[0m
+[0.306s] [  8%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/referee_cmd__type_support.cpp.o[0m
+[0.306s] [  9%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/referee_cmd__type_support.cpp.o[0m
+[0.306s] [ 10%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/referee_cmd__type_support.cpp.o[0m
+[0.306s] [ 10%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o[0m
+[0.306s] [ 10%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/get_camera_info__functions.c.o[0m
+[0.306s] [ 11%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o[0m
+[0.306s] [ 12%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/get_task_status__functions.c.o[0m
+[0.306s] [ 13%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/get_mode__functions.c.o[0m
+[0.306s] [ 13%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/game_status__type_support.cpp.o[0m
+[0.306s] [ 14%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/robot_status__type_support.cpp.o[0m
+[0.306s] [ 15%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/rfid_status__type_support.cpp.o[0m
+[0.306s] [ 16%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/rfid_status__type_support.cpp.o[0m
+[0.323s] [ 17%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/game_status__type_support.cpp.o[0m
+[0.384s] [ 17%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/rfid_status_array__type_support.cpp.o[0m
+[0.399s] [ 17%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/control_task__functions.c.o[0m
+[0.473s] [ 18%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/robot_status__type_support.cpp.o[0m
+[0.507s] running egg_info
+[0.508s] writing rmoss_interfaces.egg-info/PKG-INFO
+[0.508s] writing dependency_links to rmoss_interfaces.egg-info/dependency_links.txt
+[0.509s] writing top-level names to rmoss_interfaces.egg-info/top_level.txt
+[0.520s] reading manifest file 'rmoss_interfaces.egg-info/SOURCES.txt'
+[0.525s] writing manifest file 'rmoss_interfaces.egg-info/SOURCES.txt'
+[0.529s] [ 18%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/rfid_status_array__type_support.cpp.o[0m
+[0.575s] [ 19%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/exchange_ammon__type_support.cpp.o[0m
+[0.605s] [ 19%] Built target ament_cmake_python_build_rmoss_interfaces_egg
+[0.631s] [ 20%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/gimbal__type_support.cpp.o[0m
+[0.741s] [ 20%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/rfid_status__type_support.cpp.o[0m
+[0.924s] [ 21%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/exchange_ammon__type_support.cpp.o[0m
+[0.936s] [ 22%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rmoss_interfaces/srv/detail/exchange_ammon__functions.c.o[0m
+[1.088s] [ 22%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/gimbal__type_support.cpp.o[0m
+[1.127s] [ 22%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/gimbal_cmd__type_support.cpp.o[0m
+[1.142s] [ 23%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/rfid_status_array__type_support.cpp.o[0m
+[1.207s] [ 24%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/gimbal_cmd__type_support.cpp.o[0m
+[1.316s] [ 25%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/shoot_cmd__type_support.cpp.o[0m
+[1.366s] [ 26%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/exchange_ammon__type_support.cpp.o[0m
+[1.372s] [ 26%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/chassis_cmd__type_support.cpp.o[0m
+[1.437s] [ 27%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/shoot_cmd__type_support.cpp.o[0m
+[1.589s] [ 28%] [32m[1mLinking C shared library librmoss_interfaces__rosidl_generator_c.so[0m
+[1.591s] [ 28%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/gimbal__type_support.cpp.o[0m
+[1.738s] [ 29%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/set_color__type_support.cpp.o[0m
+[1.770s] [ 29%] Built target rmoss_interfaces__rosidl_generator_c
+[1.831s] [ 30%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/set_mode__type_support.cpp.o[0m
+[1.851s] [ 30%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/chassis_cmd__type_support.cpp.o[0m
+[1.897s] [ 31%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/gimbal_cmd__type_support.cpp.o[0m
+[1.899s] [ 31%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/referee_cmd__type_support_c.cpp.o[0m
+[2.091s] [ 32%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/game_status__type_support_c.cpp.o[0m
+[2.131s] [ 33%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/set_color__type_support.cpp.o[0m
+[2.185s] [ 33%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/get_mode__type_support.cpp.o[0m
+[2.227s] [ 34%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/shoot_cmd__type_support.cpp.o[0m
+[2.326s] [ 35%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/robot_status__type_support_c.cpp.o[0m
+[2.539s] [ 36%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/set_mode__type_support.cpp.o[0m
+[2.554s] [ 36%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/chassis_cmd__type_support.cpp.o[0m
+[2.686s] [ 36%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/rfid_status__type_support_c.cpp.o[0m
+[2.843s] [ 36%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/get_mode__type_support.cpp.o[0m
+[2.899s] [ 37%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/rfid_status_array__type_support_c.cpp.o[0m
+[2.929s] [ 38%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/referee_cmd__type_support.c.o[0m
+[3.060s] [ 38%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/game_status__type_support.c.o[0m
+[3.074s] [ 38%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/referee_cmd__type_support.cpp.o[0m
+[3.127s] [ 39%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/robot_status__type_support.c.o[0m
+[3.134s] [ 40%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/get_camera_info__type_support.cpp.o[0m
+[3.189s] [ 41%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/game_status__type_support.cpp.o[0m
+[3.220s] [ 41%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/rfid_status__type_support.c.o[0m
+[3.286s] [ 42%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/robot_status__type_support.cpp.o[0m
+[3.289s] [ 43%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/exchange_ammon__type_support_c.cpp.o[0m
+[3.329s] [ 44%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/rfid_status_array__type_support.c.o[0m
+[3.346s] [ 45%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/set_color__type_support.cpp.o[0m
+[3.396s] [ 45%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/rfid_status__type_support.cpp.o[0m
+[3.522s] [ 46%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/exchange_ammon__type_support.c.o[0m
+[3.553s] [ 47%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/rfid_status_array__type_support.cpp.o[0m
+[3.581s] [ 47%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/exchange_ammon__type_support.cpp.o[0m
+[3.602s] [ 47%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/gimbal__type_support.c.o[0m
+[3.657s] [ 48%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/get_camera_info__type_support.cpp.o[0m
+[3.705s] [ 49%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/get_task_status__type_support.cpp.o[0m
+[3.725s] [ 50%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/gimbal__type_support.cpp.o[0m
+[3.774s] [ 51%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/gimbal_cmd__type_support.c.o[0m
+[3.873s] [ 52%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/gimbal_cmd__type_support.cpp.o[0m
+[3.908s] [ 53%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/shoot_cmd__type_support.c.o[0m
+[3.972s] [ 53%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/gimbal__type_support_c.cpp.o[0m
+[3.975s] [ 53%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/shoot_cmd__type_support.cpp.o[0m
+[3.983s] [ 53%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/set_mode__type_support.cpp.o[0m
+[4.020s] [ 54%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/get_mode__type_support.cpp.o[0m
+[4.032s] [ 54%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/get_task_status__type_support.cpp.o[0m
+[4.044s] [ 54%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/chassis_cmd__type_support.c.o[0m
+[4.069s] [ 55%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/get_camera_info__type_support.cpp.o[0m
+[4.107s] [ 56%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/msg/chassis_cmd__type_support.cpp.o[0m
+[4.186s] [ 57%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/set_color__type_support.c.o[0m
+[4.264s] [ 58%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/set_color__type_support.cpp.o[0m
+[4.328s] [ 59%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/set_mode__type_support.c.o[0m
+[4.408s] [ 59%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/set_mode__type_support.cpp.o[0m
+[4.479s] [ 59%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/get_mode__type_support.c.o[0m
+[4.484s] [ 60%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/control_task__type_support.cpp.o[0m
+[4.510s] [ 61%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/exchange_ammon__type_support.cpp.o[0m
+[4.520s] [ 62%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/get_mode__type_support.cpp.o[0m
+[4.669s] [ 63%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/get_camera_info__type_support.c.o[0m
+[4.695s] [ 63%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/get_camera_info__type_support.cpp.o[0m
+[4.722s] [ 63%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/control_task__type_support.cpp.o[0m
+[4.765s] [ 64%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/gimbal_cmd__type_support_c.cpp.o[0m
+[4.811s] [ 64%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/get_task_status__type_support.c.o[0m
+[4.848s] [ 65%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/get_task_status__type_support.cpp.o[0m
+[4.857s] [ 66%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/exchange_ammon__type_support.cpp.o[0m
+[4.862s] [ 66%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/shoot_cmd__type_support_c.cpp.o[0m
+[4.887s] [ 67%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/control_task__type_support.c.o[0m
+[4.929s] [ 68%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/chassis_cmd__type_support_c.cpp.o[0m
+[4.954s] [ 69%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/control_task__type_support.cpp.o[0m
+[4.954s] [ 70%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rmoss_interfaces/srv/detail/exchange_ammon__type_support.c.o[0m
+[5.048s] [ 71%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/set_color__type_support_c.cpp.o[0m
+[5.074s] [ 71%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rmoss_interfaces/srv/exchange_ammon__type_support.cpp.o[0m
+[5.172s] [ 71%] [32m[1mLinking C shared library librmoss_interfaces__rosidl_typesupport_introspection_c.so[0m
+[5.181s] [ 72%] [32m[1mLinking CXX shared library librmoss_interfaces__rosidl_typesupport_c.so[0m
+[5.263s] [ 72%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/get_task_status__type_support.cpp.o[0m
+[5.314s] [ 72%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/set_mode__type_support_c.cpp.o[0m
+[5.317s] [ 73%] Built target rmoss_interfaces__rosidl_typesupport_c
+[5.333s] [ 74%] Built target rmoss_interfaces__rosidl_typesupport_introspection_c
+[5.346s] [ 75%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/control_task__type_support.cpp.o[0m
+[5.356s] [ 76%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/srv/exchange_ammon__type_support.cpp.o[0m
+[5.373s] [ 77%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/get_mode__type_support_c.cpp.o[0m
+[5.578s] [ 77%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/get_task_status__type_support_c.cpp.o[0m
+[5.579s] [ 78%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/get_camera_info__type_support_c.cpp.o[0m
+[5.695s] [ 79%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/control_task__type_support_c.cpp.o[0m
+[5.695s] [ 80%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/exchange_ammon__type_support_c.cpp.o[0m
+[6.038s] [ 80%] [32m[1mLinking CXX shared library librmoss_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[6.183s] [ 81%] Built target rmoss_interfaces__rosidl_typesupport_fastrtps_cpp
+[6.354s] [ 82%] [32m[1mLinking CXX shared library librmoss_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[6.493s] [ 82%] [32m[1mLinking CXX shared library librmoss_interfaces__rosidl_typesupport_cpp.so[0m
+[6.517s] [ 82%] Built target rmoss_interfaces__rosidl_typesupport_introspection_cpp
+[6.617s] [ 83%] Built target rmoss_interfaces__rosidl_typesupport_cpp
+[6.980s] [ 83%] [32m[1mLinking CXX shared library librmoss_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[7.104s] [ 84%] Built target rmoss_interfaces__rosidl_typesupport_fastrtps_c
+[7.139s] [ 84%] Built target rmoss_interfaces
+[7.174s] [ 85%] Built target rmoss_interfaces__py
+[7.209s] [35m[1mConsolidate compiler generated dependencies of target rmoss_interfaces__rosidl_generator_py[0m
+[7.242s] [ 85%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_referee_cmd_s.c.o[0m
+[7.255s] [ 86%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_rfid_status_array_s.c.o[0m
+[7.262s] [ 87%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_robot_status_s.c.o[0m
+[7.265s] [ 88%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_game_status_s.c.o[0m
+[7.268s] [ 88%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_rfid_status_s.c.o[0m
+[7.269s] [ 88%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_exchange_ammon_s.c.o[0m
+[7.278s] [ 89%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_gimbal_cmd_s.c.o[0m
+[7.292s] [ 90%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_set_color_s.c.o[0m
+[7.292s] [ 91%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_gimbal_s.c.o[0m
+[7.294s] [ 91%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_shoot_cmd_s.c.o[0m
+[7.296s] [ 92%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/msg/_chassis_cmd_s.c.o[0m
+[7.302s] [ 92%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_set_mode_s.c.o[0m
+[7.314s] [ 93%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_get_camera_info_s.c.o[0m
+[7.314s] [ 93%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_get_task_status_s.c.o[0m
+[7.314s] [ 94%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_get_mode_s.c.o[0m
+[7.328s] [ 95%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_control_task_s.c.o[0m
+[7.501s] [ 95%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rmoss_interfaces/srv/_exchange_ammon_s.c.o[0m
+[7.873s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/rmoss_interfaces/librmoss_interfaces__rosidl_generator_py.so[0m
+[7.946s] [ 96%] Built target rmoss_interfaces__rosidl_generator_py
+[7.967s] [35m[1mConsolidate compiler generated dependencies of target rmoss_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[7.982s] [35m[1mConsolidate compiler generated dependencies of target rmoss_interfaces__rosidl_typesupport_c__pyext[0m
+[7.983s] [35m[1mConsolidate compiler generated dependencies of target rmoss_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[7.986s] [ 97%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rmoss_interfaces/_rmoss_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[8.009s] [ 98%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rmoss_interfaces/_rmoss_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[8.025s] [ 99%] [32mBuilding C object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rmoss_interfaces/_rmoss_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[8.658s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.688s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.730s] [100%] Built target rmoss_interfaces__rosidl_typesupport_c__pyext
+[8.774s] [100%] Built target rmoss_interfaces__rosidl_typesupport_introspection_c__pyext
+[8.794s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.864s] [100%] Built target rmoss_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[8.885s] Invoked command in '/home/rm/fzsd2025_V2/build/rmoss_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/rmoss_interfaces -- -j16 -l16
+[8.892s] Invoking command in '/home/rm/fzsd2025_V2/build/rmoss_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/rmoss_interfaces
+[8.904s] -- Install configuration: "Release"
+[8.905s] -- Execute custom install script
+[8.906s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/ament_index/resource_index/rosidl_interfaces/rmoss_interfaces
+[8.908s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/chassis_cmd.h
+[8.908s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__functions.h
+[8.908s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__struct.h
+[8.909s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__type_support.h
+[8.909s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__functions.h
+[8.909s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__struct.h
+[8.909s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__type_support.h
+[8.909s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__functions.h
+[8.910s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__struct.h
+[8.910s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__type_support.h
+[8.910s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__functions.h
+[8.910s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__struct.h
+[8.910s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__type_support.h
+[8.910s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__functions.h
+[8.911s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__struct.h
+[8.911s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__type_support.h
+[8.911s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__functions.h
+[8.911s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__struct.h
+[8.911s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__type_support.h
+[8.911s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__functions.h
+[8.912s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__struct.h
+[8.912s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__type_support.h
+[8.912s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__functions.h
+[8.912s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__struct.h
+[8.912s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__type_support.h
+[8.912s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__functions.h
+[8.913s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__struct.h
+[8.913s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__type_support.h
+[8.913s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__functions.h
+[8.913s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__struct.h
+[8.913s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__type_support.h
+[8.914s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/exchange_ammon.h
+[8.914s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/game_status.h
+[8.914s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/gimbal.h
+[8.914s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/gimbal_cmd.h
+[8.914s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/referee_cmd.h
+[8.914s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rfid_status.h
+[8.915s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rfid_status_array.h
+[8.915s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/robot_status.h
+[8.915s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rosidl_generator_c__visibility_control.h
+[8.915s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/shoot_cmd.h
+[8.916s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/control_task.h
+[8.916s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__functions.h
+[8.916s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__struct.h
+[8.916s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__type_support.h
+[8.916s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__functions.h
+[8.916s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__struct.h
+[8.917s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__type_support.h
+[8.917s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__functions.h
+[8.917s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__struct.h
+[8.917s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__type_support.h
+[8.917s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__functions.h
+[8.917s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__struct.h
+[8.918s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__type_support.h
+[8.918s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__functions.h
+[8.918s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__struct.h
+[8.918s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__type_support.h
+[8.918s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__functions.h
+[8.919s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__struct.h
+[8.919s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__type_support.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__functions.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__struct.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__type_support.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/exchange_ammon.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/get_camera_info.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/get_mode.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/get_task_status.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/set_color.h
+[8.920s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/set_mode.h
+[8.921s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/library_path.sh
+[8.922s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/library_path.dsv
+[8.923s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__rosidl_typesupport_fastrtps_c.h
+[8.923s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__rosidl_typesupport_fastrtps_c.h
+[8.923s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_c.h
+[8.923s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__rosidl_typesupport_fastrtps_c.h
+[8.923s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__rosidl_typesupport_fastrtps_c.h
+[8.924s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__rosidl_typesupport_fastrtps_c.h
+[8.924s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__rosidl_typesupport_fastrtps_c.h
+[8.924s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__rosidl_typesupport_fastrtps_c.h
+[8.924s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h
+[8.924s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__rosidl_typesupport_fastrtps_c.h
+[8.925s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.925s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__rosidl_typesupport_fastrtps_c.h
+[8.925s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__rosidl_typesupport_fastrtps_c.h
+[8.925s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_c.h
+[8.925s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__rosidl_typesupport_fastrtps_c.h
+[8.926s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__rosidl_typesupport_fastrtps_c.h
+[8.926s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__rosidl_typesupport_fastrtps_c.h
+[8.926s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h
+[8.928s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/chassis_cmd.hpp
+[8.928s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__builder.hpp
+[8.928s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__struct.hpp
+[8.928s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__traits.hpp
+[8.929s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__type_support.hpp
+[8.929s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__builder.hpp
+[8.929s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__struct.hpp
+[8.929s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__traits.hpp
+[8.929s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__type_support.hpp
+[8.930s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__builder.hpp
+[8.930s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__struct.hpp
+[8.930s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__traits.hpp
+[8.930s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__type_support.hpp
+[8.930s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__builder.hpp
+[8.931s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__struct.hpp
+[8.931s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__traits.hpp
+[8.931s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__type_support.hpp
+[8.931s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__builder.hpp
+[8.931s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__struct.hpp
+[8.931s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__traits.hpp
+[8.932s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__type_support.hpp
+[8.932s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__builder.hpp
+[8.932s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__struct.hpp
+[8.932s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__traits.hpp
+[8.932s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__type_support.hpp
+[8.932s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__builder.hpp
+[8.933s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__struct.hpp
+[8.933s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__traits.hpp
+[8.933s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__type_support.hpp
+[8.933s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__builder.hpp
+[8.933s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__struct.hpp
+[8.934s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__traits.hpp
+[8.934s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__type_support.hpp
+[8.934s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__builder.hpp
+[8.934s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__struct.hpp
+[8.935s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__traits.hpp
+[8.935s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__type_support.hpp
+[8.935s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__builder.hpp
+[8.935s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__struct.hpp
+[8.935s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__traits.hpp
+[8.936s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__type_support.hpp
+[8.936s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/exchange_ammon.hpp
+[8.936s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/game_status.hpp
+[8.936s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/gimbal.hpp
+[8.937s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/gimbal_cmd.hpp
+[8.937s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/referee_cmd.hpp
+[8.937s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rfid_status.hpp
+[8.937s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rfid_status_array.hpp
+[8.937s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/robot_status.hpp
+[8.938s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.938s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/shoot_cmd.hpp
+[8.938s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/control_task.hpp
+[8.938s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__builder.hpp
+[8.939s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__struct.hpp
+[8.939s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__traits.hpp
+[8.939s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__type_support.hpp
+[8.939s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__builder.hpp
+[8.939s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__struct.hpp
+[8.940s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__traits.hpp
+[8.940s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__type_support.hpp
+[8.940s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__builder.hpp
+[8.940s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__struct.hpp
+[8.940s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__traits.hpp
+[8.941s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__type_support.hpp
+[8.941s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__builder.hpp
+[8.941s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__struct.hpp
+[8.941s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__traits.hpp
+[8.942s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__type_support.hpp
+[8.942s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__builder.hpp
+[8.942s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__struct.hpp
+[8.942s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__traits.hpp
+[8.942s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__type_support.hpp
+[8.943s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__builder.hpp
+[8.943s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__struct.hpp
+[8.943s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__traits.hpp
+[8.943s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__type_support.hpp
+[8.943s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__builder.hpp
+[8.944s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__struct.hpp
+[8.944s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__traits.hpp
+[8.944s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__type_support.hpp
+[8.944s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/exchange_ammon.hpp
+[8.944s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/get_camera_info.hpp
+[8.945s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/get_mode.hpp
+[8.945s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/get_task_status.hpp
+[8.945s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/set_color.hpp
+[8.945s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/set_mode.hpp
+[8.947s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[8.947s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__rosidl_typesupport_fastrtps_cpp.hpp
+[8.948s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_cpp.hpp
+[8.948s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__rosidl_typesupport_fastrtps_cpp.hpp
+[8.948s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[8.948s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[8.949s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__rosidl_typesupport_fastrtps_cpp.hpp
+[8.949s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__rosidl_typesupport_fastrtps_cpp.hpp
+[8.949s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp
+[8.949s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[8.950s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.950s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__rosidl_typesupport_fastrtps_cpp.hpp
+[8.950s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__rosidl_typesupport_fastrtps_cpp.hpp
+[8.951s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_cpp.hpp
+[8.951s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[8.951s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__rosidl_typesupport_fastrtps_cpp.hpp
+[8.951s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__rosidl_typesupport_fastrtps_cpp.hpp
+[8.951s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[8.953s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__rosidl_typesupport_introspection_c.h
+[8.953s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__rosidl_typesupport_introspection_c.h
+[8.953s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_c.h
+[8.953s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__rosidl_typesupport_introspection_c.h
+[8.953s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__rosidl_typesupport_introspection_c.h
+[8.954s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__rosidl_typesupport_introspection_c.h
+[8.954s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__rosidl_typesupport_introspection_c.h
+[8.954s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__rosidl_typesupport_introspection_c.h
+[8.954s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_c.h
+[8.955s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__rosidl_typesupport_introspection_c.h
+[8.955s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.955s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__rosidl_typesupport_introspection_c.h
+[8.955s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__rosidl_typesupport_introspection_c.h
+[8.956s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__rosidl_typesupport_introspection_c.h
+[8.956s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__rosidl_typesupport_introspection_c.h
+[8.956s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__rosidl_typesupport_introspection_c.h
+[8.956s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__rosidl_typesupport_introspection_c.h
+[8.957s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__rosidl_typesupport_introspection_c.h
+[8.958s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/chassis_cmd__rosidl_typesupport_introspection_cpp.hpp
+[8.958s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/exchange_ammon__rosidl_typesupport_introspection_cpp.hpp
+[8.958s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_cpp.hpp
+[8.958s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal__rosidl_typesupport_introspection_cpp.hpp
+[8.959s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/gimbal_cmd__rosidl_typesupport_introspection_cpp.hpp
+[8.959s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/referee_cmd__rosidl_typesupport_introspection_cpp.hpp
+[8.959s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status__rosidl_typesupport_introspection_cpp.hpp
+[8.959s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/rfid_status_array__rosidl_typesupport_introspection_cpp.hpp
+[8.959s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp
+[8.960s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/msg/detail/shoot_cmd__rosidl_typesupport_introspection_cpp.hpp
+[8.960s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/control_task__rosidl_typesupport_introspection_cpp.hpp
+[8.960s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/exchange_ammon__rosidl_typesupport_introspection_cpp.hpp
+[8.960s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_camera_info__rosidl_typesupport_introspection_cpp.hpp
+[8.960s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_mode__rosidl_typesupport_introspection_cpp.hpp
+[8.961s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/get_task_status__rosidl_typesupport_introspection_cpp.hpp
+[8.961s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_color__rosidl_typesupport_introspection_cpp.hpp
+[8.961s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/include/rmoss_interfaces/rmoss_interfaces/srv/detail/set_mode__rosidl_typesupport_introspection_cpp.hpp
+[8.962s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/pythonpath.sh
+[8.962s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/pythonpath.dsv
+[8.963s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces-0.9.0-py3.10.egg-info/PKG-INFO
+[8.963s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces-0.9.0-py3.10.egg-info/SOURCES.txt
+[8.963s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces-0.9.0-py3.10.egg-info/dependency_links.txt
+[8.963s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces-0.9.0-py3.10.egg-info/top_level.txt
+[8.965s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/__init__.py
+[8.965s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/_rmoss_interfaces_s.ep.rosidl_typesupport_c.c
+[8.965s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/_rmoss_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.965s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/_rmoss_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[8.965s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/librmoss_interfaces__rosidl_generator_py.so
+[8.966s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/__init__.py
+[8.966s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_chassis_cmd.py
+[8.966s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_chassis_cmd_s.c
+[8.966s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_exchange_ammon.py
+[8.966s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_exchange_ammon_s.c
+[8.966s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_game_status.py
+[8.967s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_game_status_s.c
+[8.967s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_gimbal.py
+[8.967s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_gimbal_cmd.py
+[8.967s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_gimbal_cmd_s.c
+[8.967s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_gimbal_s.c
+[8.967s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_referee_cmd.py
+[8.968s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_referee_cmd_s.c
+[8.968s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_rfid_status.py
+[8.968s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_rfid_status_array.py
+[8.968s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_rfid_status_array_s.c
+[8.968s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_rfid_status_s.c
+[8.969s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_robot_status.py
+[8.969s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_robot_status_s.c
+[8.970s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_shoot_cmd.py
+[8.970s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg/_shoot_cmd_s.c
+[8.970s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.970s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.970s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.971s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/__init__.py
+[8.971s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_control_task.py
+[8.971s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_control_task_s.c
+[8.971s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_exchange_ammon.py
+[8.971s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_exchange_ammon_s.c
+[8.972s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_get_camera_info.py
+[8.972s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_get_camera_info_s.c
+[8.972s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_get_mode.py
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_get_mode_s.c
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_get_task_status.py
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_get_task_status_s.c
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_set_color.py
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_set_color_s.c
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_set_mode.py
+[8.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv/_set_mode_s.c
+[8.974s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.974s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.975s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/rmoss_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.975s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/RefereeCmd.idl
+[8.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/GameStatus.idl
+[8.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/RobotStatus.idl
+[8.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/RfidStatus.idl
+[8.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/RfidStatusArray.idl
+[8.977s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/ExchangeAmmon.idl
+[8.977s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/Gimbal.idl
+[8.977s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/GimbalCmd.idl
+[8.978s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/ShootCmd.idl
+[8.978s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/ChassisCmd.idl
+[8.978s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetColor.idl
+[8.978s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetMode.idl
+[8.979s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetMode.idl
+[8.979s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetCameraInfo.idl
+[8.979s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetTaskStatus.idl
+[8.979s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ControlTask.idl
+[8.980s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ExchangeAmmon.idl
+[8.980s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/referee/RefereeCmd.msg
+[8.980s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/referee/GameStatus.msg
+[8.981s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/referee/RobotStatus.msg
+[8.981s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/referee/RfidStatus.msg
+[8.982s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/referee/RfidStatusArray.msg
+[8.982s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/referee/ExchangeAmmon.msg
+[8.983s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/Gimbal.msg
+[8.983s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/GimbalCmd.msg
+[8.984s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/ShootCmd.msg
+[8.984s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/msg/ChassisCmd.msg
+[8.985s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetColor.srv
+[8.985s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetColor_Request.msg
+[8.985s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetColor_Response.msg
+[8.986s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetMode.srv
+[8.987s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetMode_Request.msg
+[8.987s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/SetMode_Response.msg
+[8.988s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetMode.srv
+[8.988s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetMode_Request.msg
+[8.989s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetMode_Response.msg
+[8.989s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetCameraInfo.srv
+[8.990s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetCameraInfo_Request.msg
+[8.990s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetCameraInfo_Response.msg
+[8.991s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetTaskStatus.srv
+[8.991s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetTaskStatus_Request.msg
+[8.992s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/GetTaskStatus_Response.msg
+[8.992s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ControlTask.srv
+[8.993s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ControlTask_Request.msg
+[8.994s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ControlTask_Response.msg
+[8.994s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ExchangeAmmon.srv
+[8.995s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ExchangeAmmon_Request.msg
+[8.995s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/srv/ExchangeAmmon_Response.msg
+[8.996s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/ament_index/resource_index/package_run_dependencies/rmoss_interfaces
+[8.997s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/ament_index/resource_index/parent_prefix_path/rmoss_interfaces
+[8.997s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/ament_prefix_path.sh
+[8.998s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/ament_prefix_path.dsv
+[8.998s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/path.sh
+[8.999s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/environment/path.dsv
+[9.000s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/local_setup.bash
+[9.000s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/local_setup.sh
+[9.001s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/local_setup.zsh
+[9.001s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/local_setup.dsv
+[9.002s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/package.dsv
+[9.017s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/ament_index/resource_index/packages/rmoss_interfaces
+[9.018s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rosidl_cmake-extras.cmake
+[9.018s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.018s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.019s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[9.020s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[9.020s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.021s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.021s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfacesConfig.cmake
+[9.022s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfacesConfig-version.cmake
+[9.022s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/package.xml
+[9.024s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_generator_c.so
+[9.025s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_generator_c.so" to ""
+[9.026s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_fastrtps_c.so
+[9.026s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[9.028s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[9.028s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.030s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_introspection_c.so
+[9.030s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[9.031s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_c.so
+[9.032s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_c.so" to ""
+[9.033s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_introspection_cpp.so
+[9.033s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[9.034s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_cpp.so
+[9.035s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_typesupport_cpp.so" to ""
+[9.093s] Listing '/home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces'...
+[9.093s] Listing '/home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/msg'...
+[9.093s] Listing '/home/rm/fzsd2025_V2/install/rmoss_interfaces/local/lib/python3.10/dist-packages/rmoss_interfaces/srv'...
+[9.098s] -- Installing: /home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_generator_py.so
+[9.098s] -- Set runtime path of "/home/rm/fzsd2025_V2/install/rmoss_interfaces/lib/librmoss_interfaces__rosidl_generator_py.so" to ""
+[9.099s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_generator_cExport.cmake
+[9.099s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_generator_cExport-release.cmake
+[9.100s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[9.100s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_typesupport_fastrtps_cExport-release.cmake
+[9.101s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_generator_cppExport.cmake
+[9.101s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.102s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[9.102s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[9.103s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_introspection_cExport-release.cmake
+[9.103s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_cExport.cmake
+[9.103s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_cExport-release.cmake
+[9.104s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[9.104s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_introspection_cppExport-release.cmake
+[9.104s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_cppExport.cmake
+[9.105s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/rmoss_interfaces__rosidl_typesupport_cppExport-release.cmake
+[9.105s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_generator_pyExport.cmake
+[9.106s] -- Up-to-date: /home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/cmake/export_rmoss_interfaces__rosidl_generator_pyExport-release.cmake
+[9.110s] Invoked command in '/home/rm/fzsd2025_V2/build/rmoss_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/rmoss_interfaces

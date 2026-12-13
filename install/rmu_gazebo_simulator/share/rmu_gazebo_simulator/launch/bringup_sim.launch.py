@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/src/fzsd2025_gazebo_simulator/rmu_gazebo_simulator/launch/bringup_sim.launch.py

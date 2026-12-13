@@ -1,0 +1,32 @@
+[0.007s] Invoking command in '/home/rm/fzsd2025_V2/build/point_lio': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/point_lio -- -j16 -l16
+[0.063s] [100%] Built target pointlio_mapping
+[0.082s] Invoked command in '/home/rm/fzsd2025_V2/build/point_lio' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/point_lio -- -j16 -l16
+[0.083s] Invoking command in '/home/rm/fzsd2025_V2/build/point_lio': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/point_lio
+[0.089s] -- Install configuration: "Release"
+[0.090s] -- Execute custom install script
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/lib/point_lio/pointlio_mapping
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/avia.yaml
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/horizon.yaml
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/mid360.yaml
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/ouster64.yaml
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/config/velody16.yaml
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/launch/point_lio.launch.py
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/rviz_cfg/.gitignore
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/rviz_cfg/loam_livox.rviz
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/ament_index/resource_index/package_run_dependencies/point_lio
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/ament_index/resource_index/parent_prefix_path/point_lio
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/ament_prefix_path.sh
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/ament_prefix_path.dsv
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/path.sh
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/environment/path.dsv
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.bash
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.sh
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.zsh
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/local_setup.dsv
+[0.093s] -- Symlinking: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/package.dsv
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/ament_index/resource_index/packages/point_lio
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/cmake/point_lioConfig.cmake
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/cmake/point_lioConfig-version.cmake
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/point_lio/share/point_lio/package.xml
+[0.103s] Invoked command in '/home/rm/fzsd2025_V2/build/point_lio' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025_V2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/point_lio

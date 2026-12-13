@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/rmoss_gz_resources/ament_cmake_core/rmoss_gz_resourcesConfig.cmake

@@ -1,0 +1,5 @@
+[ 16%] [32mBuilding CXX object CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/MecanumDrive2.dir/plugins/mecanum_drive2/MecanumDrive2.cc.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o[0m
+[ 66%] [32m[1mLinking CXX shared library libMecanumDrive2.so[0m
+[ 66%] Built target MecanumDrive2

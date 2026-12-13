@@ -1,0 +1,138 @@
+[0.014s] Invoking command in '/home/rm/fzsd2025_V2/build/rmoss_gz_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_gazebo_simulator/rmoss_gz_resources -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/rmoss_gz_resources
+[0.147s] -- The C compiler identification is GNU 11.4.0
+[0.183s] -- The CXX compiler identification is GNU 11.4.0
+[0.187s] -- Detecting C compiler ABI info
+[0.231s] -- Detecting C compiler ABI info - done
+[0.237s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.238s] -- Detecting C compile features
+[0.239s] -- Detecting C compile features - done
+[0.242s] -- Detecting CXX compiler ABI info
+[0.292s] -- Detecting CXX compiler ABI info - done
+[0.296s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.297s] -- Detecting CXX compile features
+[0.297s] -- Detecting CXX compile features - done
+[0.300s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.402s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.443s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.466s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.524s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.543s] -- Added test 'lint_cmake' to check CMake code style
+[0.547s] -- Added test 'xmllint' to check XML markup files
+[0.548s] -- Configuring done
+[0.549s] -- Generating done
+[0.550s] -- Build files have been written to: /home/rm/fzsd2025_V2/build/rmoss_gz_resources
+[0.554s] Invoked command in '/home/rm/fzsd2025_V2/build/rmoss_gz_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_gazebo_simulator/rmoss_gz_resources -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/rmoss_gz_resources
+[0.554s] Invoking command in '/home/rm/fzsd2025_V2/build/rmoss_gz_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/rmoss_gz_resources -- -j16 -l16
+[0.581s] Invoked command in '/home/rm/fzsd2025_V2/build/rmoss_gz_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/rmoss_gz_resources -- -j16 -l16
+[0.587s] Invoking command in '/home/rm/fzsd2025_V2/build/rmoss_gz_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/rmoss_gz_resources
+[0.594s] -- Install configuration: "Release"
+[0.594s] -- Execute custom install script
+[0.596s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/large_base.png
+[0.601s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/large_num1.png
+[0.609s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/large_num3.png
+[0.615s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/large_num4.png
+[0.620s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/large_num5.png
+[0.625s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/large_sentry.png
+[0.632s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_base.png
+[0.637s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_num1.png
+[0.642s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_num2.png
+[0.647s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_num3.png
+[0.654s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_num4.png
+[0.659s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_num5.png
+[0.664s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/materials/textures/small_outpost.png
+[0.670s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/armor_support_frame.stl
+[0.674s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/large_armor.stl
+[0.679s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/large_armor_light_bar.stl
+[0.686s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/large_armor_screw.stl
+[0.690s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/large_armor_target.stl
+[0.696s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/small_armor.dae
+[0.700s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/small_armor_light_bar.dae
+[0.707s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/meshes/small_armor_target.dae
+[0.714s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/model.config
+[0.719s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/model.sdf
+[0.724s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/model.sdf.xmacro
+[0.729s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/rm21_armor_module.def.xmacro
+[0.736s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_armor_module/thumbnails/rm21_armor_module.png
+[0.741s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/meshes/light_indicator_bar.dae
+[0.746s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/meshes/light_indicator_holder.dae
+[0.751s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/model.config
+[0.756s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/model.sdf
+[0.760s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/model.sdf.xmacro
+[0.765s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/rm21_light_indicator_module.def.xmacro
+[0.770s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_light_indicator_module/thumbnails/rm21_light_indicator_module.png
+[0.775s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/meshes/speed_monitor_17mm.dae
+[0.780s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/meshes/speed_monitor_17mm_light_bar.dae
+[0.786s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/meshes/speed_monitor_42mm.stl
+[0.791s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/meshes/speed_monitor_42mm_light_bar.stl
+[0.795s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/model.config
+[0.801s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/model.sdf
+[0.808s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/model.sdf.xmacro
+[0.815s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/rm21_speed_monitor_module.def.xmacro
+[0.821s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_speed_monitor_module/thumbnails/rm21_speed_monitor_module.png
+[0.826s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/meshes/video_transmitter.stl
+[0.833s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/meshes/video_transmitter_glass.stl
+[0.839s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/model.config
+[0.844s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/model.sdf
+[0.850s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/model.sdf.xmacro
+[0.855s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/rm21_video_transmitter_module.def.xmacro
+[0.862s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm21_video_transmitter_module/thumbnails/rm21_video_transmitter_module.png
+[0.869s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num1_0.png
+[0.874s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num1_1.png
+[0.879s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num1_2.png
+[0.887s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num1_3.png
+[0.894s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num2_0.png
+[0.902s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num2_1.png
+[0.907s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num2_2.png
+[0.912s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/materials/textures/ua_num2_3.png
+[0.916s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/model.config
+[0.921s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/model.sdf
+[0.927s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/model.sdf.xmacro
+[0.933s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/rm22_armor_module.def.xmacro
+[0.938s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_armor_module/thumbnails/rm22_armor_module.png
+[0.943s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_light_indicator_module/model.config
+[0.948s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_light_indicator_module/model.sdf
+[0.953s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_light_indicator_module/model.sdf.xmacro
+[0.959s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_light_indicator_module/rm22_light_indicator_module.def.xmacro
+[0.966s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_speed_monitor_module/model.config
+[0.971s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_speed_monitor_module/model.sdf
+[0.976s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_speed_monitor_module/model.sdf.xmacro
+[0.981s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_speed_monitor_module/rm22_speed_monitor_module.def.xmacro
+[0.985s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_video_transmitter_module/model.config
+[0.990s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_video_transmitter_module/model.sdf
+[0.995s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_video_transmitter_module/model.sdf.xmacro
+[1.000s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm22_video_transmitter_module/rm22_video_transmitter_module.def.xmacro
+[1.004s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_17mm/model.config
+[1.010s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_17mm/model.sdf
+[1.014s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_17mm/model.sdf.xmacro
+[1.019s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_17mm/rm_projectile.def.xmacro
+[1.025s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_42mm/model.config
+[1.030s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_42mm/model.sdf
+[1.036s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rm_projectile_42mm/model.sdf.xmacro
+[1.041s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/chassis_wheel.def.xmacro
+[1.048s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/meshes/chassis_base.dae
+[1.053s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/meshes/gimbal_pitch.dae
+[1.057s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/meshes/gimbal_yaw.dae
+[1.062s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/meshes/wheel_left.dae
+[1.067s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/meshes/wheel_right.dae
+[1.074s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/model.config
+[1.080s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/model.sdf
+[1.086s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/model.sdf.xmacro
+[1.091s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/rmua19_standard_robot.def.xmacro
+[1.096s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models/rmua19_standard_robot/thumbnails/rmua19_standard_robot.png
+[1.101s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/environment/gazebo.dsv
+[1.106s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/ament_index/resource_index/package_run_dependencies/rmoss_gz_resources
+[1.111s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/ament_index/resource_index/parent_prefix_path/rmoss_gz_resources
+[1.116s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/environment/ament_prefix_path.sh
+[1.121s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/environment/ament_prefix_path.dsv
+[1.126s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/environment/path.sh
+[1.132s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/environment/path.dsv
+[1.140s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/local_setup.bash
+[1.145s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/local_setup.sh
+[1.149s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/local_setup.zsh
+[1.154s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/local_setup.dsv
+[1.159s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/package.dsv
+[1.164s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/ament_index/resource_index/packages/rmoss_gz_resources
+[1.169s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/cmake/rmoss_gz_resourcesConfig.cmake
+[1.175s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/cmake/rmoss_gz_resourcesConfig-version.cmake
+[1.180s] -- Symlinking: /home/rm/fzsd2025_V2/install/rmoss_gz_resources/share/rmoss_gz_resources/package.xml
+[1.187s] Invoked command in '/home/rm/fzsd2025_V2/build/rmoss_gz_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/rmoss_gz_resources

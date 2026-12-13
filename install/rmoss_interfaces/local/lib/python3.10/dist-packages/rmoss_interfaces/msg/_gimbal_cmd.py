@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/rmoss_interfaces/rosidl_generator_py/rmoss_interfaces/msg/_gimbal_cmd.py

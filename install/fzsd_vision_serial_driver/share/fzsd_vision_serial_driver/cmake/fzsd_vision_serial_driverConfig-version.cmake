@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/fzsd_vision_serial_driver/ament_cmake_core/fzsd_vision_serial_driverConfig-version.cmake

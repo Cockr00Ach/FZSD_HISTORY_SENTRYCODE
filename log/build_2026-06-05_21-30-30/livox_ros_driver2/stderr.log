@@ -1,0 +1,4 @@
+gmake[2]: *** 正在删除文件“liblivox_ros_driver2.so”
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:536: liblivox_ros_driver2.so] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/livox_ros_driver2.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

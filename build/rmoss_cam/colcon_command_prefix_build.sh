@@ -1,0 +1,3 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/rm/fzsd2025_V2/install/rmoss_interfaces/share/rmoss_interfaces/package.sh"
+. "/home/rm/fzsd2025_V2/install/rmoss_util/share/rmoss_util/package.sh"

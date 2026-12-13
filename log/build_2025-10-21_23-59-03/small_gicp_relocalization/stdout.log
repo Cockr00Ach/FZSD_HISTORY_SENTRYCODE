@@ -1,0 +1,32 @@
+[35m[1mConsolidate compiler generated dependencies of target small_gicp_relocalization_node[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/small_gicp_relocalization.dir/src/small_gicp_relocalization.cpp.o[0m
+[ 75%] Built target small_gicp_relocalization_node
+[100%] [32m[1mLinking CXX shared library libsmall_gicp_relocalization.so[0m
+[100%] Built target small_gicp_relocalization
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/lib/small_gicp_relocalization/small_gicp_relocalization_node
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/include/small_gicp_relocalization/small_gicp_relocalization.hpp
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/library_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/library_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/lib/libsmall_gicp_relocalization.so
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/launch/small_gicp_relocalization_launch.py
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/ament_index/resource_index/package_run_dependencies/small_gicp_relocalization
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/ament_index/resource_index/parent_prefix_path/small_gicp_relocalization
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/ament_prefix_path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/path.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/path.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.bash
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.sh
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.zsh
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/package.dsv
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/ament_index/resource_index/packages/small_gicp_relocalization
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/ament_index/resource_index/rclcpp_components/small_gicp_relocalization
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/small_gicp_relocalizationConfig.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/small_gicp_relocalizationConfig-version.cmake
+-- Symlinking: /home/rm/fzsd2025_V2/install/small_gicp_relocalization/share/small_gicp_relocalization/package.xml

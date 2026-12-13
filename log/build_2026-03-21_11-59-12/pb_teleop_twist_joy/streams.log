@@ -1,0 +1,36 @@
+[0.009s] Invoking command in '/home/rm/fzsd2025_V2/build/pb_teleop_twist_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/pb_teleop_twist_joy -- -j16 -l16
+[0.065s] [ 25%] [32m[1mLinking CXX shared library libpb_teleop_twist_joy.so[0m
+[0.069s] [ 50%] [32m[1mLinking CXX executable pb_teleop_twist_joy_node[0m
+[0.144s] [ 75%] Built target pb_teleop_twist_joy_node
+[0.213s] [100%] Built target pb_teleop_twist_joy
+[0.224s] Invoked command in '/home/rm/fzsd2025_V2/build/pb_teleop_twist_joy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/pb_teleop_twist_joy -- -j16 -l16
+[0.226s] Invoking command in '/home/rm/fzsd2025_V2/build/pb_teleop_twist_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/pb_teleop_twist_joy
+[0.234s] -- Install configuration: "Release"
+[0.236s] -- Execute custom install script
+[0.236s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/lib/pb_teleop_twist_joy/pb_teleop_twist_joy_node
+[0.236s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/include/pb_teleop_twist_joy/pb_teleop_twist_joy.hpp
+[0.237s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/environment/library_path.sh
+[0.237s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/environment/library_path.dsv
+[0.238s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/lib/libpb_teleop_twist_joy.so
+[0.239s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/config/xbox.config.yaml
+[0.240s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/launch/pb_teleop_twist_joy_launch.py
+[0.241s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/ament_index/resource_index/package_run_dependencies/pb_teleop_twist_joy
+[0.241s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/ament_index/resource_index/parent_prefix_path/pb_teleop_twist_joy
+[0.241s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/environment/ament_prefix_path.sh
+[0.242s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/environment/ament_prefix_path.dsv
+[0.242s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/environment/path.sh
+[0.243s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/environment/path.dsv
+[0.243s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/local_setup.bash
+[0.244s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/local_setup.sh
+[0.244s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/local_setup.zsh
+[0.244s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/local_setup.dsv
+[0.244s] -- Symlinking: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/package.dsv
+[0.254s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/ament_index/resource_index/packages/pb_teleop_twist_joy
+[0.255s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/ament_index/resource_index/rclcpp_components/pb_teleop_twist_joy
+[0.255s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.256s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.256s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/cmake/ament_cmake_export_libraries-extras.cmake
+[0.256s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/cmake/pb_teleop_twist_joyConfig.cmake
+[0.257s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/cmake/pb_teleop_twist_joyConfig-version.cmake
+[0.257s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_teleop_twist_joy/share/pb_teleop_twist_joy/package.xml
+[0.262s] Invoked command in '/home/rm/fzsd2025_V2/build/pb_teleop_twist_joy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/pb_teleop_twist_joy

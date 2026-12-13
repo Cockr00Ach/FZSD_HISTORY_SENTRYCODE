@@ -1,0 +1,7 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/loam_interface_node.dir/rclcpp_components/node_main_loam_interface_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable loam_interface_node[0m
+[ 75%] Built target loam_interface_node
+gmake[2]: *** [CMakeFiles/loam_interface.dir/build.make:76: CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/loam_interface.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

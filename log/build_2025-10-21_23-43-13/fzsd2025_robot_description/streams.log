@@ -1,0 +1,57 @@
+[0.011s] Invoking command in '/home/rm/fzsd2025_V2/build/fzsd2025_robot_description': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/sdformat_tools:/home/rm/fzsd2025_V2/install/rmoss_gz_resources:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/rmoss_gz_resources:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble PATH=/home/rm/fzsd2025_V2/install/sdformat_tools/bin:${PATH} PYTHONPATH=/home/rm/fzsd2025_V2/build/sdformat_tools:/home/rm/fzsd2025_V2/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_robot_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/fzsd2025_robot_description
+[0.057s] -- The C compiler identification is GNU 11.4.0
+[0.098s] -- The CXX compiler identification is GNU 11.4.0
+[0.104s] -- Detecting C compiler ABI info
+[0.167s] -- Detecting C compiler ABI info - done
+[0.175s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.175s] -- Detecting C compile features
+[0.176s] -- Detecting C compile features - done
+[0.179s] -- Detecting CXX compiler ABI info
+[0.236s] -- Detecting CXX compiler ABI info - done
+[0.245s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.245s] -- Detecting CXX compile features
+[0.245s] -- Detecting CXX compile features - done
+[0.246s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.362s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.431s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.509s] -- Configuring done
+[0.510s] -- Generating done
+[0.511s] -- Build files have been written to: /home/rm/fzsd2025_V2/build/fzsd2025_robot_description
+[0.514s] Invoked command in '/home/rm/fzsd2025_V2/build/fzsd2025_robot_description' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/sdformat_tools:/home/rm/fzsd2025_V2/install/rmoss_gz_resources:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/rmoss_gz_resources:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble PATH=/home/rm/fzsd2025_V2/install/sdformat_tools/bin:${PATH} PYTHONPATH=/home/rm/fzsd2025_V2/build/sdformat_tools:/home/rm/fzsd2025_V2/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/rm/fzsd2025_V2/src/fzsd2025_robot_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025_V2/install/fzsd2025_robot_description
+[0.515s] Invoking command in '/home/rm/fzsd2025_V2/build/fzsd2025_robot_description': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/sdformat_tools:/home/rm/fzsd2025_V2/install/rmoss_gz_resources:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/rmoss_gz_resources:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble PATH=/home/rm/fzsd2025_V2/install/sdformat_tools/bin:${PATH} PYTHONPATH=/home/rm/fzsd2025_V2/build/sdformat_tools:/home/rm/fzsd2025_V2/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/fzsd2025_robot_description -- -j16 -l16
+[0.555s] Invoked command in '/home/rm/fzsd2025_V2/build/fzsd2025_robot_description' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/sdformat_tools:/home/rm/fzsd2025_V2/install/rmoss_gz_resources:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/rmoss_gz_resources:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble PATH=/home/rm/fzsd2025_V2/install/sdformat_tools/bin:${PATH} PYTHONPATH=/home/rm/fzsd2025_V2/build/sdformat_tools:/home/rm/fzsd2025_V2/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/fzsd2025_robot_description -- -j16 -l16
+[0.556s] Invoking command in '/home/rm/fzsd2025_V2/build/fzsd2025_robot_description': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/sdformat_tools:/home/rm/fzsd2025_V2/install/rmoss_gz_resources:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/rmoss_gz_resources:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble PATH=/home/rm/fzsd2025_V2/install/sdformat_tools/bin:${PATH} PYTHONPATH=/home/rm/fzsd2025_V2/build/sdformat_tools:/home/rm/fzsd2025_V2/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/fzsd2025_robot_description
+[0.564s] -- Install configuration: "Release"
+[0.564s] -- Execute custom install script
+[0.565s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//launch/robot_description_launch.py
+[0.575s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/industrial_camera/meshes/industrial_camera.dae
+[0.582s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/industrial_camera/model.config
+[0.588s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/industrial_camera/model.sdf
+[0.594s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/industrial_camera/model.sdf.xmacro
+[0.601s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/mid360/meshes/mid360.dae
+[0.610s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/mid360/model.config
+[0.618s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/mid360/model.sdf
+[0.624s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/mid360/model.sdf.xmacro
+[0.630s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/rplidar_a2/meshes/rplidar_a2.dae
+[0.636s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/rplidar_a2/model.config
+[0.645s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/rplidar_a2/model.sdf
+[0.651s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/models/rplidar_a2/model.sdf.xmacro
+[0.657s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//resource/xmacro/fzsd2025_sentry_robot.sdf.xmacro
+[0.667s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description//rviz/visualize_robot.rviz
+[0.674s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/environment/gazebo.dsv
+[0.680s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/ament_index/resource_index/package_run_dependencies/fzsd2025_robot_description
+[0.687s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/ament_index/resource_index/parent_prefix_path/fzsd2025_robot_description
+[0.696s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/environment/ament_prefix_path.sh
+[0.702s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/environment/ament_prefix_path.dsv
+[0.707s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/environment/path.sh
+[0.716s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/environment/path.dsv
+[0.725s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/local_setup.bash
+[0.731s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/local_setup.sh
+[0.740s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/local_setup.zsh
+[0.749s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/local_setup.dsv
+[0.755s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/package.dsv
+[0.761s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/ament_index/resource_index/packages/fzsd2025_robot_description
+[0.767s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/cmake/fzsd2025_robot_descriptionConfig.cmake
+[0.772s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/cmake/fzsd2025_robot_descriptionConfig-version.cmake
+[0.778s] -- Symlinking: /home/rm/fzsd2025_V2/install/fzsd2025_robot_description/share/fzsd2025_robot_description/package.xml
+[0.786s] Invoked command in '/home/rm/fzsd2025_V2/build/fzsd2025_robot_description' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025_V2/install/sdformat_tools:/home/rm/fzsd2025_V2/install/rmoss_gz_resources:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025_V2/install/rmoss_gz_resources:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble PATH=/home/rm/fzsd2025_V2/install/sdformat_tools/bin:${PATH} PYTHONPATH=/home/rm/fzsd2025_V2/build/sdformat_tools:/home/rm/fzsd2025_V2/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/fzsd2025_robot_description

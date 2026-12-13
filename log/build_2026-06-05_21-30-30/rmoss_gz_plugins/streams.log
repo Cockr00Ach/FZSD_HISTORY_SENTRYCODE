@@ -1,0 +1,11 @@
+[0.018s] Invoking command in '/home/rm/fzsd2025_V2/build/rmoss_gz_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/rmoss_gz_plugins -- -j16 -l16
+[0.309s] [ 16%] [32mBuilding CXX object CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o[0m
+[0.309s] [ 33%] [32mBuilding CXX object CMakeFiles/MecanumDrive2.dir/plugins/mecanum_drive2/MecanumDrive2.cc.o[0m
+[0.310s] [ 50%] [32mBuilding CXX object CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o[0m
+[16.334s] [ 66%] [32m[1mLinking CXX shared library libMecanumDrive2.so[0m
+[16.662s] [ 66%] Built target MecanumDrive2
+[16.963s] gmake[2]: *** [CMakeFiles/LightBarController.dir/build.make:76: CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o] 中断
+[16.963s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/LightBarController.dir/all] 中断
+[16.963s] gmake[2]: *** [CMakeFiles/ProjectileShooter.dir/build.make:76: CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o] 中断
+[16.964s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ProjectileShooter.dir/all] 中断
+[16.964s] gmake: *** [Makefile:146: all] 中断

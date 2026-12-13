@@ -1,0 +1,10 @@
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/uninstall.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/point_lio_uninstall.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/pointlio_mapping.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/test.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/edit_cache.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/rebuild_cache.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/list_install_components.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/install.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/install/local.dir
+/home/rm/fzsd2025_V2/build/point_lio/CMakeFiles/install/strip.dir

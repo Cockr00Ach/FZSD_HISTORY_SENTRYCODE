@@ -1,0 +1,39 @@
+[0.032s] Invoking command in '/home/rm/fzsd2025_V2/build/pb_nav2_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/pb_nav2_plugins -- -j16 -l16
+[0.115s] [ 20%] [32m[1mLinking CXX shared library libpb_back_up_frees_space_behavior.so[0m
+[0.466s] [ 40%] Built target pb_back_up_frees_space_behavior
+[0.504s] [ 60%] [32m[1mLinking CXX shared library liblayers.so[0m
+[0.951s] [100%] Built target layers
+[0.962s] Invoked command in '/home/rm/fzsd2025_V2/build/pb_nav2_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/pb_nav2_plugins -- -j16 -l16
+[0.965s] Invoking command in '/home/rm/fzsd2025_V2/build/pb_nav2_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/pb_nav2_plugins
+[0.971s] -- Install configuration: "Release"
+[0.971s] -- Execute custom install script
+[0.972s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins//behavior_plugin.xml
+[0.972s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins//costmap_plugins.xml
+[0.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/include/pb_nav2_plugins/behaviors/back_up_free_space.hpp
+[0.973s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/include/pb_nav2_plugins/layers/intensity_obstacle_layer.hpp
+[0.974s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/include/pb_nav2_plugins/layers/intensity_voxel_layer.hpp
+[0.974s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/library_path.sh
+[0.974s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/library_path.dsv
+[0.975s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/lib/libpb_back_up_frees_space_behavior.so
+[0.975s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/lib/liblayers.so
+[0.975s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/ament_index/resource_index/package_run_dependencies/pb_nav2_plugins
+[0.975s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/ament_index/resource_index/parent_prefix_path/pb_nav2_plugins
+[0.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/ament_prefix_path.sh
+[0.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/ament_prefix_path.dsv
+[0.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/path.sh
+[0.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/path.dsv
+[0.976s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.bash
+[0.977s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.sh
+[0.977s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.zsh
+[0.977s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.dsv
+[0.977s] -- Symlinking: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/package.dsv
+[0.987s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/ament_index/resource_index/packages/pb_nav2_plugins
+[0.988s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/ament_index/resource_index/nav2_core__pluginlib__plugin/pb_nav2_plugins
+[0.988s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/ament_index/resource_index/nav2_costmap_2d__pluginlib__plugin/pb_nav2_plugins
+[0.988s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.989s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.989s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/ament_cmake_export_libraries-extras.cmake
+[0.989s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/pb_nav2_pluginsConfig.cmake
+[0.989s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/pb_nav2_pluginsConfig-version.cmake
+[0.990s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/pb_nav2_plugins/share/pb_nav2_plugins/package.xml
+[0.993s] Invoked command in '/home/rm/fzsd2025_V2/build/pb_nav2_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/pb_nav2_plugins

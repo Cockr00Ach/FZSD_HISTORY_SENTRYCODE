@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/small_gicp_relocalization/ament_cmake_core/small_gicp_relocalizationConfig-version.cmake

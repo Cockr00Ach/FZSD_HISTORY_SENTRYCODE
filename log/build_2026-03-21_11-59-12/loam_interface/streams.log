@@ -1,0 +1,35 @@
+[0.013s] Invoking command in '/home/rm/fzsd2025_V2/build/loam_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/loam_interface -- -j16 -l16
+[0.103s] [ 25%] [32m[1mLinking CXX executable loam_interface_node[0m
+[0.116s] [ 50%] [32m[1mLinking CXX shared library libloam_interface.so[0m
+[0.215s] [ 75%] Built target loam_interface_node
+[0.575s] [100%] Built target loam_interface
+[0.584s] Invoked command in '/home/rm/fzsd2025_V2/build/loam_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/loam_interface -- -j16 -l16
+[0.585s] Invoking command in '/home/rm/fzsd2025_V2/build/loam_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/loam_interface
+[0.593s] -- Install configuration: "Release"
+[0.594s] -- Execute custom install script
+[0.595s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/lib/loam_interface/loam_interface_node
+[0.596s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/include/loam_interface/loam_interface.hpp
+[0.596s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/environment/library_path.sh
+[0.596s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/environment/library_path.dsv
+[0.596s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/lib/libloam_interface.so
+[0.597s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/launch/loam_interface_launch.py
+[0.597s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/ament_index/resource_index/package_run_dependencies/loam_interface
+[0.598s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/ament_index/resource_index/parent_prefix_path/loam_interface
+[0.598s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/environment/ament_prefix_path.sh
+[0.598s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/environment/ament_prefix_path.dsv
+[0.599s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/environment/path.sh
+[0.599s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/environment/path.dsv
+[0.599s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/local_setup.bash
+[0.599s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/local_setup.sh
+[0.599s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/local_setup.zsh
+[0.599s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/local_setup.dsv
+[0.599s] -- Symlinking: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/package.dsv
+[0.606s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/ament_index/resource_index/packages/loam_interface
+[0.606s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/ament_index/resource_index/rclcpp_components/loam_interface
+[0.606s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.606s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.606s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[0.607s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/cmake/loam_interfaceConfig.cmake
+[0.607s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/cmake/loam_interfaceConfig-version.cmake
+[0.607s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/loam_interface/share/loam_interface/package.xml
+[0.617s] Invoked command in '/home/rm/fzsd2025_V2/build/loam_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/loam_interface

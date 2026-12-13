@@ -1,0 +1,1 @@
+/home/rm/fzsd2025_V2/build/fzsd_rm_interfaces/rosidl_generator_cpp/fzsd_rm_interfaces/msg/detail/game_robot_hp__struct.hpp

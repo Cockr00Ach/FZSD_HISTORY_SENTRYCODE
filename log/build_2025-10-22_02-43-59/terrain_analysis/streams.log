@@ -1,0 +1,34 @@
+[0.023s] Invoking command in '/home/rm/fzsd2025_V2/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/terrain_analysis -- -j16 -l16
+[0.050s] [35m[1mConsolidate compiler generated dependencies of target terrain_analysis[0m
+[0.060s] [ 50%] Built target terrain_analysis_node
+[0.066s] [100%] Built target terrain_analysis
+[0.072s] Invoked command in '/home/rm/fzsd2025_V2/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025_V2/build/terrain_analysis -- -j16 -l16
+[0.075s] Invoking command in '/home/rm/fzsd2025_V2/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/terrain_analysis
+[0.081s] -- Install configuration: "Release"
+[0.082s] -- Execute custom install script
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/lib/terrain_analysis/terrain_analysis_node
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/include/terrain_analysis/terrain_analysis.hpp
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/library_path.sh
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/library_path.dsv
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/lib/libterrain_analysis.so
+[0.084s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/launch/terrain_analysis_launch.py
+[0.085s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/package_run_dependencies/terrain_analysis
+[0.085s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/parent_prefix_path/terrain_analysis
+[0.085s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/ament_prefix_path.sh
+[0.086s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/ament_prefix_path.dsv
+[0.086s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/path.sh
+[0.086s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/environment/path.dsv
+[0.087s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.bash
+[0.087s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.sh
+[0.087s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.zsh
+[0.087s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/local_setup.dsv
+[0.088s] -- Symlinking: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/package.dsv
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/packages/terrain_analysis
+[0.091s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/ament_index/resource_index/rclcpp_components/terrain_analysis
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.092s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_libraries-extras.cmake
+[0.093s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/terrain_analysisConfig.cmake
+[0.093s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/cmake/terrain_analysisConfig-version.cmake
+[0.093s] -- Up-to-date symlink: /home/rm/fzsd2025_V2/install/terrain_analysis/share/terrain_analysis/package.xml
+[0.112s] Invoked command in '/home/rm/fzsd2025_V2/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025_V2/build/terrain_analysis

@@ -1,0 +1,11 @@
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[1]: *** [CMakeFiles/Makefile2:141：CMakeFiles/MecanumDrive2.dir/all] 错误 2
+gmake[2]: *** [CMakeFiles/ProjectileShooter.dir/build.make:76: CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ProjectileShooter.dir/all] 中断
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[1]: *** [CMakeFiles/Makefile2:193：CMakeFiles/LightBarController.dir/all] 错误 2
+gmake: *** [Makefile:146: all] 中断

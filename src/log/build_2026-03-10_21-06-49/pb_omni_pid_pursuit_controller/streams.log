@@ -1,0 +1,82 @@
+[0.005s] Invoking command in '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller
+[0.043s] -- The C compiler identification is GNU 11.4.0
+[0.080s] -- The CXX compiler identification is GNU 11.4.0
+[0.085s] -- Detecting C compiler ABI info
+[0.134s] -- Detecting C compiler ABI info - done
+[0.139s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.139s] -- Detecting C compile features
+[0.139s] -- Detecting C compile features - done
+[0.141s] -- Detecting CXX compiler ABI info
+[0.195s] -- Detecting CXX compiler ABI info - done
+[0.201s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.201s] -- Detecting CXX compile features
+[0.201s] -- Detecting CXX compile features - done
+[0.203s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.308s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.346s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.428s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.431s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.436s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.443s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.453s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.480s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.481s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.538s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.555s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.581s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.586s] -- Looking for pthread.h
+[0.634s] -- Looking for pthread.h - found
+[0.634s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.684s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.685s] -- Found Threads: TRUE  
+[0.864s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.864s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.968s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.985s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.985s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.986s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller/include
+[0.986s] -- Configured cppcheck exclude dirs and/or files: 
+[0.986s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.986s] -- Configured cpplint exclude dirs and/or files: 
+[0.987s] -- Added test 'lint_cmake' to check CMake code style
+[0.987s] -- Added test 'xmllint' to check XML markup files
+[0.988s] -- Added test 'clang_format' to check C / C++ code style
+[0.989s] -- Configuring done
+[1.015s] -- Generating done
+[1.019s] -- Build files have been written to: /home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller
+[1.026s] Invoked command in '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller
+[1.027s] Invoking command in '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller -- -j16 -l16
+[1.071s] [ 33%] [32mBuilding CXX object CMakeFiles/pb_omni_pid_pursuit_controller.dir/src/omni_pid_pursuit_controller.cpp.o[0m
+[1.071s] [ 66%] [32mBuilding CXX object CMakeFiles/pb_omni_pid_pursuit_controller.dir/src/pid.cpp.o[0m
+[5.801s] [100%] [32m[1mLinking CXX shared library libpb_omni_pid_pursuit_controller.so[0m
+[5.986s] [100%] Built target pb_omni_pid_pursuit_controller
+[5.996s] Invoked command in '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller -- -j16 -l16
+[5.997s] Invoking command in '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller
+[6.003s] -- Install configuration: "Release"
+[6.004s] -- Execute custom install script
+[6.004s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller//pb_omni_pid_pursuit_controller.xml
+[6.012s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/omni_pid_pursuit_controller.hpp
+[6.020s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/pid.hpp
+[6.026s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/library_path.sh
+[6.031s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/library_path.dsv
+[6.038s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/lib/libpb_omni_pid_pursuit_controller.so
+[6.043s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/package_run_dependencies/pb_omni_pid_pursuit_controller
+[6.049s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/parent_prefix_path/pb_omni_pid_pursuit_controller
+[6.054s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/ament_prefix_path.sh
+[6.060s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/ament_prefix_path.dsv
+[6.067s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/path.sh
+[6.073s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/path.dsv
+[6.079s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.bash
+[6.084s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.sh
+[6.091s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.zsh
+[6.098s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.dsv
+[6.105s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.dsv
+[6.114s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/packages/pb_omni_pid_pursuit_controller
+[6.120s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/pb_omni_pid_pursuit_controller
+[6.125s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.131s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.139s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/ament_cmake_export_libraries-extras.cmake
+[6.146s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/pb_omni_pid_pursuit_controllerConfig.cmake
+[6.153s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/pb_omni_pid_pursuit_controllerConfig-version.cmake
+[6.159s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.xml
+[6.165s] Invoked command in '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller

@@ -1,0 +1,90 @@
+[0.004s] Invoking command in '/home/rm/fzsd2025/build/rmoss_projectile_motion': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/rmoss_projectile_motion
+[0.043s] -- The C compiler identification is GNU 11.4.0
+[0.075s] -- The CXX compiler identification is GNU 11.4.0
+[0.080s] -- Detecting C compiler ABI info
+[0.162s] -- Detecting C compiler ABI info - done
+[0.167s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.167s] -- Detecting C compile features
+[0.167s] -- Detecting C compile features - done
+[0.169s] -- Detecting CXX compiler ABI info
+[0.222s] -- Detecting CXX compiler ABI info - done
+[0.229s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.229s] -- Detecting CXX compile features
+[0.229s] -- Detecting CXX compile features - done
+[0.232s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.332s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.369s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.384s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.408s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.410s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.415s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.421s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.430s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.455s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.456s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.510s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.527s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.552s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.557s] -- Looking for pthread.h
+[0.604s] -- Looking for pthread.h - found
+[0.604s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.652s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.653s] -- Found Threads: TRUE  
+[0.684s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.688s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.689s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.698s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.746s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.749s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.749s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion/include
+[0.750s] -- Configured cppcheck exclude dirs and/or files: 
+[0.750s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.750s] -- Configured cpplint exclude dirs and/or files: 
+[0.750s] -- Added test 'lint_cmake' to check CMake code style
+[0.751s] -- Added test 'uncrustify' to check C / C++ code style
+[0.751s] -- Configured uncrustify additional arguments: 
+[0.751s] -- Added test 'xmllint' to check XML markup files
+[0.752s] -- Configuring done
+[0.757s] -- Generating done
+[0.759s] -- Build files have been written to: /home/rm/fzsd2025/build/rmoss_projectile_motion
+[0.766s] Invoked command in '/home/rm/fzsd2025/build/rmoss_projectile_motion' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/rmoss_projectile_motion
+[0.766s] Invoking command in '/home/rm/fzsd2025/build/rmoss_projectile_motion': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/rmoss_projectile_motion -- -j16 -l16
+[0.802s] [ 40%] Building CXX object CMakeFiles/rmoss_projectile_motion.dir/src/gimbal_transform_tool.cpp.o
+[0.802s] [ 40%] Building CXX object CMakeFiles/rmoss_projectile_motion.dir/src/gaf_projectile_solver.cpp.o
+[0.803s] [ 80%] Building CXX object CMakeFiles/rmoss_projectile_motion.dir/src/gravity_projectile_solver.cpp.o
+[0.803s] [ 80%] Building CXX object CMakeFiles/rmoss_projectile_motion.dir/src/iterative_projectile_tool.cpp.o
+[1.546s] [100%] Linking CXX shared library librmoss_projectile_motion.so
+[1.617s] [100%] Built target rmoss_projectile_motion
+[1.625s] Invoked command in '/home/rm/fzsd2025/build/rmoss_projectile_motion' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/rmoss_projectile_motion -- -j16 -l16
+[1.626s] Invoking command in '/home/rm/fzsd2025/build/rmoss_projectile_motion': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/rmoss_projectile_motion
+[1.632s] -- Install configuration: "Release"
+[1.633s] -- Execute custom install script
+[1.633s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/include/rmoss_projectile_motion/gaf_projectile_solver.hpp
+[1.640s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/include/rmoss_projectile_motion/gimbal_transform_tool.hpp
+[1.645s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/include/rmoss_projectile_motion/gravity_projectile_solver.hpp
+[1.650s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/include/rmoss_projectile_motion/iterative_projectile_tool.hpp
+[1.657s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/include/rmoss_projectile_motion/projectile_solver_interface.hpp
+[1.662s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/environment/library_path.sh
+[1.667s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/environment/library_path.dsv
+[1.671s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/ament_index/resource_index/package_run_dependencies/rmoss_projectile_motion
+[1.676s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/ament_index/resource_index/parent_prefix_path/rmoss_projectile_motion
+[1.682s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/environment/ament_prefix_path.sh
+[1.688s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/environment/ament_prefix_path.dsv
+[1.695s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/environment/path.sh
+[1.699s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/environment/path.dsv
+[1.704s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/local_setup.bash
+[1.709s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/local_setup.sh
+[1.715s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/local_setup.zsh
+[1.721s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/local_setup.dsv
+[1.727s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/package.dsv
+[1.732s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/ament_index/resource_index/packages/rmoss_projectile_motion
+[1.738s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/cmake/ament_cmake_export_targets-extras.cmake
+[1.744s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.749s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/cmake/rmoss_projectile_motionConfig.cmake
+[1.754s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/cmake/rmoss_projectile_motionConfig-version.cmake
+[1.761s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/package.xml
+[1.767s] -- Installing: /home/rm/fzsd2025/install/rmoss_projectile_motion/lib/librmoss_projectile_motion.so
+[1.767s] -- Set runtime path of "/home/rm/fzsd2025/install/rmoss_projectile_motion/lib/librmoss_projectile_motion.so" to ""
+[1.767s] -- Installing: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/cmake/rmoss_projectile_motionExport.cmake
+[1.767s] -- Installing: /home/rm/fzsd2025/install/rmoss_projectile_motion/share/rmoss_projectile_motion/cmake/rmoss_projectile_motionExport-release.cmake
+[1.768s] Invoked command in '/home/rm/fzsd2025/build/rmoss_projectile_motion' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/rmoss_projectile_motion

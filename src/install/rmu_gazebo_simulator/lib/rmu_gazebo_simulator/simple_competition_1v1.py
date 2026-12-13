@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py

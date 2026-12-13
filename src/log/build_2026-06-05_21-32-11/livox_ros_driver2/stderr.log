@@ -1,0 +1,27 @@
+gmake[2]: *** 正在删除文件“liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so”
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:76: CMakeFiles/livox_ros_driver2.dir/src/livox_ros_driver2.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:132: CMakeFiles/livox_ros_driver2.dir/src/lds_lidar.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:174: CMakeFiles/livox_ros_driver2.dir/src/comm/semaphore.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:188: CMakeFiles/livox_ros_driver2.dir/src/comm/lidar_imu_data_queue.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:202: CMakeFiles/livox_ros_driver2.dir/src/comm/cache_index.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:160: CMakeFiles/livox_ros_driver2.dir/src/comm/ldq.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/build.make:144: CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:373: CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/all] 中断
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:104: CMakeFiles/livox_ros_driver2.dir/src/driver_node.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:118: CMakeFiles/livox_ros_driver2.dir/src/lds.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:216: CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:621：CMakeFiles/livox_ros_driver2_node.dir/all] 错误 2
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:90: CMakeFiles/livox_ros_driver2.dir/src/lddc.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/build.make:144: CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o] 中断
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[1]: *** [CMakeFiles/Makefile2:347：CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/all] 错误 2
+gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:146: CMakeFiles/livox_ros_driver2.dir/src/comm/comm.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/livox_ros_driver2.dir/all] 中断
+gmake[2]: *** [CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/build.make:178: liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:243: CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

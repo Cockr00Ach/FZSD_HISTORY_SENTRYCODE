@@ -1,0 +1,1 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/rm/fzsd20251/src/build/ign_sim_pointcloud_tool/CMakeCache.txt is different than the directory /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m

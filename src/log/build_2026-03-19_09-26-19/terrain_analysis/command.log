@@ -1,0 +1,4 @@
+Invoking command in '/home/rm/fzsd2025/src/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/terrain_analysis -- -j16 -l16
+Invoked command in '/home/rm/fzsd2025/src/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/terrain_analysis -- -j16 -l16
+Invoking command in '/home/rm/fzsd2025/src/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/terrain_analysis
+Invoked command in '/home/rm/fzsd2025/src/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/terrain_analysis

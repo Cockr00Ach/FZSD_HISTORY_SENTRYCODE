@@ -1,0 +1,52 @@
+[  0%] Built target rmoss_interfaces__cpp
+[  0%] Built target ament_cmake_python_symlink_rmoss_interfaces
+[ 12%] Built target rmoss_interfaces__rosidl_generator_c
+[ 13%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/referee_cmd__type_support.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/robot_status__type_support.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/game_status__type_support.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/rfid_status__type_support.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/exchange_ammon__type_support.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/referee_cmd__type_support.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/rfid_status_array__type_support.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/gimbal__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/gimbal_cmd__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/referee_cmd__type_support.cpp.o[0m
+[ 31%] Built target rmoss_interfaces__rosidl_typesupport_introspection_c
+[ 32%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/rfid_status__type_support.cpp.o[0m
+[ 44%] Built target rmoss_interfaces__rosidl_typesupport_c
+[ 44%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/referee_cmd__type_support_c.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/game_status__type_support_c.cpp.o[0m
+running egg_info
+writing rmoss_interfaces.egg-info/PKG-INFO
+writing dependency_links to rmoss_interfaces.egg-info/dependency_links.txt
+writing top-level names to rmoss_interfaces.egg-info/top_level.txt
+reading manifest file 'rmoss_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'rmoss_interfaces.egg-info/SOURCES.txt'
+[ 45%] Built target ament_cmake_python_build_rmoss_interfaces_egg
+[ 46%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/robot_status__type_support_c.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/game_status__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/robot_status__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/rfid_status__type_support_c.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/rfid_status_array__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/rfid_status__type_support.cpp.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/rfid_status_array__type_support_c.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/exchange_ammon__type_support.cpp.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/rfid_status_array__type_support.cpp.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/gimbal__type_support.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/shoot_cmd__type_support.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/gimbal_cmd__type_support.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/msg/detail/chassis_cmd__type_support.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/shoot_cmd__type_support.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/exchange_ammon__type_support_c.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/msg/detail/dds_fastrtps/chassis_cmd__type_support.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/exchange_ammon__type_support.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/gimbal__type_support.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/set_color__type_support.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/set_mode__type_support.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/dds_fastrtps/get_mode__type_support.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/gimbal__type_support_c.cpp.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/gimbal_cmd__type_support_c.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rmoss_interfaces/srv/detail/set_color__type_support.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/rmoss_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rmoss_interfaces/msg/gimbal_cmd__type_support.cpp.o[0m

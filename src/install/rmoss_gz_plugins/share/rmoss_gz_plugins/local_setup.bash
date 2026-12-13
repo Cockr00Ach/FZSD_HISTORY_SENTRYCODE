@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_gz_plugins/ament_cmake_environment_hooks/local_setup.bash

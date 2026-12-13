@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_typesupport_fastrtps_cpp/rmoss_interfaces/srv/detail/get_mode__rosidl_typesupport_fastrtps_cpp.hpp

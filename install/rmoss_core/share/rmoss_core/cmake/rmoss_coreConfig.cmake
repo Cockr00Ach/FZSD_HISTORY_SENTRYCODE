@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_core/ament_cmake_core/rmoss_coreConfig.cmake

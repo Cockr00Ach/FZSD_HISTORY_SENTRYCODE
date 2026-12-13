@@ -1,0 +1,8 @@
+source;share/setcmdtree/hook/cmake_prefix_path.ps1
+source;share/setcmdtree/hook/cmake_prefix_path.dsv
+source;share/setcmdtree/hook/cmake_prefix_path.sh
+source;share/setcmdtree/local_setup.bash
+source;share/setcmdtree/local_setup.dsv
+source;share/setcmdtree/local_setup.ps1
+source;share/setcmdtree/local_setup.sh
+source;share/setcmdtree/local_setup.zsh

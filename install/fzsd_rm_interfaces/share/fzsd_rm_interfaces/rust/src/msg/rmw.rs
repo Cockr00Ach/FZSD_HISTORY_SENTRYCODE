@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/fzsd_rm_interfaces/rosidl_generator_rs/fzsd_rm_interfaces/rust/src/msg/rmw.rs

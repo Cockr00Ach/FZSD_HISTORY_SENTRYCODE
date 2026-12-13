@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from vision_interfaces/msg/GameState.msg
+// generated code does not contain a copyright notice
+
+
+module vision_interfaces {
+  module msg {
+    struct GameState {
+      int32 current_robot_quantity;
+
+      int32 blood_warn_state;
+
+      int32 game_process;
+
+      float current_state_left_time;
+
+      uint8 is_success_ourpreempt;
+
+      uint8 is_success_enemypreempt;
+    };
+  };
+};

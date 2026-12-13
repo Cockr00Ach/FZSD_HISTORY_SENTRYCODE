@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_generator_cpp/rmoss_interfaces/srv/detail/get_camera_info__struct.hpp

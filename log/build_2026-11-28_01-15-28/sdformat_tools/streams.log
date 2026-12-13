@@ -1,0 +1,25 @@
+[0.564s] Invoking command in '/home/rm/fzsd2025/build/sdformat_tools': PYTHONPATH=/home/rm/fzsd2025/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/build/sdformat_tools/build --no-deps symlink_data
+[0.708s] running develop
+[0.789s] running egg_info
+[0.789s] creating sdformat_tools.egg-info
+[0.789s] writing sdformat_tools.egg-info/PKG-INFO
+[0.789s] writing dependency_links to sdformat_tools.egg-info/dependency_links.txt
+[0.789s] writing entry points to sdformat_tools.egg-info/entry_points.txt
+[0.789s] writing requirements to sdformat_tools.egg-info/requires.txt
+[0.789s] writing top-level names to sdformat_tools.egg-info/top_level.txt
+[0.789s] writing manifest file 'sdformat_tools.egg-info/SOURCES.txt'
+[0.799s] reading manifest file 'sdformat_tools.egg-info/SOURCES.txt'
+[0.799s] writing manifest file 'sdformat_tools.egg-info/SOURCES.txt'
+[0.799s] running build_ext
+[0.799s] Creating /home/rm/fzsd2025/install/sdformat_tools/lib/python3.10/site-packages/sdformat-tools.egg-link (link to .)
+[0.799s] Installing sdf2urdf script to /home/rm/fzsd2025/install/sdformat_tools/bin
+[0.799s] Installing xmacro4sdf script to /home/rm/fzsd2025/install/sdformat_tools/bin
+[0.799s] 
+[0.799s] Installed /home/rm/fzsd2025/build/sdformat_tools
+[0.799s] running symlink_data
+[0.799s] creating /home/rm/fzsd2025/install/sdformat_tools/share/ament_index
+[0.799s] creating /home/rm/fzsd2025/install/sdformat_tools/share/ament_index/resource_index
+[0.799s] creating /home/rm/fzsd2025/install/sdformat_tools/share/ament_index/resource_index/packages
+[0.800s] symbolically linking /home/rm/fzsd2025/build/sdformat_tools/resource/sdformat_tools -> /home/rm/fzsd2025/install/sdformat_tools/share/ament_index/resource_index/packages
+[0.800s] symbolically linking /home/rm/fzsd2025/build/sdformat_tools/package.xml -> /home/rm/fzsd2025/install/sdformat_tools/share/sdformat_tools
+[0.808s] Invoked command in '/home/rm/fzsd2025/build/sdformat_tools' returned '0': PYTHONPATH=/home/rm/fzsd2025/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/build/sdformat_tools/build --no-deps symlink_data

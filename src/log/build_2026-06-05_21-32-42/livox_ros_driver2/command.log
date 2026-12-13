@@ -1,0 +1,1 @@
+Invoking command in '/home/rm/fzsd2025/src/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/livox_ros_driver2

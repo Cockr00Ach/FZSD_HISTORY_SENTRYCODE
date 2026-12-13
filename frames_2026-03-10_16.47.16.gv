@@ -1,0 +1,30 @@
+digraph G {
+"chassis" -> "front_left_wheel"[label=" Broadcaster: default_authority\nAverage rate: 131.895\nBuffer length: 3.025\nMost recent transform: 1773132436.104304\nOldest transform: 1773132433.079164\n"];
+"base_footprint" -> "chassis"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "front_right_wheel"[label=" Broadcaster: default_authority\nAverage rate: 131.895\nBuffer length: 3.025\nMost recent transform: 1773132436.104304\nOldest transform: 1773132433.079164\n"];
+"gimbal_yaw" -> "gimbal_pitch"[label=" Broadcaster: default_authority\nAverage rate: 131.895\nBuffer length: 3.025\nMost recent transform: 1773132436.104304\nOldest transform: 1773132433.079164\n"];
+"chassis" -> "gimbal_yaw"[label=" Broadcaster: default_authority\nAverage rate: 131.895\nBuffer length: 3.025\nMost recent transform: 1773132436.104304\nOldest transform: 1773132433.079164\n"];
+"chassis" -> "rear_left_wheel"[label=" Broadcaster: default_authority\nAverage rate: 131.895\nBuffer length: 3.025\nMost recent transform: 1773132436.104304\nOldest transform: 1773132433.079164\n"];
+"chassis" -> "rear_right_wheel"[label=" Broadcaster: default_authority\nAverage rate: 131.895\nBuffer length: 3.025\nMost recent transform: 1773132436.104304\nOldest transform: 1773132433.079164\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"armor_support_frame_0" -> "armor_0"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "armor_support_frame_0"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"armor_support_frame_1" -> "armor_1"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "armor_support_frame_1"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"armor_support_frame_2" -> "armor_2"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "armor_support_frame_2"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"armor_support_frame_3" -> "armor_3"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "armor_support_frame_3"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 50.341\nBuffer length: 3.019\nMost recent transform: 1773132436.099231\nOldest transform: 1773132433.079795\n"];
+"gimbal_pitch" -> "front_industrial_camera"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"front_industrial_camera" -> "front_industrial_camera_optical_frame"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"gimbal_yaw" -> "front_mid360"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "front_rplidar_a2"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassis" -> "light_indicator"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"gimbal_pitch" -> "speed_monitor"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"gimbal_yaw" -> "gimbal_yaw_fake"[label=" Broadcaster: default_authority\nAverage rate: 50.33\nBuffer length: 3.02\nMost recent transform: 1773132436.112566\nOldest transform: 1773132433.092484\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1773132436.128041"[ shape=plaintext ] ;
+}->"map";
+}

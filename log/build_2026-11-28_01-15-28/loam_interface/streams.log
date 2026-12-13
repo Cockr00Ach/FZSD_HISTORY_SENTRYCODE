@@ -1,0 +1,131 @@
+[0.003s] Invoking command in '/home/rm/fzsd2025/build/loam_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/loam_interface
+[0.039s] -- The C compiler identification is GNU 11.4.0
+[0.072s] -- The CXX compiler identification is GNU 11.4.0
+[0.077s] -- Detecting C compiler ABI info
+[0.122s] -- Detecting C compiler ABI info - done
+[0.126s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.126s] -- Detecting C compile features
+[0.126s] -- Detecting C compile features - done
+[0.128s] -- Detecting CXX compiler ABI info
+[0.183s] -- Detecting CXX compiler ABI info - done
+[0.188s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.188s] -- Detecting CXX compile features
+[0.188s] -- Detecting CXX compile features - done
+[0.189s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.279s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.316s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.388s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.390s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.395s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.401s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.410s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.434s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.435s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.488s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.504s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.530s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.535s] -- Looking for pthread.h
+[0.584s] -- Looking for pthread.h - found
+[0.585s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.631s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.632s] -- Found Threads: TRUE  
+[0.733s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.734s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.734s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.780s] -- Checking for module 'eigen3'
+[0.788s] --   Found eigen3, version 3.4.0
+[0.809s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.809s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.829s] -- Checking for module 'flann'
+[0.837s] --   Found flann, version 1.9.1
+[0.861s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[0.861s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.444s] -- Checking for module 'libusb-1.0'
+[1.452s] --   Found libusb-1.0, version 1.0.25
+[1.476s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.477s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.512s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.607s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.612s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.615s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.706s] -- Found Qhull version 8.0.2
+[1.801s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.896s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[1.897s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[1.897s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[1.897s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[1.898s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[1.899s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[1.899s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[1.899s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[1.899s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[1.900s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[1.901s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[1.901s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[1.902s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[1.902s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[1.903s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[1.903s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[1.904s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[1.905s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[1.905s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[1.906s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[1.906s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[1.906s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[1.907s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[1.907s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[1.908s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[1.920s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.931s] In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/loam_interface` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.
+[1.934s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.935s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.935s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface/include
+[1.935s] -- Configured cppcheck exclude dirs and/or files: 
+[1.935s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.935s] -- Configured cpplint exclude dirs and/or files: 
+[1.935s] -- Added test 'lint_cmake' to check CMake code style
+[1.936s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.936s] -- Added test 'xmllint' to check XML markup files
+[1.937s] -- Added test 'clang_format' to check C / C++ code style
+[1.937s] -- Added test 'black' to check Python code style
+[1.938s] -- Configuring done
+[1.958s] -- Generating done
+[1.963s] -- Build files have been written to: /home/rm/fzsd2025/build/loam_interface
+[1.974s] Invoked command in '/home/rm/fzsd2025/build/loam_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/loam_interface
+[1.974s] Invoking command in '/home/rm/fzsd2025/build/loam_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/loam_interface -- -j16 -l16
+[2.011s] [ 25%] Building CXX object CMakeFiles/loam_interface_node.dir/rclcpp_components/node_main_loam_interface_node.cpp.o
+[2.013s] [ 50%] Building CXX object CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o
+[5.931s] [ 75%] Linking CXX executable loam_interface_node
+[6.041s] [ 75%] Built target loam_interface_node
+[15.155s] [100%] Linking CXX shared library libloam_interface.so
+[15.438s] [100%] Built target loam_interface
+[15.446s] Invoked command in '/home/rm/fzsd2025/build/loam_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/loam_interface -- -j16 -l16
+[15.446s] Invoking command in '/home/rm/fzsd2025/build/loam_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/loam_interface
+[15.451s] -- Install configuration: "Release"
+[15.451s] -- Execute custom install script
+[15.451s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/lib/loam_interface/loam_interface_node
+[15.456s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/include/loam_interface/loam_interface.hpp
+[15.462s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/environment/library_path.sh
+[15.467s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/environment/library_path.dsv
+[15.472s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/lib/libloam_interface.so
+[15.478s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/launch/loam_interface_launch.py
+[15.482s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/ament_index/resource_index/package_run_dependencies/loam_interface
+[15.488s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/ament_index/resource_index/parent_prefix_path/loam_interface
+[15.493s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/environment/ament_prefix_path.sh
+[15.498s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/environment/ament_prefix_path.dsv
+[15.503s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/environment/path.sh
+[15.507s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/environment/path.dsv
+[15.511s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/local_setup.bash
+[15.516s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/local_setup.sh
+[15.520s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/local_setup.zsh
+[15.524s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/local_setup.dsv
+[15.530s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/package.dsv
+[15.535s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/ament_index/resource_index/packages/loam_interface
+[15.542s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/ament_index/resource_index/rclcpp_components/loam_interface
+[15.547s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.551s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.558s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[15.563s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/cmake/loam_interfaceConfig.cmake
+[15.567s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/cmake/loam_interfaceConfig-version.cmake
+[15.571s] -- Symlinking: /home/rm/fzsd2025/install/loam_interface/share/loam_interface/package.xml
+[15.577s] Invoked command in '/home/rm/fzsd2025/build/loam_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/loam_interface

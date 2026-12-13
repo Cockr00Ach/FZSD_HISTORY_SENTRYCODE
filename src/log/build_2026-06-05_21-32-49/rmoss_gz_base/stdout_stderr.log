@@ -1,0 +1,13 @@
+[ 12%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_chassis_actuator.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_actuator.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_imu.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_encoder.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_shoot_actuator.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/chassis_controller.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_light_bar_cmd.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/pid.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/shooter_controller.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gimbal_controller.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_odometry.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/odometry_publisher.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/rmoss_gz_base.dir/src/rmua19_robot_base_node.cpp.o[0m

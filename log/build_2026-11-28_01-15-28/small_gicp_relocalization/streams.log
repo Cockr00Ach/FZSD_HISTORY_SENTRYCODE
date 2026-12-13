@@ -1,0 +1,131 @@
+[0.005s] Invoking command in '/home/rm/fzsd2025/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/small_gicp_relocalization -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/small_gicp_relocalization
+[0.048s] -- The C compiler identification is GNU 11.4.0
+[0.100s] -- The CXX compiler identification is GNU 11.4.0
+[0.106s] -- Detecting C compiler ABI info
+[0.172s] -- Detecting C compiler ABI info - done
+[0.179s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.179s] -- Detecting C compile features
+[0.179s] -- Detecting C compile features - done
+[0.182s] -- Detecting CXX compiler ABI info
+[0.250s] -- Detecting CXX compiler ABI info - done
+[0.256s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.256s] -- Detecting CXX compile features
+[0.257s] -- Detecting CXX compile features - done
+[0.258s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.372s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.414s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.599s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[0.656s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[0.656s] -- Found OpenMP: TRUE (found version "4.5")  
+[0.719s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.722s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.727s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.735s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.745s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.775s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.777s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.843s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.866s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.899s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.904s] -- Looking for pthread.h
+[0.965s] -- Looking for pthread.h - found
+[0.965s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.026s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.028s] -- Found Threads: TRUE  
+[1.197s] -- Checking for module 'eigen3'
+[1.207s] --   Found eigen3, version 3.4.0
+[1.233s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.233s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.257s] -- Checking for module 'flann'
+[1.267s] --   Found flann, version 1.9.1
+[1.299s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.299s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[2.043s] -- Checking for module 'libusb-1.0'
+[2.054s] --   Found libusb-1.0, version 1.0.25
+[2.081s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.081s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.125s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.244s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.250s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.255s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.371s] -- Found Qhull version 8.0.2
+[2.500s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.625s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.626s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.626s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.627s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.628s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.628s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.629s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.629s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.630s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.630s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.631s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.632s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.633s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.633s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.634s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.635s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.636s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.636s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.637s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.638s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.638s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.639s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.639s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.640s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.641s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.653s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.668s] In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/small_gicp_relocalization` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.
+[2.672s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.673s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.673s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/small_gicp_relocalization/include
+[2.673s] -- Configured cppcheck exclude dirs and/or files: 
+[2.674s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.674s] -- Configured cpplint exclude dirs and/or files: 
+[2.674s] -- Added test 'lint_cmake' to check CMake code style
+[2.675s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.675s] -- Added test 'xmllint' to check XML markup files
+[2.676s] -- Added test 'clang_format' to check C / C++ code style
+[2.676s] -- Added test 'black' to check Python code style
+[2.678s] -- Configuring done
+[2.702s] -- Generating done
+[2.711s] -- Build files have been written to: /home/rm/fzsd2025/build/small_gicp_relocalization
+[2.725s] Invoked command in '/home/rm/fzsd2025/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/small_gicp_relocalization -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/small_gicp_relocalization
+[2.726s] Invoking command in '/home/rm/fzsd2025/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/small_gicp_relocalization -- -j16 -l16
+[2.776s] [ 25%] Building CXX object CMakeFiles/small_gicp_relocalization_node.dir/rclcpp_components/node_main_small_gicp_relocalization_node.cpp.o
+[2.776s] [ 50%] Building CXX object CMakeFiles/small_gicp_relocalization.dir/src/small_gicp_relocalization.cpp.o
+[5.297s] [ 75%] Linking CXX executable small_gicp_relocalization_node
+[5.379s] [ 75%] Built target small_gicp_relocalization_node
+[22.670s] [100%] Linking CXX shared library libsmall_gicp_relocalization.so
+[22.940s] [100%] Built target small_gicp_relocalization
+[22.946s] Invoked command in '/home/rm/fzsd2025/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/small_gicp_relocalization -- -j16 -l16
+[22.947s] Invoking command in '/home/rm/fzsd2025/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/small_gicp_relocalization
+[22.953s] -- Install configuration: "Release"
+[22.953s] -- Execute custom install script
+[22.953s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/lib/small_gicp_relocalization/small_gicp_relocalization_node
+[22.960s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/include/small_gicp_relocalization/small_gicp_relocalization.hpp
+[22.967s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/library_path.sh
+[22.974s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/library_path.dsv
+[22.978s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/lib/libsmall_gicp_relocalization.so
+[22.984s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/launch/small_gicp_relocalization_launch.py
+[22.991s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/ament_index/resource_index/package_run_dependencies/small_gicp_relocalization
+[22.996s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/ament_index/resource_index/parent_prefix_path/small_gicp_relocalization
+[23.002s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/ament_prefix_path.sh
+[23.009s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/ament_prefix_path.dsv
+[23.014s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/path.sh
+[23.020s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/path.dsv
+[23.027s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.bash
+[23.033s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.sh
+[23.040s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.zsh
+[23.046s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.dsv
+[23.052s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/package.dsv
+[23.057s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/ament_index/resource_index/packages/small_gicp_relocalization
+[23.062s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/ament_index/resource_index/rclcpp_components/small_gicp_relocalization
+[23.067s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.073s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.078s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_libraries-extras.cmake
+[23.084s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/small_gicp_relocalizationConfig.cmake
+[23.090s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/small_gicp_relocalizationConfig-version.cmake
+[23.095s] -- Symlinking: /home/rm/fzsd2025/install/small_gicp_relocalization/share/small_gicp_relocalization/package.xml
+[23.102s] Invoked command in '/home/rm/fzsd2025/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/small_gicp_relocalization

@@ -1,0 +1,4 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/terrain_analysis_node.dir/rclcpp_components/node_main_terrain_analysis_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/terrain_analysis.dir/src/terrain_analysis.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable terrain_analysis_node[0m
+[ 75%] Built target terrain_analysis_node

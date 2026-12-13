@@ -1,0 +1,4 @@
+[console_scripts]
+number_publisher = cmdtreeautoaim.number_publisher:main
+publisher = cmdtreeautoaim.publisher_node:main
+

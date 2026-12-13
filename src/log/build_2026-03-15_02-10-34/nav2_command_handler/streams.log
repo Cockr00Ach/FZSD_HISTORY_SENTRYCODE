@@ -1,0 +1,24 @@
+[0.011s] Invoking command in '/home/rm/fzsd20251/src/build/nav2_command_handler': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd20251/src/build/nav2_command_handler -- -j16 -l16
+[0.018s] [0mCMake Error: The current CMakeCache.txt directory /home/rm/fzsd20251/src/build/nav2_command_handler/CMakeCache.txt is different than the directory /home/rm/fzsd2025/src/build/nav2_command_handler where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.061s] [100%] Built target nav2_command_handler_node
+[0.073s] Invoked command in '/home/rm/fzsd20251/src/build/nav2_command_handler' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd20251/src/build/nav2_command_handler -- -j16 -l16
+[0.074s] Invoking command in '/home/rm/fzsd20251/src/build/nav2_command_handler': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd20251/src/build/nav2_command_handler
+[0.081s] -- Install configuration: "Release"
+[0.081s] -- Execute custom install script
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/lib/nav2_command_handler/nav2_command_handler_node
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/ament_index/resource_index/package_run_dependencies/nav2_command_handler
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/ament_index/resource_index/parent_prefix_path/nav2_command_handler
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/environment/ament_prefix_path.sh
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/environment/ament_prefix_path.dsv
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/environment/path.sh
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/environment/path.dsv
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/local_setup.bash
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/local_setup.sh
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/local_setup.zsh
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/local_setup.dsv
+[0.082s] -- Symlinking: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/package.dsv
+[0.085s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/ament_index/resource_index/packages/nav2_command_handler
+[0.085s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/cmake/nav2_command_handlerConfig.cmake
+[0.085s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/cmake/nav2_command_handlerConfig-version.cmake
+[0.086s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/nav2_command_handler/share/nav2_command_handler/package.xml
+[0.105s] Invoked command in '/home/rm/fzsd20251/src/build/nav2_command_handler' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd20251/src/build/nav2_command_handler

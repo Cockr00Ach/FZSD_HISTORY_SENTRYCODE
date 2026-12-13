@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-7ab6c412be3d3b647173.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rmoss_gz_base",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_gz_base::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_gz_base-Release-3707e50673a44496726b.json",
+					"name" : "rmoss_gz_base",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_gz_base_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_gz_base_uninstall-Release-56f4c9e9686d8bb8f1c2.json",
+					"name" : "rmoss_gz_base_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmua19_robot_base::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmua19_robot_base-Release-a282743f519fabc91f83.json",
+					"name" : "rmua19_robot_base",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-de33a9111dae18df9d87.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rm/fzsd2025/build/rmoss_gz_base",
+		"source" : "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

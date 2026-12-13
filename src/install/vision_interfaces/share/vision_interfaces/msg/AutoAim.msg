@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/vision_interfaces/msg/AutoAim.msg

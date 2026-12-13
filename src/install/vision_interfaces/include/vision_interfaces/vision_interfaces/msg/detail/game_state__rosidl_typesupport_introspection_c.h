@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/vision_interfaces/rosidl_typesupport_introspection_c/vision_interfaces/msg/detail/game_state__rosidl_typesupport_introspection_c.h

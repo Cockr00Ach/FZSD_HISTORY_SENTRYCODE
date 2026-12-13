@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_typesupport_fastrtps_c/rmoss_interfaces/srv/detail/control_task__rosidl_typesupport_fastrtps_c.h

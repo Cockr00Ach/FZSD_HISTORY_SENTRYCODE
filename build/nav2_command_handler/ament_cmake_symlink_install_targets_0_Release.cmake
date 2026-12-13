@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rm/fzsd2025/build/nav2_command_handler/nav2_command_handler_node" "TARGETS" "nav2_command_handler_node" "DESTINATION" "lib/nav2_command_handler")

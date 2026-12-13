@@ -1,0 +1,184 @@
+// generated from rosidl_generator_cpp/resource/idl__builder.hpp.em
+// with input from vision_interfaces:msg/AutoAim.idl
+// generated code does not contain a copyright notice
+
+#ifndef VISION_INTERFACES__MSG__DETAIL__AUTO_AIM__BUILDER_HPP_
+#define VISION_INTERFACES__MSG__DETAIL__AUTO_AIM__BUILDER_HPP_
+
+#include <algorithm>
+#include <utility>
+
+#include "vision_interfaces/msg/detail/auto_aim__struct.hpp"
+#include "rosidl_runtime_cpp/message_initialization.hpp"
+
+
+namespace vision_interfaces
+{
+
+namespace msg
+{
+
+namespace builder
+{
+
+class Init_AutoAim_wz
+{
+public:
+  explicit Init_AutoAim_wz(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  ::vision_interfaces::msg::AutoAim wz(::vision_interfaces::msg::AutoAim::_wz_type arg)
+  {
+    msg_.wz = std::move(arg);
+    return std::move(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_vy
+{
+public:
+  explicit Init_AutoAim_vy(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_wz vy(::vision_interfaces::msg::AutoAim::_vy_type arg)
+  {
+    msg_.vy = std::move(arg);
+    return Init_AutoAim_wz(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_vx
+{
+public:
+  explicit Init_AutoAim_vx(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_vy vx(::vision_interfaces::msg::AutoAim::_vx_type arg)
+  {
+    msg_.vx = std::move(arg);
+    return Init_AutoAim_vy(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_tracking
+{
+public:
+  explicit Init_AutoAim_tracking(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_vx tracking(::vision_interfaces::msg::AutoAim::_tracking_type arg)
+  {
+    msg_.tracking = std::move(arg);
+    return Init_AutoAim_vx(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_fire
+{
+public:
+  explicit Init_AutoAim_fire(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_tracking fire(::vision_interfaces::msg::AutoAim::_fire_type arg)
+  {
+    msg_.fire = std::move(arg);
+    return Init_AutoAim_tracking(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_aim_y_vel
+{
+public:
+  explicit Init_AutoAim_aim_y_vel(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_fire aim_y_vel(::vision_interfaces::msg::AutoAim::_aim_y_vel_type arg)
+  {
+    msg_.aim_y_vel = std::move(arg);
+    return Init_AutoAim_fire(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_aim_p_vel
+{
+public:
+  explicit Init_AutoAim_aim_p_vel(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_aim_y_vel aim_p_vel(::vision_interfaces::msg::AutoAim::_aim_p_vel_type arg)
+  {
+    msg_.aim_p_vel = std::move(arg);
+    return Init_AutoAim_aim_y_vel(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_aim_pitch
+{
+public:
+  explicit Init_AutoAim_aim_pitch(::vision_interfaces::msg::AutoAim & msg)
+  : msg_(msg)
+  {}
+  Init_AutoAim_aim_p_vel aim_pitch(::vision_interfaces::msg::AutoAim::_aim_pitch_type arg)
+  {
+    msg_.aim_pitch = std::move(arg);
+    return Init_AutoAim_aim_p_vel(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+class Init_AutoAim_aim_yaw
+{
+public:
+  Init_AutoAim_aim_yaw()
+  : msg_(::rosidl_runtime_cpp::MessageInitialization::SKIP)
+  {}
+  Init_AutoAim_aim_pitch aim_yaw(::vision_interfaces::msg::AutoAim::_aim_yaw_type arg)
+  {
+    msg_.aim_yaw = std::move(arg);
+    return Init_AutoAim_aim_pitch(msg_);
+  }
+
+private:
+  ::vision_interfaces::msg::AutoAim msg_;
+};
+
+}  // namespace builder
+
+}  // namespace msg
+
+template<typename MessageType>
+auto build();
+
+template<>
+inline
+auto build<::vision_interfaces::msg::AutoAim>()
+{
+  return vision_interfaces::msg::builder::Init_AutoAim_aim_yaw();
+}
+
+}  // namespace vision_interfaces
+
+#endif  // VISION_INTERFACES__MSG__DETAIL__AUTO_AIM__BUILDER_HPP_

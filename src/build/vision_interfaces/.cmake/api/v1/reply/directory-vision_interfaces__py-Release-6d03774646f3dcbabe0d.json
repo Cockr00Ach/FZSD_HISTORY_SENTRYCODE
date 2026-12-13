@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "vision_interfaces__py",
+		"source" : "/home/rm/fzsd2025/src/build/vision_interfaces/vision_interfaces__py"
+	}
+}

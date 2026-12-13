@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/vision_interfaces/rosidl_generator_py/vision_interfaces/msg/_robot_s.c

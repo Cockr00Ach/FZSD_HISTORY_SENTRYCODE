@@ -1,0 +1,34 @@
+[0.014s] Invoking command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/pb_nav2_plugins -- -j16 -l16
+[0.048s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.186s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.299s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.301s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.307s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.317s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.330s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.364s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.366s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.481s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.848s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.850s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.677s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.685s] [0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/pb_nav2_plugins` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+[1.691s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.692s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.693s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_nav2_plugins/include
+[1.693s] -- Configured cppcheck exclude dirs and/or files: 
+[1.696s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.696s] -- Configured cpplint exclude dirs and/or files: 
+[1.696s] -- Added test 'lint_cmake' to check CMake code style
+[1.697s] -- Added test 'xmllint' to check XML markup files
+[1.698s] -- Added test 'clang_format' to check C / C++ code style
+[1.702s] -- Configuring done
+[1.820s] -- Generating done
+[1.834s] -- Build files have been written to: /home/rm/fzsd2025/src/build/pb_nav2_plugins
+[1.865s] [35m[1mConsolidate compiler generated dependencies of target pb_back_up_frees_space_behavior[0m
+[1.891s] [ 20%] [32mBuilding CXX object CMakeFiles/pb_back_up_frees_space_behavior.dir/src/behaviors/back_up_free_space.cpp.o[0m
+[14.901s] [ 40%] [32m[1mLinking CXX shared library libpb_back_up_frees_space_behavior.so[0m
+[15.294s] [ 40%] Built target pb_back_up_frees_space_behavior
+[15.307s] [35m[1mConsolidate compiler generated dependencies of target layers[0m
+[15.333s] [ 80%] [32mBuilding CXX object CMakeFiles/layers.dir/src/layers/intensity_voxel_layer.cpp.o[0m
+[15.333s] [ 80%] [32mBuilding CXX object CMakeFiles/layers.dir/src/layers/intensity_obstacle_layer.cpp.o[0m

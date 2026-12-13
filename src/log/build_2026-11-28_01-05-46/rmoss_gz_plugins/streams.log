@@ -1,0 +1,233 @@
+[0.018s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_gz_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_gz_plugins -- -j16 -l16
+[0.188s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.188s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.188s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.189s] -- Searching for dependencies of ignition-msgs8
+[0.189s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.189s] -- Searching for dependencies of ignition-math6
+[0.192s] -- Checking for module 'tinyxml2'
+[0.203s] --   Found tinyxml2, version 9.0.0
+[0.227s] -- Looking for ignition-transport11 -- found version 11.4.2
+[0.227s] -- Searching for dependencies of ignition-transport11
+[0.257s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.261s] -- Checking for module 'libzmq >= 4'
+[0.275s] --   Found libzmq , version 4.3.4
+[0.309s] -- Checking for module 'uuid'
+[0.320s] --   Found uuid, version 2.37.2
+[0.346s] -- Looking for ignition-utils1 -- found version 1.5.1
+[0.346s] -- Searching for dependencies of ignition-utils1
+[0.347s] -- Searching for <ignition-utils1> component [cli]
+[0.348s] -- Looking for ignition-utils1-cli -- found version 1.5.1
+[0.348s] -- Searching for dependencies of ignition-utils1-cli
+[0.349s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.350s] -- Looking for ignition-gazebo6 -- found version 6.18.0
+[0.351s] -- Searching for dependencies of ignition-gazebo6
+[0.352s] -- Looking for sdformat12 -- found version 12.9.0
+[0.353s] -- Searching for dependencies of sdformat12
+[0.368s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.368s] -- Looking for ignition-utils1 -- found version 1.5.1
+[0.370s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.370s] -- Searching for dependencies of ignition-plugin1
+[0.371s] -- Searching for <ignition-plugin1> component [loader]
+[0.372s] -- Looking for ignition-plugin1-loader -- found version 1.4.0
+[0.373s] -- Searching for dependencies of ignition-plugin1-loader
+[0.373s] -- Searching for <ignition-plugin1> component [register]
+[0.374s] -- Looking for ignition-plugin1-register -- found version 1.4.0
+[0.374s] -- Searching for dependencies of ignition-plugin1-register
+[0.375s] -- Looking for ignition-transport11 -- found version 11.4.2
+[0.375s] -- Searching for dependencies of ignition-transport11
+[0.408s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.413s] -- Checking for module 'libzmq >= 4'
+[0.428s] --   Found libzmq , version 4.3.4
+[0.477s] -- Looking for ignition-utils1 -- found version 1.5.1
+[0.477s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.477s] -- Searching for <ignition-transport11> component [log]
+[0.478s] -- Looking for ignition-transport11-log -- found version 11.4.2
+[0.479s] -- Searching for dependencies of ignition-transport11-log
+[0.479s] -- Searching for <ignition-transport11> component [parameters]
+[0.480s] -- Looking for ignition-transport11-parameters -- found version 11.4.2
+[0.481s] -- Searching for dependencies of ignition-transport11-parameters
+[0.482s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.483s] -- Looking for ignition-common4 -- found version 4.8.1
+[0.483s] -- Searching for dependencies of ignition-common4
+[0.483s] -- Looking for dlfcn.h - found
+[0.483s] -- Looking for libdl - found
+[0.495s] -- Searching for <ignition-common4> component [profiler]
+[0.495s] -- Looking for ignition-common4-profiler -- found version 4.8.1
+[0.496s] -- Searching for dependencies of ignition-common4-profiler
+[0.497s] -- Searching for <ignition-common4> component [events]
+[0.498s] -- Looking for ignition-common4-events -- found version 4.8.1
+[0.498s] -- Searching for dependencies of ignition-common4-events
+[0.499s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.500s] -- Searching for <ignition-common4> component [av]
+[0.500s] -- Looking for ignition-common4-av -- found version 4.8.1
+[0.501s] -- Searching for dependencies of ignition-common4-av
+[0.505s] -- Checking for module 'libswscale'
+[0.518s] --   Found libswscale, version 5.9.100
+[0.549s] -- Checking for module 'libavdevice >= 56.4.100'
+[0.561s] --   Found libavdevice , version 58.13.100
+[0.602s] -- Checking for module 'libavformat'
+[0.610s] --   Found libavformat, version 58.76.100
+[0.648s] -- Checking for module 'libavcodec'
+[0.662s] --   Found libavcodec, version 58.134.100
+[0.702s] -- Checking for module 'libavutil'
+[0.715s] --   Found libavutil, version 56.70.100
+[0.749s] -- Looking for ignition-fuel_tools7 -- found version 7.3.1
+[0.749s] -- Searching for dependencies of ignition-fuel_tools7
+[0.795s] -- Checking for module 'jsoncpp'
+[0.808s] --   Found jsoncpp, version 1.9.5
+[0.846s] -- Checking for module 'libzip'
+[0.860s] --   Found libzip, version 1.7.3
+[0.891s] -- Looking for ignition-common4 -- found version 4.8.1
+[0.892s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.892s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.896s] -- Looking for ignition-gui6 -- found version 6.9.0
+[0.897s] -- Searching for dependencies of ignition-gui6
+[0.928s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.929s] -- Looking for ignition-common4 -- found version 4.8.1
+[0.929s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.930s] -- Looking for ignition-transport11 -- found version 11.4.2
+[0.931s] -- Looking for ignition-rendering6 -- found version 6.6.4
+[0.931s] -- Searching for dependencies of ignition-rendering6
+[0.932s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.932s] -- Searching for dependencies of ignition-math6
+[0.932s] -- Searching for <ignition-math6> component [eigen3]
+[0.933s] -- Looking for ignition-math6-eigen3 -- found version 6.16.0
+[0.934s] -- Searching for dependencies of ignition-math6-eigen3
+[0.936s] -- Looking for ignition-common4 -- found version 4.8.1
+[0.936s] -- Searching for dependencies of ignition-common4
+[0.937s] -- Looking for dlfcn.h - found
+[0.937s] -- Looking for libdl - found
+[0.948s] -- Searching for <ignition-common4> component [graphics]
+[0.949s] -- Looking for ignition-common4-graphics -- found version 4.8.1
+[0.950s] -- Searching for dependencies of ignition-common4-graphics
+[0.950s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.951s] -- Looking for ignition-utils1 -- found version 1.5.1
+[0.952s] -- Searching for <ignition-common4> component [events]
+[0.953s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.953s] -- Searching for dependencies of ignition-plugin1
+[0.953s] -- Searching for <ignition-plugin1> component [all]
+[0.954s] -- Looking for all libraries of ignition-plugin1 -- found version 1.4.0
+[0.955s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.958s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.996s] -- Looking for ignition-physics5 -- found version 5.4.0
+[0.996s] -- Searching for dependencies of ignition-physics5
+[0.997s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.997s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.998s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.000s] -- Searching for <ignition-physics5> component [heightmap]
+[1.000s] -- Looking for ignition-physics5-heightmap -- found version 5.4.0
+[1.001s] -- Searching for dependencies of ignition-physics5-heightmap
+[1.001s] -- Looking for ignition-common4 -- found version 4.8.1
+[1.002s] -- Searching for <ignition-physics5> component [mesh]
+[1.003s] -- Looking for ignition-physics5-mesh -- found version 5.4.0
+[1.004s] -- Searching for dependencies of ignition-physics5-mesh
+[1.004s] -- Looking for ignition-common4 -- found version 4.8.1
+[1.005s] -- Searching for <ignition-physics5> component [sdf]
+[1.006s] -- Looking for ignition-physics5-sdf -- found version 5.4.0
+[1.006s] -- Searching for dependencies of ignition-physics5-sdf
+[1.007s] -- Looking for sdformat12 -- found version 12.9.0
+[1.009s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.009s] -- Searching for dependencies of ignition-sensors6
+[1.039s] -- Looking for ignition-math6 -- found version 6.16.0
+[1.039s] -- Looking for ignition-common4 -- found version 4.8.1
+[1.040s] -- Looking for ignition-transport11 -- found version 11.4.2
+[1.041s] -- Looking for ignition-rendering6 -- found version 6.6.4
+[1.041s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[1.042s] -- Looking for sdformat12 -- found version 12.9.0
+[1.043s] -- Searching for <ignition-sensors6> component [air_pressure]
+[1.044s] -- Looking for ignition-sensors6-air_pressure -- found version 6.9.0
+[1.044s] -- Searching for dependencies of ignition-sensors6-air_pressure
+[1.045s] -- Searching for <ignition-sensors6> component [altimeter]
+[1.047s] -- Looking for ignition-sensors6-altimeter -- found version 6.9.0
+[1.047s] -- Searching for dependencies of ignition-sensors6-altimeter
+[1.049s] -- Searching for <ignition-sensors6> component [imu]
+[1.051s] -- Looking for ignition-sensors6-imu -- found version 6.9.0
+[1.051s] -- Searching for dependencies of ignition-sensors6-imu
+[1.052s] -- Searching for <ignition-sensors6> component [force_torque]
+[1.053s] -- Looking for ignition-sensors6-force_torque -- found version 6.9.0
+[1.054s] -- Searching for dependencies of ignition-sensors6-force_torque
+[1.055s] -- Searching for <ignition-sensors6> component [logical_camera]
+[1.056s] -- Looking for ignition-sensors6-logical_camera -- found version 6.9.0
+[1.057s] -- Searching for dependencies of ignition-sensors6-logical_camera
+[1.057s] -- Searching for <ignition-sensors6> component [magnetometer]
+[1.058s] -- Looking for ignition-sensors6-magnetometer -- found version 6.9.0
+[1.059s] -- Searching for dependencies of ignition-sensors6-magnetometer
+[1.060s] -- Searching for <ignition-sensors6> component [navsat]
+[1.061s] -- Looking for ignition-sensors6-navsat -- found version 6.9.0
+[1.061s] -- Searching for dependencies of ignition-sensors6-navsat
+[1.062s] -- Searching for <ignition-sensors6> component [rendering]
+[1.063s] -- Looking for ignition-sensors6-rendering -- found version 6.9.0
+[1.063s] -- Searching for dependencies of ignition-sensors6-rendering
+[1.064s] -- Searching for <ignition-sensors6> component [lidar]
+[1.065s] -- Looking for ignition-sensors6-lidar -- found version 6.9.0
+[1.066s] -- Searching for dependencies of ignition-sensors6-lidar
+[1.066s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.067s] -- Searching for <ignition-sensors6> component [gpu_lidar]
+[1.067s] -- Looking for ignition-sensors6-gpu_lidar -- found version 6.9.0
+[1.068s] -- Searching for dependencies of ignition-sensors6-gpu_lidar
+[1.068s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.069s] -- Searching for <ignition-sensors6> component [camera]
+[1.070s] -- Looking for ignition-sensors6-camera -- found version 6.9.0
+[1.070s] -- Searching for dependencies of ignition-sensors6-camera
+[1.071s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.072s] -- Searching for <ignition-sensors6> component [boundingbox_camera]
+[1.072s] -- Looking for ignition-sensors6-boundingbox_camera -- found version 6.9.0
+[1.073s] -- Searching for dependencies of ignition-sensors6-boundingbox_camera
+[1.074s] -- Searching for <ignition-sensors6> component [segmentation_camera]
+[1.074s] -- Looking for ignition-sensors6-segmentation_camera -- found version 6.9.0
+[1.075s] -- Searching for dependencies of ignition-sensors6-segmentation_camera
+[1.075s] -- Searching for <ignition-sensors6> component [depth_camera]
+[1.076s] -- Looking for ignition-sensors6-depth_camera -- found version 6.9.0
+[1.076s] -- Searching for dependencies of ignition-sensors6-depth_camera
+[1.077s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.077s] -- Searching for <ignition-sensors6> component [rgbd_camera]
+[1.078s] -- Looking for ignition-sensors6-rgbd_camera -- found version 6.9.0
+[1.078s] -- Searching for dependencies of ignition-sensors6-rgbd_camera
+[1.079s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.080s] -- Searching for <ignition-sensors6> component [thermal_camera]
+[1.081s] -- Looking for ignition-sensors6-thermal_camera -- found version 6.9.0
+[1.081s] -- Searching for dependencies of ignition-sensors6-thermal_camera
+[1.081s] -- Looking for ignition-sensors6 -- found version 6.9.0
+[1.083s] -- Looking for ignition-rendering6 -- found version 6.6.4
+[1.084s] -- Looking for ignition-math6 -- found version 6.16.0
+[1.085s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.171s] -- Configuring done
+[1.195s] -- Generating done
+[1.202s] -- Build files have been written to: /home/rm/fzsd2025/src/build/rmoss_gz_plugins
+[1.229s] [35m[1mConsolidate compiler generated dependencies of target MecanumDrive2[0m
+[1.229s] [35m[1mConsolidate compiler generated dependencies of target ProjectileShooter[0m
+[1.229s] [35m[1mConsolidate compiler generated dependencies of target LightBarController[0m
+[1.259s] [ 16%] [32mBuilding CXX object CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o[0m
+[1.261s] [ 33%] [32mBuilding CXX object CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o[0m
+[1.263s] [ 50%] [32mBuilding CXX object CMakeFiles/MecanumDrive2.dir/plugins/mecanum_drive2/MecanumDrive2.cc.o[0m
+[24.193s] [ 66%] [32m[1mLinking CXX shared library libLightBarController.so[0m
+[24.430s] [ 83%] [32m[1mLinking CXX shared library libProjectileShooter.so[0m
+[24.497s] [ 83%] Built target LightBarController
+[24.682s] [ 83%] Built target ProjectileShooter
+[25.218s] [100%] [32m[1mLinking CXX shared library libMecanumDrive2.so[0m
+[25.451s] [100%] Built target MecanumDrive2
+[25.464s] Invoked command in '/home/rm/fzsd2025/src/build/rmoss_gz_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_gz_plugins -- -j16 -l16
+[25.466s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_gz_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_gz_plugins
+[25.478s] -- Install configuration: "Release"
+[25.478s] -- Execute custom install script
+[25.479s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/plugins/libMecanumDrive2.so
+[25.479s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/plugins/libProjectileShooter.so
+[25.480s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/plugins/libLightBarController.so
+[25.480s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/environment/gazebo.dsv
+[25.480s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/ament_index/resource_index/package_run_dependencies/rmoss_gz_plugins
+[25.481s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/ament_index/resource_index/parent_prefix_path/rmoss_gz_plugins
+[25.481s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/environment/ament_prefix_path.sh
+[25.481s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/environment/ament_prefix_path.dsv
+[25.482s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/environment/path.sh
+[25.482s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/environment/path.dsv
+[25.482s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/local_setup.bash
+[25.482s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/local_setup.sh
+[25.482s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/local_setup.zsh
+[25.483s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/local_setup.dsv
+[25.483s] -- Symlinking: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/package.dsv
+[25.494s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/ament_index/resource_index/packages/rmoss_gz_plugins
+[25.494s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/cmake/rmoss_gz_pluginsConfig.cmake
+[25.494s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/cmake/rmoss_gz_pluginsConfig-version.cmake
+[25.494s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_gz_plugins/share/rmoss_gz_plugins/package.xml
+[25.497s] Invoked command in '/home/rm/fzsd2025/src/build/rmoss_gz_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_gz_plugins

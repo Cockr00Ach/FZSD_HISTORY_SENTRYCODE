@@ -1,0 +1,4 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/small_gicp_relocalization_node.dir/rclcpp_components/node_main_small_gicp_relocalization_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/small_gicp_relocalization.dir/src/small_gicp_relocalization.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable small_gicp_relocalization_node[0m
+[ 75%] Built target small_gicp_relocalization_node

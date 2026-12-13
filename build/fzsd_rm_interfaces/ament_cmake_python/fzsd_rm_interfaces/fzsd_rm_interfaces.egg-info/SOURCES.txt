@@ -1,0 +1,6 @@
+setup.py
+fzsd_rm_interfaces/__init__.py
+fzsd_rm_interfaces.egg-info/PKG-INFO
+fzsd_rm_interfaces.egg-info/SOURCES.txt
+fzsd_rm_interfaces.egg-info/dependency_links.txt
+fzsd_rm_interfaces.egg-info/top_level.txt

@@ -1,0 +1,74 @@
+[0.011s] Invoking command in '/home/rm/fzsd20251/src/build/point_lio': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd20251/src/install/livox_ros_driver2:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/lib:/home/rm/fzsd20251/src/install/livox_ros_driver2/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd20251/src/build/point_lio -- -j16 -l16
+[0.017s] [0mCMake Error: The current CMakeCache.txt directory /home/rm/fzsd20251/src/build/point_lio/CMakeCache.txt is different than the directory /home/rm/fzsd2025/src/build/point_lio where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.036s] -- Processor number:  16
+[0.036s] -- core for MP:  3
+[0.037s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.117s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.127s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.170s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.171s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.176s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.184s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.193s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.234s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.237s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.324s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.380s] -- Found rclpy: 3.3.15 (/opt/ros/humble/share/rclpy/cmake)
+[0.380s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.390s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.403s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.415s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.428s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[0.457s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.479s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.758s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.763s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.865s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.870s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.875s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.978s] -- Found Qhull version 8.0.2
+[1.079s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.188s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.189s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.244s] -- Found livox_ros_driver2: 1.1.0 (/home/rm/fzsd2025/src/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[1.307s] -- Configuring done
+[1.341s] -- Generating done
+[1.347s] -- Build files have been written to: /home/rm/fzsd2025/src/build/point_lio
+[1.381s] [35m[1mConsolidate compiler generated dependencies of target pointlio_mapping[0m
+[1.412s] [ 14%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/li_initialization.cpp.o[0m
+[1.413s] [ 28%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/laserMapping.cpp.o[0m
+[1.413s] [ 42%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/preprocess.cpp.o[0m
+[1.413s] [ 57%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/parameters.cpp.o[0m
+[1.414s] [ 71%] [32mBuilding CXX object CMakeFiles/pointlio_mapping.dir/src/Estimator.cpp.o[0m
+[31.605s] [ 85%] [32m[1mLinking CXX executable pointlio_mapping[0m
+[32.267s] [100%] Built target pointlio_mapping
+[32.275s] Invoked command in '/home/rm/fzsd20251/src/build/point_lio' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd20251/src/install/livox_ros_driver2:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/lib:/home/rm/fzsd20251/src/install/livox_ros_driver2/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd20251/src/build/point_lio -- -j16 -l16
+[32.276s] Invoking command in '/home/rm/fzsd20251/src/build/point_lio': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd20251/src/install/livox_ros_driver2:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/lib:/home/rm/fzsd20251/src/install/livox_ros_driver2/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd20251/src/build/point_lio
+[32.281s] -- Install configuration: "Release"
+[32.281s] -- Execute custom install script
+[32.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/lib/point_lio/pointlio_mapping
+[32.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/config/avia.yaml
+[32.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/config/horizon.yaml
+[32.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/config/mid360.yaml
+[32.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/config/ouster64.yaml
+[32.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/config/velody16.yaml
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/launch/point_lio.launch.py
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/rviz_cfg/.gitignore
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/rviz_cfg/loam_livox.rviz
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/ament_index/resource_index/package_run_dependencies/point_lio
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/ament_index/resource_index/parent_prefix_path/point_lio
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/environment/ament_prefix_path.sh
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/environment/ament_prefix_path.dsv
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/environment/path.sh
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/environment/path.dsv
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/local_setup.bash
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/local_setup.sh
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/local_setup.zsh
+[32.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/local_setup.dsv
+[32.282s] -- Symlinking: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/package.dsv
+[32.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/ament_index/resource_index/packages/point_lio
+[32.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[32.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/cmake/point_lioConfig.cmake
+[32.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/cmake/point_lioConfig-version.cmake
+[32.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/point_lio/share/point_lio/package.xml
+[32.289s] Invoked command in '/home/rm/fzsd20251/src/build/point_lio' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd20251/src/install/livox_ros_driver2:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/lib:/home/rm/fzsd20251/src/install/livox_ros_driver2/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd20251/src/build/point_lio

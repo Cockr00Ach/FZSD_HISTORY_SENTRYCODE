@@ -1,0 +1,7 @@
+{
+  "package_name": "livox_ros_driver2",
+  "non_idl_tuples": [
+    "/home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2:msg/CustomPoint.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2:msg/CustomMsg.msg"
+  ]
+}

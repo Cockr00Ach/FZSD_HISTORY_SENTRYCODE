@@ -1,0 +1,7 @@
+gmake[2]: *** [CMakeFiles/ign_sim_pointcloud_tool_node.dir/build.make:76: CMakeFiles/ign_sim_pointcloud_tool_node.dir/rclcpp_components/node_main_ign_sim_pointcloud_tool_node.cpp.o] 中断
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ign_sim_pointcloud_tool_node.dir/all] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/ign_sim_pointcloud_tool.dir/all] 错误 2
+gmake: *** [Makefile:146: all] 中断

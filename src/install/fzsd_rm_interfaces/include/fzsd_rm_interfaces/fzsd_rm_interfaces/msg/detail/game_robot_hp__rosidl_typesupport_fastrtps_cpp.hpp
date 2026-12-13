@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_typesupport_fastrtps_cpp/fzsd_rm_interfaces/msg/detail/game_robot_hp__rosidl_typesupport_fastrtps_cpp.hpp

@@ -1,0 +1,27 @@
+[0.474s] Invoking command in '/home/rm/fzsd2025/build/cmdtreeautoaim': PYTHONPATH=/home/rm/fzsd2025/build/cmdtreeautoaim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/install/cmdtreeautoaim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/build/cmdtreeautoaim/build --no-deps symlink_data
+[0.614s] running develop
+[0.697s] running egg_info
+[0.697s] creating cmdtreeautoaim.egg-info
+[0.697s] writing cmdtreeautoaim.egg-info/PKG-INFO
+[0.697s] writing dependency_links to cmdtreeautoaim.egg-info/dependency_links.txt
+[0.697s] writing entry points to cmdtreeautoaim.egg-info/entry_points.txt
+[0.697s] writing requirements to cmdtreeautoaim.egg-info/requires.txt
+[0.698s] writing top-level names to cmdtreeautoaim.egg-info/top_level.txt
+[0.698s] writing manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+[0.699s] reading manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+[0.699s] writing manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+[0.700s] running build_ext
+[0.700s] Creating /home/rm/fzsd2025/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim.egg-link (link to .)
+[0.700s] Installing number_publisher script to /home/rm/fzsd2025/install/cmdtreeautoaim/lib/cmdtreeautoaim
+[0.700s] Installing publisher script to /home/rm/fzsd2025/install/cmdtreeautoaim/lib/cmdtreeautoaim
+[0.700s] 
+[0.700s] Installed /home/rm/fzsd2025/build/cmdtreeautoaim
+[0.700s] running symlink_data
+[0.701s] creating /home/rm/fzsd2025/install/cmdtreeautoaim/share/ament_index
+[0.701s] creating /home/rm/fzsd2025/install/cmdtreeautoaim/share/ament_index/resource_index
+[0.701s] creating /home/rm/fzsd2025/install/cmdtreeautoaim/share/ament_index/resource_index/packages
+[0.701s] symbolically linking /home/rm/fzsd2025/build/cmdtreeautoaim/resource/cmdtreeautoaim -> /home/rm/fzsd2025/install/cmdtreeautoaim/share/ament_index/resource_index/packages
+[0.701s] symbolically linking /home/rm/fzsd2025/build/cmdtreeautoaim/package.xml -> /home/rm/fzsd2025/install/cmdtreeautoaim/share/cmdtreeautoaim
+[0.701s] creating /home/rm/fzsd2025/install/cmdtreeautoaim/share/cmdtreeautoaim/launch
+[0.701s] symbolically linking /home/rm/fzsd2025/build/cmdtreeautoaim/launch/cmdtree_autoaim.launch.py -> /home/rm/fzsd2025/install/cmdtreeautoaim/share/cmdtreeautoaim/launch
+[0.717s] Invoked command in '/home/rm/fzsd2025/build/cmdtreeautoaim' returned '0': PYTHONPATH=/home/rm/fzsd2025/build/cmdtreeautoaim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/install/cmdtreeautoaim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/build/cmdtreeautoaim/build --no-deps symlink_data

@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_generator_py/fzsd_rm_interfaces/msg/_robot_state_info_s.c

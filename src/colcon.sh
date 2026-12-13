@@ -1,0 +1,2 @@
+colcon build --symlink-install --cmake-args -DCMAKE_BUILD_TYPE=Release --parallel-workers 6
+source install/setup.bash

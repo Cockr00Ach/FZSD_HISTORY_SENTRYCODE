@@ -1,0 +1,1 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/rm/fzsd20251/src/build/fzsd_vision_serial_driver/CMakeCache.txt is different than the directory /home/rm/fzsd2025/src/build/fzsd_vision_serial_driver where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m

@@ -1,0 +1,129 @@
+[0.006s] Invoking command in '/home/rm/fzsd2025/build/rmoss_gz_base': AMENT_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/install/rmoss_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/rmoss_gz_base
+[0.039s] -- The C compiler identification is GNU 11.4.0
+[0.075s] -- The CXX compiler identification is GNU 11.4.0
+[0.080s] -- Detecting C compiler ABI info
+[0.125s] -- Detecting C compiler ABI info - done
+[0.130s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.130s] -- Detecting C compile features
+[0.130s] -- Detecting C compile features - done
+[0.132s] -- Detecting CXX compiler ABI info
+[0.183s] -- Detecting CXX compiler ABI info - done
+[0.187s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.187s] -- Detecting CXX compile features
+[0.188s] -- Detecting CXX compile features - done
+[0.189s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.286s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.323s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.340s] -- Found ament_index_cpp: 1.4.1 (/opt/ros/humble/share/ament_index_cpp/cmake)
+[0.341s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.365s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.368s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.373s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.380s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.389s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.414s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.416s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.471s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.488s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.515s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.523s] -- Looking for pthread.h
+[0.573s] -- Looking for pthread.h - found
+[0.573s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.622s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.623s] -- Found Threads: TRUE  
+[0.656s] -- Found rclcpp_components: 16.0.21 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.672s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.680s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.690s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.701s] -- Found example_interfaces: 0.9.3 (/opt/ros/humble/share/example_interfaces/cmake)
+[0.724s] -- Found rmoss_interfaces: 0.9.0 (/home/rm/fzsd2025/install/rmoss_interfaces/share/rmoss_interfaces/cmake)
+[0.736s] -- Found tf2_ros: 0.25.23 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.767s] -- Found ros_gz_bridge: 0.244.26 (/opt/ros/humble/share/ros_gz_bridge/cmake)
+[0.788s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.989s] -- Looking for ignition-transport11 -- found version 11.4.2
+[0.989s] -- Looking for ignition-msgs8 -- found version 8.7.1
+[0.989s] -- Compiling against Ignition Fortress
+[0.993s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.042s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.043s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.043s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base/include
+[1.043s] -- Configured cppcheck exclude dirs and/or files: 
+[1.044s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.044s] -- Configured cpplint exclude dirs and/or files: 
+[1.044s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.045s] -- Added test 'lint_cmake' to check CMake code style
+[1.045s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.046s] -- Added test 'uncrustify' to check C / C++ code style
+[1.046s] -- Configured uncrustify additional arguments: 
+[1.046s] -- Added test 'xmllint' to check XML markup files
+[1.048s] -- Configuring done
+[1.060s] -- Generating done
+[1.065s] -- Build files have been written to: /home/rm/fzsd2025/build/rmoss_gz_base
+[1.073s] Invoked command in '/home/rm/fzsd2025/build/rmoss_gz_base' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/install/rmoss_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/rmoss_gz_base
+[1.074s] Invoking command in '/home/rm/fzsd2025/build/rmoss_gz_base': AMENT_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/install/rmoss_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025/build/rmoss_gz_base -- -j16 -l16
+[1.109s] [  6%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_chassis_actuator.cpp.o
+[1.110s] [ 12%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_actuator.cpp.o
+[1.110s] [ 18%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_imu.cpp.o
+[1.112s] [ 25%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_odometry.cpp.o
+[1.112s] [ 31%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/pid.cpp.o
+[1.112s] [ 37%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/chassis_controller.cpp.o
+[1.112s] [ 43%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/shooter_controller.cpp.o
+[1.112s] [ 50%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/odometry_publisher.cpp.o
+[1.112s] [ 56%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gimbal_controller.cpp.o
+[1.112s] [ 68%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_shoot_actuator.cpp.o
+[1.112s] [ 68%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_gimbal_encoder.cpp.o
+[1.112s] [ 75%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/rmua19_robot_base_node.cpp.o
+[1.112s] [ 81%] Building CXX object CMakeFiles/rmoss_gz_base.dir/src/gz_module/gz_light_bar_cmd.cpp.o
+[22.302s] [ 87%] Linking CXX shared library librmoss_gz_base.so
+[22.609s] [ 87%] Built target rmoss_gz_base
+[22.623s] [ 93%] Building CXX object CMakeFiles/rmua19_robot_base.dir/src/rmua19_robot_base_main.cpp.o
+[28.454s] [100%] Linking CXX executable rmua19_robot_base
+[28.600s] [100%] Built target rmua19_robot_base
+[28.608s] Invoked command in '/home/rm/fzsd2025/build/rmoss_gz_base' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/install/rmoss_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025/build/rmoss_gz_base -- -j16 -l16
+[28.609s] Invoking command in '/home/rm/fzsd2025/build/rmoss_gz_base': AMENT_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/install/rmoss_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025/build/rmoss_gz_base
+[28.615s] -- Install configuration: "Release"
+[28.615s] -- Execute custom install script
+[28.616s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/chassis_controller.hpp
+[28.622s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gimbal_controller.hpp
+[28.630s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_chassis_actuator.hpp
+[28.636s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_gimbal_actuator.hpp
+[28.641s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_gimbal_encoder.hpp
+[28.648s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_gimbal_imu.hpp
+[28.655s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_light_bar_cmd.hpp
+[28.662s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_odometry.hpp
+[28.670s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/gz_shoot_actuator.hpp
+[28.675s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/hardware_interface.hpp
+[28.680s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/odometry_publisher.hpp
+[28.687s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/pid.hpp
+[28.692s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/rmua19_robot_base_node.hpp
+[28.696s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/include/rmoss_gz_base/shooter_controller.hpp
+[28.703s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/lib/rmoss_gz_base/rmua19_robot_base
+[28.708s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/lib/rmoss_gz_base/test_chassis_cmd.py
+[28.712s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/lib/rmoss_gz_base/test_gimbal_cmd.py
+[28.719s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/lib/rmoss_gz_base/test_gimbal_cmd2.py
+[28.724s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/lib/rmoss_gz_base/test_shoot_cmd.py
+[28.729s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/environment/library_path.sh
+[28.736s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/environment/library_path.dsv
+[28.740s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/ament_index/resource_index/package_run_dependencies/rmoss_gz_base
+[28.746s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/ament_index/resource_index/parent_prefix_path/rmoss_gz_base
+[28.753s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/environment/ament_prefix_path.sh
+[28.757s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/environment/ament_prefix_path.dsv
+[28.762s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/environment/path.sh
+[28.768s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/environment/path.dsv
+[28.772s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.bash
+[28.777s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.sh
+[28.784s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.zsh
+[28.789s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/local_setup.dsv
+[28.795s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/package.dsv
+[28.800s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/ament_index/resource_index/packages/rmoss_gz_base
+[28.805s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/ament_index/resource_index/rclcpp_components/rmoss_gz_base
+[28.810s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/cmake/ament_cmake_export_targets-extras.cmake
+[28.816s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/cmake/ament_cmake_export_dependencies-extras.cmake
+[28.821s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseConfig.cmake
+[28.827s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseConfig-version.cmake
+[28.835s] -- Symlinking: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/package.xml
+[28.839s] -- Installing: /home/rm/fzsd2025/install/rmoss_gz_base/lib/librmoss_gz_base.so
+[28.840s] -- Set runtime path of "/home/rm/fzsd2025/install/rmoss_gz_base/lib/librmoss_gz_base.so" to ""
+[28.840s] -- Installing: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseExport.cmake
+[28.840s] -- Installing: /home/rm/fzsd2025/install/rmoss_gz_base/share/rmoss_gz_base/cmake/rmoss_gz_baseExport-release.cmake
+[28.841s] Invoked command in '/home/rm/fzsd2025/build/rmoss_gz_base' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/install/rmoss_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025/build/rmoss_gz_base

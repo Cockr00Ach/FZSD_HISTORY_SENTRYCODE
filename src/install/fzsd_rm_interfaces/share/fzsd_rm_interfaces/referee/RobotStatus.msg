@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/fzsd_rm_interfaces/msg/referee/RobotStatus.msg

@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/vision_interfaces/ament_cmake_core/vision_interfacesConfig.cmake

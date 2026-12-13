@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_generator_py/rmoss_interfaces/srv/_get_camera_info_s.c

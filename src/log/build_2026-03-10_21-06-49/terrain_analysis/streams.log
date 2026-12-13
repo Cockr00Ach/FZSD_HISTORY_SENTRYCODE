@@ -1,0 +1,130 @@
+[0.004s] Invoking command in '/home/rm/fzsd2025/src/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/terrain_analysis -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/terrain_analysis
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.073s] -- The CXX compiler identification is GNU 11.4.0
+[0.078s] -- Detecting C compiler ABI info
+[0.125s] -- Detecting C compiler ABI info - done
+[0.129s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.129s] -- Detecting C compile features
+[0.129s] -- Detecting C compile features - done
+[0.131s] -- Detecting CXX compiler ABI info
+[0.183s] -- Detecting CXX compiler ABI info - done
+[0.187s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.187s] -- Detecting CXX compile features
+[0.187s] -- Detecting CXX compile features - done
+[0.188s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.284s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.320s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.399s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.402s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.407s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.414s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.423s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.449s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.451s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.509s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.528s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.554s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.563s] -- Looking for pthread.h
+[0.609s] -- Looking for pthread.h - found
+[0.610s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.660s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.660s] -- Found Threads: TRUE  
+[0.773s] -- Checking for module 'eigen3'
+[0.783s] --   Found eigen3, version 3.4.0
+[0.805s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.805s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.827s] -- Checking for module 'flann'
+[0.836s] --   Found flann, version 1.9.1
+[0.865s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[0.865s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.475s] -- Checking for module 'libusb-1.0'
+[1.485s] --   Found libusb-1.0, version 1.0.25
+[1.510s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.511s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.550s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.645s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.650s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.654s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.745s] -- Found Qhull version 8.0.2
+[1.845s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.932s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[1.933s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[1.933s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[1.934s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[1.934s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[1.935s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[1.935s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[1.935s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[1.936s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[1.936s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[1.937s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[1.937s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[1.938s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[1.938s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[1.939s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[1.939s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[1.940s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[1.940s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[1.941s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[1.942s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[1.942s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[1.942s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[1.943s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[1.943s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[1.944s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[1.960s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.961s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.961s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.009s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.027s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.027s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.027s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/terrain_analysis/include
+[2.027s] -- Configured cppcheck exclude dirs and/or files: 
+[2.028s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.028s] -- Configured cpplint exclude dirs and/or files: 
+[2.028s] -- Added test 'lint_cmake' to check CMake code style
+[2.029s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.029s] -- Added test 'xmllint' to check XML markup files
+[2.030s] -- Added test 'clang_format' to check C / C++ code style
+[2.030s] -- Added test 'black' to check Python code style
+[2.031s] -- Configuring done
+[2.054s] -- Generating done
+[2.059s] -- Build files have been written to: /home/rm/fzsd2025/src/build/terrain_analysis
+[2.071s] Invoked command in '/home/rm/fzsd2025/src/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/terrain_analysis -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/terrain_analysis
+[2.071s] Invoking command in '/home/rm/fzsd2025/src/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/terrain_analysis -- -j16 -l16
+[2.107s] [ 25%] [32mBuilding CXX object CMakeFiles/terrain_analysis.dir/src/terrain_analysis.cpp.o[0m
+[2.109s] [ 50%] [32mBuilding CXX object CMakeFiles/terrain_analysis_node.dir/rclcpp_components/node_main_terrain_analysis_node.cpp.o[0m
+[4.198s] [ 75%] [32m[1mLinking CXX executable terrain_analysis_node[0m
+[4.314s] [ 75%] Built target terrain_analysis_node
+[19.606s] [100%] [32m[1mLinking CXX shared library libterrain_analysis.so[0m
+[20.045s] [100%] Built target terrain_analysis
+[20.053s] Invoked command in '/home/rm/fzsd2025/src/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/terrain_analysis -- -j16 -l16
+[20.054s] Invoking command in '/home/rm/fzsd2025/src/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/terrain_analysis
+[20.059s] -- Install configuration: "Release"
+[20.059s] -- Execute custom install script
+[20.059s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/lib/terrain_analysis/terrain_analysis_node
+[20.064s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/include/terrain_analysis/terrain_analysis.hpp
+[20.070s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/environment/library_path.sh
+[20.075s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/environment/library_path.dsv
+[20.080s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/lib/libterrain_analysis.so
+[20.086s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/launch/terrain_analysis_launch.py
+[20.091s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/ament_index/resource_index/package_run_dependencies/terrain_analysis
+[20.096s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/ament_index/resource_index/parent_prefix_path/terrain_analysis
+[20.102s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/environment/ament_prefix_path.sh
+[20.107s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/environment/ament_prefix_path.dsv
+[20.112s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/environment/path.sh
+[20.119s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/environment/path.dsv
+[20.124s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/local_setup.bash
+[20.129s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/local_setup.sh
+[20.134s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/local_setup.zsh
+[20.141s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/local_setup.dsv
+[20.148s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/package.dsv
+[20.153s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/ament_index/resource_index/packages/terrain_analysis
+[20.157s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/ament_index/resource_index/rclcpp_components/terrain_analysis
+[20.164s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_dependencies-extras.cmake
+[20.172s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_include_directories-extras.cmake
+[20.177s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/cmake/ament_cmake_export_libraries-extras.cmake
+[20.182s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/cmake/terrain_analysisConfig.cmake
+[20.187s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/cmake/terrain_analysisConfig-version.cmake
+[20.192s] -- Symlinking: /home/rm/fzsd2025/src/install/terrain_analysis/share/terrain_analysis/package.xml
+[20.199s] Invoked command in '/home/rm/fzsd2025/src/build/terrain_analysis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/terrain_analysis

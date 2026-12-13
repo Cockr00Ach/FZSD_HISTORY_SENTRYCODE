@@ -1,0 +1,37 @@
+running develop
+Removing /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim.egg-link (link to .)
+running egg_info
+writing ../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/PKG-INFO
+writing dependency_links to ../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/dependency_links.txt
+writing entry points to ../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/entry_points.txt
+writing requirements to ../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/requires.txt
+writing top-level names to ../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/top_level.txt
+reading manifest file '../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/SOURCES.txt'
+writing manifest file '../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rm/fzsd2025/src/build/cmdtreeautoaim/build
+creating /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib
+creating /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim
+copying cmdtreeautoaim/publisher_node.py -> /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim
+copying cmdtreeautoaim/number_publisher.py -> /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim
+copying cmdtreeautoaim/__init__.py -> /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim
+running install
+running install_lib
+creating /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim
+copying /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim/publisher_node.py -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim
+copying /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim/number_publisher.py -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim
+copying /home/rm/fzsd2025/src/build/cmdtreeautoaim/build/lib/cmdtreeautoaim/__init__.py -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim
+byte-compiling /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim/publisher_node.py to publisher_node.cpython-310.pyc
+byte-compiling /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim/number_publisher.py to number_publisher.cpython-310.pyc
+byte-compiling /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/cmdtreeautoaim -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/share/ament_index/resource_index/packages
+copying package.xml -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/share/cmdtreeautoaim
+copying launch/cmdtree_autoaim.launch.py -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/share/cmdtreeautoaim/launch
+running install_egg_info
+Copying ../../../../build/cmdtreeautoaim/cmdtreeautoaim.egg-info to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim-0.0.0-py3.10.egg-info
+running install_scripts
+Installing number_publisher script to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/cmdtreeautoaim
+Installing publisher script to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/cmdtreeautoaim
+writing list of installed files to '/home/rm/fzsd2025/src/build/cmdtreeautoaim/install.log'

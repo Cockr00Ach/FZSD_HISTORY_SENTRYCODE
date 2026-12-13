@@ -1,0 +1,6 @@
+Invoking command in '/home/rm/fzsd2025/src/build/setcmdtree': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/setcmdtree
+Invoked command in '/home/rm/fzsd2025/src/build/setcmdtree' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/setcmdtree
+Invoking command in '/home/rm/fzsd2025/src/build/setcmdtree': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/setcmdtree -- -j16 -l16
+Invoked command in '/home/rm/fzsd2025/src/build/setcmdtree' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/setcmdtree -- -j16 -l16
+Invoking command in '/home/rm/fzsd2025/src/build/setcmdtree': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/setcmdtree
+Invoked command in '/home/rm/fzsd2025/src/build/setcmdtree' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/setcmdtree

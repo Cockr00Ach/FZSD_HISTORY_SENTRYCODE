@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-94aaa135185f05627c86.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "rmoss_interfaces__py",
+					"jsonFile" : "directory-rmoss_interfaces__py-Release-7de75e4ab4ea5fd54767.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rm/fzsd2025/src/build/rmoss_interfaces/rmoss_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "rmoss_interfaces__rs",
+					"jsonFile" : "directory-rmoss_interfaces__rs-Release-8a8421e2a186f33a57c2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rm/fzsd2025/src/build/rmoss_interfaces/rmoss_interfaces__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "rmoss_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rmoss_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rmoss_interfaces_egg-Release-f872188493acea7fc8d8.json",
+					"name" : "ament_cmake_python_build_rmoss_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_rmoss_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_rmoss_interfaces-Release-8c768a74fb36af5b4a3f.json",
+					"name" : "ament_cmake_python_symlink_rmoss_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces-Release-1455cd510ef1f7318bcd.json",
+					"name" : "rmoss_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__cpp-Release-390f4f166fdcbe81930a.json",
+					"name" : "rmoss_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rmoss_interfaces__py::@484b5f0d2bf8ff676adb",
+					"jsonFile" : "target-rmoss_interfaces__py-Release-21c0acd3179b46e71d81.json",
+					"name" : "rmoss_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_generator_c-Release-c1e06d2155d166944d33.json",
+					"name" : "rmoss_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_generator_py-Release-361f2c92429a29bdcf95.json",
+					"name" : "rmoss_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_c-Release-aefc731475f5df27820e.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_c__pyext-Release-2910293b58eb55334110.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_cpp-Release-3308d39fcb9080c9dae3.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_fastrtps_c-Release-972db5f2c7808c2c87ca.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_fastrtps_c__pyext-Release-eea21f01cb2b11817f7f.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_fastrtps_cpp-Release-74f598841ce87092f5e7.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_introspection_c-Release-7411aaf26d3d5bfc2f69.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_introspection_c__pyext-Release-8bf335a65c7b2cd22d2d.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces__rosidl_typesupport_introspection_cpp-Release-417dead3efb3acb069d8.json",
+					"name" : "rmoss_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "rmoss_interfaces__rs::@944ab724e5c6d919a147",
+					"jsonFile" : "target-rmoss_interfaces__rs-Release-d5fa5041e3155cdc5f81.json",
+					"name" : "rmoss_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_interfaces_uninstall-Release-75cec07b2b2e0085942d.json",
+					"name" : "rmoss_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-af2f0d1698f23e96550a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rm/fzsd2025/src/build/rmoss_interfaces",
+		"source" : "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

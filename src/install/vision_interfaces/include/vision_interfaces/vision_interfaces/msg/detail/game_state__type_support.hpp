@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/vision_interfaces/rosidl_generator_cpp/vision_interfaces/msg/detail/game_state__type_support.hpp

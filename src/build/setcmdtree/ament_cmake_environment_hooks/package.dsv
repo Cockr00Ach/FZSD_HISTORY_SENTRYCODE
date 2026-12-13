@@ -1,0 +1,4 @@
+source;share/setcmdtree/local_setup.bash
+source;share/setcmdtree/local_setup.dsv
+source;share/setcmdtree/local_setup.sh
+source;share/setcmdtree/local_setup.zsh

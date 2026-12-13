@@ -1,0 +1,154 @@
+[0.007s] Invoking command in '/home/rm/fzsd2025/src/build/vision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/vision_interfaces -- -j16 -l16
+[0.048s] [  2%] Built target vision_interfaces__cpp
+[0.052s] [ 12%] Built target vision_interfaces__rosidl_generator_c
+[0.060s] [ 12%] Built target ament_cmake_python_symlink_vision_interfaces
+[0.067s] [ 23%] Built target vision_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.068s] [ 34%] Built target vision_interfaces__rosidl_typesupport_cpp
+[0.069s] [ 44%] Built target vision_interfaces__rosidl_typesupport_introspection_cpp
+[0.070s] [ 55%] Built target vision_interfaces__rosidl_typesupport_fastrtps_c
+[0.071s] [ 65%] Built target vision_interfaces__rosidl_typesupport_c
+[0.073s] [ 76%] Built target vision_interfaces__rosidl_typesupport_introspection_c
+[0.096s] [ 76%] Built target vision_interfaces
+[0.116s] [ 78%] Built target vision_interfaces__py
+[0.139s] [ 87%] Built target vision_interfaces__rosidl_generator_py
+[0.159s] [ 91%] Built target vision_interfaces__rosidl_typesupport_introspection_c__pyext
+[0.159s] [ 95%] Built target vision_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[0.160s] [100%] Built target vision_interfaces__rosidl_typesupport_c__pyext
+[0.230s] running egg_info
+[0.231s] writing vision_interfaces.egg-info/PKG-INFO
+[0.231s] writing dependency_links to vision_interfaces.egg-info/dependency_links.txt
+[0.231s] writing top-level names to vision_interfaces.egg-info/top_level.txt
+[0.232s] reading manifest file 'vision_interfaces.egg-info/SOURCES.txt'
+[0.233s] writing manifest file 'vision_interfaces.egg-info/SOURCES.txt'
+[0.259s] [100%] Built target ament_cmake_python_build_vision_interfaces_egg
+[0.268s] Invoked command in '/home/rm/fzsd2025/src/build/vision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/vision_interfaces -- -j16 -l16
+[0.270s] Invoking command in '/home/rm/fzsd2025/src/build/vision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/vision_interfaces
+[0.276s] -- Install configuration: "Release"
+[0.277s] -- Execute custom install script
+[0.278s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/ament_index/resource_index/rosidl_interfaces/vision_interfaces
+[0.279s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/auto_aim.h
+[0.280s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__functions.h
+[0.280s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__struct.h
+[0.280s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__type_support.h
+[0.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__functions.h
+[0.281s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__struct.h
+[0.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__type_support.h
+[0.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__functions.h
+[0.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__struct.h
+[0.282s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__type_support.h
+[0.283s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/game_state.h
+[0.283s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/robot.h
+[0.284s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/rosidl_generator_c__visibility_control.h
+[0.284s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/library_path.sh
+[0.284s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/library_path.dsv
+[0.285s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__rosidl_typesupport_fastrtps_c.h
+[0.285s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__rosidl_typesupport_fastrtps_c.h
+[0.286s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__rosidl_typesupport_fastrtps_c.h
+[0.286s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.286s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__rosidl_typesupport_introspection_c.h
+[0.287s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__rosidl_typesupport_introspection_c.h
+[0.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__rosidl_typesupport_introspection_c.h
+[0.288s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.289s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/auto_aim.hpp
+[0.290s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__builder.hpp
+[0.290s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__struct.hpp
+[0.291s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__traits.hpp
+[0.291s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__type_support.hpp
+[0.291s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__builder.hpp
+[0.291s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__struct.hpp
+[0.291s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__traits.hpp
+[0.292s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__type_support.hpp
+[0.292s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__builder.hpp
+[0.292s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__struct.hpp
+[0.293s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__traits.hpp
+[0.293s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__type_support.hpp
+[0.293s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/game_state.hpp
+[0.293s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/robot.hpp
+[0.294s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.294s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__rosidl_typesupport_fastrtps_cpp.hpp
+[0.295s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__rosidl_typesupport_fastrtps_cpp.hpp
+[0.295s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__rosidl_typesupport_fastrtps_cpp.hpp
+[0.295s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.296s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/auto_aim__rosidl_typesupport_introspection_cpp.hpp
+[0.296s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/game_state__rosidl_typesupport_introspection_cpp.hpp
+[0.296s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/include/vision_interfaces/vision_interfaces/msg/detail/robot__rosidl_typesupport_introspection_cpp.hpp
+[0.297s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/pythonpath.sh
+[0.297s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/pythonpath.dsv
+[0.298s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[0.298s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.299s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.299s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[0.300s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/__init__.py
+[0.300s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/_vision_interfaces_s.ep.rosidl_typesupport_c.c
+[0.301s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/_vision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.301s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/_vision_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[0.301s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/libvision_interfaces__rosidl_generator_py.so
+[0.301s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/__init__.py
+[0.302s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/_auto_aim.py
+[0.302s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/_auto_aim_s.c
+[0.302s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/_game_state.py
+[0.302s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/_game_state_s.c
+[0.302s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/_robot.py
+[0.302s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg/_robot_s.c
+[0.303s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/vision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.303s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/vision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.303s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/vision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.303s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/vision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.304s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/vision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.304s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/vision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.305s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/msg/Robot.idl
+[0.306s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/msg/AutoAim.idl
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/msg/GameState.idl
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/msg/Robot.msg
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/msg/AutoAim.msg
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/msg/GameState.msg
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/ament_index/resource_index/package_run_dependencies/vision_interfaces
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/ament_index/resource_index/parent_prefix_path/vision_interfaces
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/ament_prefix_path.sh
+[0.307s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/ament_prefix_path.dsv
+[0.308s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/path.sh
+[0.308s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/environment/path.dsv
+[0.309s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/local_setup.bash
+[0.309s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/local_setup.sh
+[0.309s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/local_setup.zsh
+[0.309s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/local_setup.dsv
+[0.309s] -- Symlinking: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/package.dsv
+[0.315s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/ament_index/resource_index/packages/vision_interfaces
+[0.315s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/rosidl_cmake-extras.cmake
+[0.315s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.315s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.315s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[0.316s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[0.316s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.316s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.316s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfacesConfig.cmake
+[0.316s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfacesConfig-version.cmake
+[0.316s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/package.xml
+[0.318s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_generator_c.so
+[0.318s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_typesupport_fastrtps_c.so
+[0.318s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_typesupport_introspection_c.so
+[0.318s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_typesupport_c.so
+[0.318s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[0.318s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_typesupport_introspection_cpp.so
+[0.319s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_typesupport_cpp.so
+[0.341s] Listing '/home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces'...
+[0.341s] Listing '/home/rm/fzsd2025/src/install/vision_interfaces/local/lib/python3.10/dist-packages/vision_interfaces/msg'...
+[0.344s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/lib/libvision_interfaces__rosidl_generator_py.so
+[0.345s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_generator_cExport.cmake
+[0.345s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_generator_cExport-release.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_typesupport_fastrtps_cExport-release.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_introspection_cExport-release.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_cExport.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_cExport-release.cmake
+[0.346s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_generator_cppExport.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_introspection_cppExport-release.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_cppExport.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/vision_interfaces__rosidl_typesupport_cppExport-release.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_generator_pyExport.cmake
+[0.347s] -- Up-to-date: /home/rm/fzsd2025/src/install/vision_interfaces/share/vision_interfaces/cmake/export_vision_interfaces__rosidl_generator_pyExport-release.cmake
+[0.370s] Invoked command in '/home/rm/fzsd2025/src/build/vision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/vision_interfaces

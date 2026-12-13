@@ -1,0 +1,17 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/RefereeCmd.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/GameStatus.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/RobotStatus.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/RfidStatus.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/RfidStatusArray.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/ExchangeAmmon.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/Gimbal.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/GimbalCmd.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/ShootCmd.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:msg/ChassisCmd.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/SetColor.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/SetMode.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/GetMode.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/GetCameraInfo.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/GetTaskStatus.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/ControlTask.idl
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_adapter/rmoss_interfaces:srv/ExchangeAmmon.idl

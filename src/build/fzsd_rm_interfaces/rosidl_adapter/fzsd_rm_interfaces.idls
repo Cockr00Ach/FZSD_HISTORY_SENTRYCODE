@@ -1,0 +1,8 @@
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/EventData.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/GameRobotHP.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/GameStatus.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/GroundRobotPosition.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/RfidStatus.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/RobotStatus.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/Models.idl
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_adapter/fzsd_rm_interfaces:msg/RobotStateInfo.idl

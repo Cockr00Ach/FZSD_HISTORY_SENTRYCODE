@@ -1,0 +1,35 @@
+[0.006s] Invoking command in '/home/rm/fzsd2025/src/build/fake_vel_transform': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/fake_vel_transform -- -j16 -l16
+[0.047s] [35m[1mConsolidate compiler generated dependencies of target fake_vel_transform_node[0m
+[0.048s] [35m[1mConsolidate compiler generated dependencies of target fake_vel_transform[0m
+[0.060s] [ 50%] Built target fake_vel_transform_node
+[0.066s] [100%] Built target fake_vel_transform
+[0.074s] Invoked command in '/home/rm/fzsd2025/src/build/fake_vel_transform' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/fake_vel_transform -- -j16 -l16
+[0.075s] Invoking command in '/home/rm/fzsd2025/src/build/fake_vel_transform': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/fake_vel_transform
+[0.080s] -- Install configuration: "Release"
+[0.080s] -- Execute custom install script
+[0.081s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/lib/fake_vel_transform/fake_vel_transform_node
+[0.081s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/include/fake_vel_transform/fake_vel_transform.hpp
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/environment/library_path.sh
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/environment/library_path.dsv
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/lib/libfake_vel_transform.so
+[0.082s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/launch/fake_vel_transform_launch.py
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/ament_index/resource_index/package_run_dependencies/fake_vel_transform
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/ament_index/resource_index/parent_prefix_path/fake_vel_transform
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/environment/ament_prefix_path.sh
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/environment/ament_prefix_path.dsv
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/environment/path.sh
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/environment/path.dsv
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/local_setup.bash
+[0.083s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/local_setup.sh
+[0.084s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/local_setup.zsh
+[0.084s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/local_setup.dsv
+[0.084s] -- Symlinking: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/package.dsv
+[0.089s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/ament_index/resource_index/packages/fake_vel_transform
+[0.089s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/ament_index/resource_index/rclcpp_components/fake_vel_transform
+[0.089s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/cmake/ament_cmake_export_libraries-extras.cmake
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/cmake/fake_vel_transformConfig.cmake
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/cmake/fake_vel_transformConfig-version.cmake
+[0.090s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/fake_vel_transform/share/fake_vel_transform/package.xml
+[0.091s] Invoked command in '/home/rm/fzsd2025/src/build/fake_vel_transform' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/fake_vel_transform

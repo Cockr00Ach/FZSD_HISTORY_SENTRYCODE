@@ -1,0 +1,22 @@
+{
+  "package_name": "rmoss_interfaces",
+  "non_idl_tuples": [
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/referee/RefereeCmd.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/referee/GameStatus.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/referee/RobotStatus.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/referee/RfidStatus.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/referee/RfidStatusArray.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/referee/ExchangeAmmon.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/Gimbal.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/GimbalCmd.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/ShootCmd.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:msg/ChassisCmd.msg",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/SetColor.srv",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/SetMode.srv",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/GetMode.srv",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/GetCameraInfo.srv",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/GetTaskStatus.srv",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/ControlTask.srv",
+    "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces:srv/ExchangeAmmon.srv"
+  ]
+}

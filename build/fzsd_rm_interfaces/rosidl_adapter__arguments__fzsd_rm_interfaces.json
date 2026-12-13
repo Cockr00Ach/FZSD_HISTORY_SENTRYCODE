@@ -1,0 +1,13 @@
+{
+  "package_name": "fzsd_rm_interfaces",
+  "non_idl_tuples": [
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/referee/EventData.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/referee/GameRobotHP.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/referee/GameStatus.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/referee/GroundRobotPosition.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/referee/RfidStatus.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/referee/RobotStatus.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/Models.msg",
+    "/home/rm/fzsd2025/src/fzsd_rm_interfaces:msg/RobotStateInfo.msg"
+  ]
+}

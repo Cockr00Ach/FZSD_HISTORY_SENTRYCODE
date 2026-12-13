@@ -1,0 +1,8 @@
+In file included from /home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/test_fixed_packet_tool.cpp:21:
+/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/dummy_transporter.hpp: In constructor ‘TransporterFactory::TransporterFactory()’:
+/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/dummy_transporter.hpp:68:9: warning: ignoring return value of ‘int pipe(int*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   68 |     pipe(fds1);
+      |     ~~~~^~~~~~
+/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/dummy_transporter.hpp:69:9: warning: ignoring return value of ‘int pipe(int*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   69 |     pipe(fds2);
+      |     ~~~~^~~~~~

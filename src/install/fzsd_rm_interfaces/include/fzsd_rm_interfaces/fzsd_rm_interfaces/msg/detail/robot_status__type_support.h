@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_generator_c/fzsd_rm_interfaces/msg/detail/robot_status__type_support.h

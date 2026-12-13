@@ -1,0 +1,1012 @@
+[0.053s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--cmake-args', '-DCMAKE_BUILD_TYPE=Release', '--parallel-workers', '6']
+[0.054s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DCMAKE_BUILD_TYPE=Release'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x717649964760>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x717649a6dc60>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x717649a6dc60>>)
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.134s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rm/fzsd2025/src'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_base) by extension 'ros'
+[0.142s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_core/rmoss_base' with type 'ros.ament_cmake' and name 'rmoss_base'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam) by extension 'ros'
+[0.143s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam' with type 'ros.ament_cmake' and name 'rmoss_cam'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_core) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_core/rmoss_core' with type 'ros.ament_cmake' and name 'rmoss_core'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion' with type 'ros.ament_cmake' and name 'rmoss_projectile_motion'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/rmoss_util) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_core/rmoss_util' with type 'ros.ament_cmake' and name 'rmoss_util'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'ros'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extensions ['cmake', 'python']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'cmake'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'python'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extensions ['python_setup_py']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_core/tools) by extension 'python_setup_py'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'ros'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base) by extension 'ros'
+[0.146s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base' with type 'ros.ament_cmake' and name 'rmoss_gz_base'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge) by extension 'ros'
+[0.147s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge' with type 'ros.ament_cmake' and name 'rmoss_gz_bridge'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam' with type 'ros.ament_cmake' and name 'rmoss_gz_cam'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins' with type 'ros.ament_cmake' and name 'rmoss_gz_plugins'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'ros'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'cmake'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'python'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extensions ['python_setup_py']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gazebo/tools) by extension 'python_setup_py'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_gz_resources) by extension 'ros'
+[0.149s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_gz_resources' with type 'ros.ament_cmake' and name 'rmoss_gz_resources'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmoss_interfaces) by extension 'ros'
+[0.150s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmoss_interfaces' with type 'ros.ament_cmake' and name 'rmoss_interfaces'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/rmu_gazebo_simulator) by extension 'ros'
+[0.150s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/rmu_gazebo_simulator' with type 'ros.ament_cmake' and name 'rmu_gazebo_simulator'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_gazebo_simulator/sdformat_tools) by extension 'ros'
+[0.151s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_gazebo_simulator/sdformat_tools' with type 'ros.ament_python' and name 'sdformat_tools'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_robot_description) by extension 'ros'
+[0.151s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_robot_description' with type 'ros.ament_cmake' and name 'fzsd2025_robot_description'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'ignore_ament_install'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extensions ['ros']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'ros'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extensions ['cmake', 'python']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'cmake'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'python'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extensions ['python_setup_py']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav) by extension 'python_setup_py'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'ignore_ament_install'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extensions ['ros']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'ros'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extensions ['cmake', 'python']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'cmake'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'python'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extensions ['python_setup_py']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim) by extension 'python_setup_py'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/build) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/build) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/build) ignored
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/install) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/install) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/install) ignored
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/log) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/log) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/log) ignored
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'ignore_ament_install'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extensions ['ros']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'ros'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extensions ['cmake', 'python']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'cmake'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'python'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extensions ['python_setup_py']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src) by extension 'python_setup_py'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extensions ['ros']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim) by extension 'ros'
+[0.153s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim' with type 'ros.ament_python' and name 'cmdtreeautoaim'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extensions ['ros']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'ros'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extensions ['cmake', 'python']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'cmake'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'python'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extensions ['python_setup_py']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/launch) by extension 'python_setup_py'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree) by extension 'ros'
+[0.154s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree' with type 'ros.ament_cmake' and name 'setcmdtree'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extensions ['ignore', 'ignore_ament_install']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extension 'ignore_ament_install'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extensions ['colcon_pkg']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extension 'colcon_pkg'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extensions ['colcon_meta']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/fake_vel_transform) by extension 'ros'
+[0.155s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/fake_vel_transform' with type 'ros.ament_cmake' and name 'fake_vel_transform'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/ign_sim_pointcloud_tool) by extension 'ros'
+[0.155s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/ign_sim_pointcloud_tool' with type 'ros.ament_cmake' and name 'ign_sim_pointcloud_tool'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/livox_ros_driver2) by extension 'ros'
+[0.156s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/livox_ros_driver2' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/loam_interface) by extension 'ros'
+[0.157s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/loam_interface' with type 'ros.ament_cmake' and name 'loam_interface'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/nav2_command_handler) by extension 'ros'
+[0.157s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/nav2_command_handler' with type 'ros.ament_cmake' and name 'nav2_command_handler'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_nav_bringup) by extension 'ros'
+[0.158s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/pb2025_nav_bringup' with type 'ros.ament_cmake' and name 'pb2025_nav_bringup'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb2025_sentry_nav) by extension 'ros'
+[0.159s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/pb2025_sentry_nav' with type 'ros.ament_cmake' and name 'pb2025_sentry_nav'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_nav2_plugins) by extension 'ros'
+[0.160s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/pb_nav2_plugins' with type 'ros.ament_cmake' and name 'pb_nav2_plugins'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller' with type 'ros.ament_cmake' and name 'pb_omni_pid_pursuit_controller'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pb_teleop_twist_joy) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/pb_teleop_twist_joy' with type 'ros.ament_cmake' and name 'pb_teleop_twist_joy'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/point_lio) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/point_lio' with type 'ros.ament_cmake' and name 'point_lio'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/pointcloud_to_laserscan) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/pointcloud_to_laserscan' with type 'ros.ament_cmake' and name 'pointcloud_to_laserscan'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/sensor_scan_generation) by extension 'ros'
+[0.169s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/sensor_scan_generation' with type 'ros.ament_cmake' and name 'sensor_scan_generation'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extension 'ignore'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extension 'ignore_ament_install'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extensions ['colcon_pkg']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extension 'colcon_pkg'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extensions ['colcon_meta']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extension 'colcon_meta'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extensions ['ros']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/small_gicp_relocalization) by extension 'ros'
+[0.169s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/small_gicp_relocalization' with type 'ros.ament_cmake' and name 'small_gicp_relocalization'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extension 'ignore'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extension 'ignore_ament_install'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extensions ['colcon_pkg']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extension 'colcon_pkg'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extensions ['colcon_meta']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd2025_sentry_nav/terrain_analysis) by extension 'ros'
+[0.170s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd2025_sentry_nav/terrain_analysis' with type 'ros.ament_cmake' and name 'terrain_analysis'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_rm_interfaces) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd_rm_interfaces' with type 'ros.ament_cmake' and name 'fzsd_rm_interfaces'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(fzsd_vision_serial_driver) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'fzsd_vision_serial_driver' with type 'ros.ament_cmake' and name 'fzsd_vision_serial_driver'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'ros'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extensions ['cmake', 'python']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'cmake'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'python'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extensions ['python_setup_py']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(lianmen_map) by extension 'python_setup_py'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.188s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/rm/pcd2pgm/install
+[0.188s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/rm/autoaim2026/install
+[0.189s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 342 installed packages in /opt/ros/humble
+[0.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'cmake_target' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'cmake_clean_first' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'cmake_force_configure' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'ament_cmake_args' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'cmdtreeautoaim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.211s] DEBUG:colcon.colcon_core.verb:Building package 'cmdtreeautoaim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/cmdtreeautoaim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/cmdtreeautoaim', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/cmdtreeautoaim', 'symlink_install': True, 'test_result_base': None}
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'cmake_target' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'cmake_clean_cache' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'cmake_clean_first' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'cmake_force_configure' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'ament_cmake_args' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'catkin_cmake_args' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fake_vel_transform' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.211s] DEBUG:colcon.colcon_core.verb:Building package 'fake_vel_transform' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/fake_vel_transform', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/fake_vel_transform', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/fake_vel_transform', 'symlink_install': True, 'test_result_base': None}
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.211s] Level 5:colcon.colcon_core.verb:set package 'fzsd_rm_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.211s] DEBUG:colcon.colcon_core.verb:Building package 'fzsd_rm_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/fzsd_rm_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/fzsd_rm_interfaces', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd_rm_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'cmake_target' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'cmake_clean_cache' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'cmake_clean_first' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'cmake_force_configure' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'ament_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'catkin_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'ign_sim_pointcloud_tool' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.212s] DEBUG:colcon.colcon_core.verb:Building package 'ign_sim_pointcloud_tool' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/ign_sim_pointcloud_tool', 'symlink_install': True, 'test_result_base': None}
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_first' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_force_configure' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'ament_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.212s] DEBUG:colcon.colcon_core.verb:Building package 'livox_ros_driver2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/livox_ros_driver2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/livox_ros_driver2', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2', 'symlink_install': True, 'test_result_base': None}
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'cmake_target' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'loam_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.212s] DEBUG:colcon.colcon_core.verb:Building package 'loam_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/loam_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/loam_interface', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface', 'symlink_install': True, 'test_result_base': None}
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'cmake_target' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'cmake_clean_cache' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'cmake_clean_first' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'cmake_force_configure' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'ament_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'catkin_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'nav2_command_handler' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.212s] DEBUG:colcon.colcon_core.verb:Building package 'nav2_command_handler' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/nav2_command_handler', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/nav2_command_handler', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/nav2_command_handler', 'symlink_install': True, 'test_result_base': None}
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'cmake_target' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'cmake_clean_cache' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'cmake_clean_first' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'cmake_force_configure' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'ament_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'catkin_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_nav2_plugins' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.213s] DEBUG:colcon.colcon_core.verb:Building package 'pb_nav2_plugins' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/pb_nav2_plugins', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/pb_nav2_plugins', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_nav2_plugins', 'symlink_install': True, 'test_result_base': None}
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_target' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.213s] DEBUG:colcon.colcon_core.verb:Building package 'pb_omni_pid_pursuit_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/pb_omni_pid_pursuit_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/pb_omni_pid_pursuit_controller', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_omni_pid_pursuit_controller', 'symlink_install': True, 'test_result_base': None}
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'cmake_target' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'cmake_clean_first' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'cmake_force_configure' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'ament_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pb_teleop_twist_joy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.213s] DEBUG:colcon.colcon_core.verb:Building package 'pb_teleop_twist_joy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/pb_teleop_twist_joy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/pb_teleop_twist_joy', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_teleop_twist_joy', 'symlink_install': True, 'test_result_base': None}
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'cmake_target' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'cmake_clean_cache' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'cmake_clean_first' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'cmake_force_configure' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'ament_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'catkin_cmake_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'pointcloud_to_laserscan' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.213s] DEBUG:colcon.colcon_core.verb:Building package 'pointcloud_to_laserscan' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/pointcloud_to_laserscan', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/pointcloud_to_laserscan', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/pointcloud_to_laserscan', 'symlink_install': True, 'test_result_base': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'cmake_target' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'cmake_clean_cache' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'cmake_clean_first' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'cmake_force_configure' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'ament_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'catkin_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_plugins' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.214s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_gz_plugins' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_gz_plugins', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_gz_plugins', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins', 'symlink_install': True, 'test_result_base': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'cmake_target' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'cmake_clean_cache' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'cmake_clean_first' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'cmake_force_configure' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'ament_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'catkin_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_resources' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.214s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_gz_resources' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_gz_resources', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_gz_resources', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gz_resources', 'symlink_install': True, 'test_result_base': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.214s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_interfaces', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'cmake_target' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'cmake_clean_first' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'cmake_force_configure' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'ament_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'rmoss_projectile_motion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.214s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_projectile_motion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_projectile_motion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_projectile_motion', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_projectile_motion', 'symlink_install': True, 'test_result_base': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sdformat_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'sdformat_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/sdformat_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/sdformat_tools', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/sdformat_tools', 'symlink_install': True, 'test_result_base': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'sensor_scan_generation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'sensor_scan_generation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/sensor_scan_generation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/sensor_scan_generation', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/sensor_scan_generation', 'symlink_install': True, 'test_result_base': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'setcmdtree' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'setcmdtree' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/setcmdtree', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/setcmdtree', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree', 'symlink_install': True, 'test_result_base': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'small_gicp_relocalization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'small_gicp_relocalization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/small_gicp_relocalization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/small_gicp_relocalization', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/small_gicp_relocalization', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'terrain_analysis' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'terrain_analysis' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/terrain_analysis', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/terrain_analysis', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/terrain_analysis', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'fzsd2025_robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'fzsd2025_robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/fzsd2025_robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/fzsd2025_robot_description', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_robot_description', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pb2025_sentry_nav' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'pb2025_sentry_nav' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/pb2025_sentry_nav', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/pb2025_sentry_nav', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb2025_sentry_nav', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'point_lio' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'point_lio' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/point_lio', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/point_lio', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/point_lio', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_base' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_base' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_base', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_base', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_base' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_gz_base' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_gz_base', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_gz_base', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_base', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_gz_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_gz_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_gz_bridge', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_bridge', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rmoss_gz_cam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_gz_cam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_gz_cam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_gz_cam', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_cam', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_util' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_util' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_util', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_util', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_util', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'fzsd_vision_serial_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'fzsd_vision_serial_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/fzsd_vision_serial_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/fzsd_vision_serial_driver', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd_vision_serial_driver', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'pb2025_nav_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'pb2025_nav_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/pb2025_nav_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/pb2025_nav_bringup', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb2025_nav_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'rmoss_cam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_cam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_cam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_cam', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam', 'symlink_install': True, 'test_result_base': None}
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'cmake_target' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmoss_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package 'rmoss_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmoss_core', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmoss_core', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_core', 'symlink_install': True, 'test_result_base': None}
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'cmake_target' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'cmake_clean_first' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'cmake_force_configure' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'ament_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'rmu_gazebo_simulator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package 'rmu_gazebo_simulator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rm/fzsd2025/src/build/rmu_gazebo_simulator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rm/fzsd2025/src/install/rmu_gazebo_simulator', 'merge_install': False, 'path': '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmu_gazebo_simulator', 'symlink_install': True, 'test_result_base': None}
+[0.219s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.220s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.220s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces' with build type 'ament_cmake'
+[0.220s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_interfaces'
+[0.221s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.222s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.222s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.224s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gz_resources' with build type 'ament_cmake'
+[0.224s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gz_resources'
+[0.224s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.224s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.226s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins' with build type 'ament_cmake'
+[0.226s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_gazebo/rmoss_gz_plugins'
+[0.226s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.226s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.228s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/sdformat_tools' with build type 'ament_python'
+[0.228s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdformat_tools', 'ament_prefix_path')
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/ament_prefix_path.ps1'
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/ament_prefix_path.dsv'
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/ament_prefix_path.sh'
+[0.229s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.229s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.231s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/fake_vel_transform' with build type 'ament_cmake'
+[0.231s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/fake_vel_transform'
+[0.231s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.231s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.233s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/ign_sim_pointcloud_tool' with build type 'ament_cmake'
+[0.233s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/ign_sim_pointcloud_tool'
+[0.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/rmoss_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_interfaces -- -j16 -l16
+[0.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/rmoss_gz_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_gz_resources -- -j16 -l16
+[0.241s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/rmoss_gz_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_gz_plugins -- -j16 -l16
+[0.564s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/sdformat_tools'
+[0.565s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.565s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/fake_vel_transform': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/fake_vel_transform -- -j16 -l16
+[0.613s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rm/fzsd2025/src/build/rmoss_gz_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_gz_resources -- -j16 -l16
+[0.641s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/rmoss_gz_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_gz_resources
+[0.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool -- -j16 -l16
+[0.770s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmoss_gz_resources)
+[0.778s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rm/fzsd2025/src/build/rmoss_gz_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_gz_resources
+[0.779s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources' for CMake module files
+[0.780s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources' for CMake config files
+[0.782s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmoss_gz_resources', 'cmake_prefix_path')
+[0.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/hook/cmake_prefix_path.ps1'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/hook/cmake_prefix_path.dsv'
+[0.791s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/hook/cmake_prefix_path.sh'
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/bin'
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/lib/pkgconfig/rmoss_gz_resources.pc'
+[0.793s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/lib/python3.10/site-packages'
+[0.793s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/bin'
+[0.794s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.ps1'
+[0.799s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.dsv'
+[0.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.sh'
+[0.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.bash'
+[0.806s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.zsh'
+[0.811s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/colcon-core/packages/rmoss_gz_resources)
+[0.812s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmoss_gz_resources)
+[0.812s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources' for CMake module files
+[0.813s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources' for CMake config files
+[0.814s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmoss_gz_resources', 'cmake_prefix_path')
+[0.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/hook/cmake_prefix_path.ps1'
+[0.819s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/hook/cmake_prefix_path.dsv'
+[0.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/hook/cmake_prefix_path.sh'
+[0.824s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/bin'
+[0.824s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/lib/pkgconfig/rmoss_gz_resources.pc'
+[0.824s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/lib/python3.10/site-packages'
+[0.825s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_gz_resources/bin'
+[0.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.ps1'
+[0.827s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.dsv'
+[0.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.sh'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.bash'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/rmoss_gz_resources/package.zsh'
+[0.833s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rm/fzsd2025/src/install/rmoss_gz_resources/share/colcon-core/packages/rmoss_gz_resources)
+[0.838s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2' with build type 'ament_cmake'
+[0.838s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2'
+[0.838s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.838s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.875s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/livox_ros_driver2 -- -j16 -l16
+[1.525s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/sdformat_tools': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/src/build/sdformat_tools/build --no-deps symlink_data
+[3.793s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdformat_tools', 'pythonpath_develop')
+[3.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/build/sdformat_tools/share/sdformat_tools/hook/pythonpath_develop.ps1'
+[3.794s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/build/sdformat_tools/share/sdformat_tools/hook/pythonpath_develop.dsv'
+[3.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/build/sdformat_tools/share/sdformat_tools/hook/pythonpath_develop.sh'
+[3.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rm/fzsd2025/src/build/sdformat_tools' returned '0': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/src/build/sdformat_tools/build --no-deps symlink_data
+[3.801s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools' for CMake module files
+[3.808s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools' for CMake config files
+[3.809s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools/lib'
+[3.809s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools/bin'
+[3.809s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdformat_tools', 'path')
+[3.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/path.ps1'
+[3.816s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/path.dsv'
+[3.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/path.sh'
+[3.820s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools/lib/pkgconfig/sdformat_tools.pc'
+[3.821s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages'
+[3.821s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdformat_tools', 'pythonpath')
+[3.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/pythonpath.ps1'
+[3.822s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/pythonpath.dsv'
+[3.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/pythonpath.sh'
+[3.827s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/sdformat_tools/bin'
+[3.827s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdformat_tools', 'pythonscriptspath')
+[3.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/pythonscriptspath.ps1'
+[3.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/pythonscriptspath.dsv'
+[3.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/hook/pythonscriptspath.sh'
+[3.833s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sdformat_tools)
+[3.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/package.ps1'
+[3.835s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/package.dsv'
+[3.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/package.sh'
+[3.845s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/package.bash'
+[3.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools/package.zsh'
+[3.846s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rm/fzsd2025/src/install/sdformat_tools/share/colcon-core/packages/sdformat_tools)
+[3.853s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface' with build type 'ament_cmake'
+[3.853s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface'
+[3.855s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.855s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.894s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rm/fzsd2025/src/build/loam_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/loam_interface -- -j16 -l16
+[5.734s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[5.739s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[5.754s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rm/fzsd2025/src/build/rmoss_interfaces' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_interfaces -- -j16 -l16
+[5.760s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmoss_interfaces)
+[5.760s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces' for CMake module files
+[5.766s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces' for CMake config files
+[5.806s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmoss_interfaces', 'cmake_prefix_path')
+[5.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/hook/cmake_prefix_path.ps1'
+[5.807s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/hook/cmake_prefix_path.dsv'
+[5.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/hook/cmake_prefix_path.sh'
+[5.808s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces/lib'
+[5.808s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmoss_interfaces', 'ld_library_path_lib')
+[5.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/hook/ld_library_path_lib.ps1'
+[5.809s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/hook/ld_library_path_lib.dsv'
+[5.809s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/hook/ld_library_path_lib.sh'
+[5.809s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces/bin'
+[5.810s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces/lib/pkgconfig/rmoss_interfaces.pc'
+[5.810s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces/lib/python3.10/site-packages'
+[5.810s] Level 1:colcon.colcon_core.environment:checking '/home/rm/fzsd2025/src/install/rmoss_interfaces/bin'
+[5.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/package.ps1'
+[5.811s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/package.dsv'
+[5.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/package.sh'
+[5.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/package.bash'
+[5.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/rm/fzsd2025/src/install/rmoss_interfaces/share/rmoss_interfaces/package.zsh'
+[5.813s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rm/fzsd2025/src/install/rmoss_interfaces/share/colcon-core/packages/rmoss_interfaces)
+[5.824s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[5.824s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.825s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.825s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.831s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.831s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.831s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.839s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.839s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rm/fzsd2025/src/install/local_setup.ps1'
+[5.840s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rm/fzsd2025/src/install/_local_setup_util_ps1.py'
+[5.841s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rm/fzsd2025/src/install/setup.ps1'
+[5.841s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rm/fzsd2025/src/install/local_setup.sh'
+[5.842s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rm/fzsd2025/src/install/_local_setup_util_sh.py'
+[5.842s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rm/fzsd2025/src/install/setup.sh'
+[5.843s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rm/fzsd2025/src/install/local_setup.bash'
+[5.844s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rm/fzsd2025/src/install/setup.bash'
+[5.844s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rm/fzsd2025/src/install/local_setup.zsh'
+[5.845s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rm/fzsd2025/src/install/setup.zsh'

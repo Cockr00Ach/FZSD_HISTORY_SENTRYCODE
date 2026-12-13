@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_generator_rs/rmoss_interfaces/rust/src/lib.rs

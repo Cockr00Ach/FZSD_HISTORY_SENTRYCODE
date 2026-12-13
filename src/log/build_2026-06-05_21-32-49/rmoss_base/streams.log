@@ -1,0 +1,70 @@
+[0.011s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_base': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim2026/install/vision_serial_driver:/home/rm/autoaim2026/install/vision_attacker:/home/rm/autoaim2026/install/rm_vision_bringup:/home/rm/autoaim2026/install/rm_auto_aim:/home/rm/autoaim2026/install/armor_detector:/home/rm/autoaim2026/install/vision_interfaces:/home/rm/autoaim2026/install/rm_gimbal_description:/home/rm/autoaim2026/install/hik_camera:/home/rm/autoaim2026/install/armor_tracker:/home/rm/autoaim2026/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim2026/install/armor_detector/lib:/home/rm/autoaim2026/install/vision_interfaces/lib:/home/rm/autoaim2026/install/hik_camera/lib:/home/rm/autoaim2026/install/armor_tracker/lib:/home/rm/autoaim2026/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_base -- -j16 -l16
+[0.067s] [  6%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[0.071s] [ 12%] [32mBuilding CXX object CMakeFiles/rmoss_base.dir/src/transporter_driver/udp_transporter.cpp.o[0m
+[0.073s] [ 18%] [32mBuilding CXX object CMakeFiles/rmoss_base.dir/src/transporter_driver/uart_transporter.cpp.o[0m
+[0.074s] [ 25%] [32mBuilding CXX object CMakeFiles/rmoss_base.dir/src/simple_robot_base_node.cpp.o[0m
+[0.076s] [ 31%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[0.614s] [ 37%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[0.646s] [ 37%] Built target gtest_main
+[10.892s] [ 43%] [32m[1mLinking CXX static library libgtest.a[0m
+[10.941s] [ 43%] Built target gtest
+[13.507s] [ 50%] [32m[1mLinking CXX shared library librmoss_base.so[0m
+[13.643s] [ 50%] Built target rmoss_base
+[13.666s] [ 56%] [32mBuilding CXX object test/CMakeFiles/test_udp_transporter.dir/test_udp_transporter.cpp.o[0m
+[13.673s] [ 62%] [32mBuilding CXX object test/CMakeFiles/test_fixed_packet.dir/test_fixed_packet.cpp.o[0m
+[13.675s] [ 68%] [32mBuilding CXX object test/CMakeFiles/test_fixed_packet_tool.dir/test_fixed_packet_tool.cpp.o[0m
+[13.678s] [ 75%] [32mBuilding CXX object CMakeFiles/simple_robot_base.dir/src/simple_robot_base_main.cpp.o[0m
+[14.737s] [ 81%] [32m[1mLinking CXX executable test_fixed_packet[0m
+[14.768s] [ 87%] [32m[1mLinking CXX executable test_udp_transporter[0m
+[14.868s] [ 87%] Built target test_fixed_packet
+[14.883s] [ 87%] Built target test_udp_transporter
+[15.177s] In file included from [01m[K/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/test_fixed_packet_tool.cpp:21[m[K:
+[15.177s] [01m[K/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/dummy_transporter.hpp:[m[K In constructor ‘[01m[KTransporterFactory::TransporterFactory()[m[K’:
+[15.177s] [01m[K/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/dummy_transporter.hpp:68:9:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint pipe(int*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+[15.177s]    68 |     [01;35m[Kpipe(fds1)[m[K;
+[15.178s]       |     [01;35m[K~~~~^~~~~~[m[K
+[15.178s] [01m[K/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_base/test/dummy_transporter.hpp:69:9:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint pipe(int*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+[15.178s]    69 |     [01;35m[Kpipe(fds2)[m[K;
+[15.178s]       |     [01;35m[K~~~~^~~~~~[m[K
+[15.846s] [ 93%] [32m[1mLinking CXX executable test_fixed_packet_tool[0m
+[16.076s] [ 93%] Built target test_fixed_packet_tool
+[18.063s] [100%] [32m[1mLinking CXX executable simple_robot_base[0m
+[18.180s] [100%] Built target simple_robot_base
+[18.198s] Invoked command in '/home/rm/fzsd2025/src/build/rmoss_base' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim2026/install/vision_serial_driver:/home/rm/autoaim2026/install/vision_attacker:/home/rm/autoaim2026/install/rm_vision_bringup:/home/rm/autoaim2026/install/rm_auto_aim:/home/rm/autoaim2026/install/armor_detector:/home/rm/autoaim2026/install/vision_interfaces:/home/rm/autoaim2026/install/rm_gimbal_description:/home/rm/autoaim2026/install/hik_camera:/home/rm/autoaim2026/install/armor_tracker:/home/rm/autoaim2026/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim2026/install/armor_detector/lib:/home/rm/autoaim2026/install/vision_interfaces/lib:/home/rm/autoaim2026/install/hik_camera/lib:/home/rm/autoaim2026/install/armor_tracker/lib:/home/rm/autoaim2026/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_base -- -j16 -l16
+[18.200s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_base': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim2026/install/vision_serial_driver:/home/rm/autoaim2026/install/vision_attacker:/home/rm/autoaim2026/install/rm_vision_bringup:/home/rm/autoaim2026/install/rm_auto_aim:/home/rm/autoaim2026/install/armor_detector:/home/rm/autoaim2026/install/vision_interfaces:/home/rm/autoaim2026/install/rm_gimbal_description:/home/rm/autoaim2026/install/hik_camera:/home/rm/autoaim2026/install/armor_tracker:/home/rm/autoaim2026/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim2026/install/armor_detector/lib:/home/rm/autoaim2026/install/vision_interfaces/lib:/home/rm/autoaim2026/install/hik_camera/lib:/home/rm/autoaim2026/install/armor_tracker/lib:/home/rm/autoaim2026/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_base
+[18.207s] -- Install configuration: "Release"
+[18.208s] -- Execute custom install script
+[18.209s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/include/rmoss_base/fixed_packet.hpp
+[18.209s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/include/rmoss_base/fixed_packet_tool.hpp
+[18.209s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/include/rmoss_base/simple_robot_base_node.hpp
+[18.209s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/include/rmoss_base/transporter_interface.hpp
+[18.209s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/include/rmoss_base/uart_transporter.hpp
+[18.210s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/include/rmoss_base/udp_transporter.hpp
+[18.210s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/lib/rmoss_base/simple_robot_base
+[18.211s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/lib/rmoss_base/test_control_chassis.py
+[18.211s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/lib/rmoss_base/test_control_gimbal.py
+[18.211s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/environment/library_path.sh
+[18.211s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/environment/library_path.dsv
+[18.212s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/ament_index/resource_index/package_run_dependencies/rmoss_base
+[18.212s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/ament_index/resource_index/parent_prefix_path/rmoss_base
+[18.213s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/environment/ament_prefix_path.sh
+[18.213s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/environment/ament_prefix_path.dsv
+[18.213s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/environment/path.sh
+[18.213s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/environment/path.dsv
+[18.214s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/local_setup.bash
+[18.214s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/local_setup.sh
+[18.214s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/local_setup.zsh
+[18.214s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/local_setup.dsv
+[18.214s] -- Symlinking: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/package.dsv
+[18.224s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/ament_index/resource_index/packages/rmoss_base
+[18.224s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/ament_index/resource_index/rclcpp_components/rmoss_base
+[18.224s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/cmake/ament_cmake_export_targets-extras.cmake
+[18.225s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/cmake/ament_cmake_export_dependencies-extras.cmake
+[18.225s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/cmake/rmoss_baseConfig.cmake
+[18.225s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/cmake/rmoss_baseConfig-version.cmake
+[18.225s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/package.xml
+[18.226s] -- Installing: /home/rm/fzsd2025/src/install/rmoss_base/lib/librmoss_base.so
+[18.227s] -- Set runtime path of "/home/rm/fzsd2025/src/install/rmoss_base/lib/librmoss_base.so" to ""
+[18.227s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/cmake/rmoss_baseExport.cmake
+[18.227s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_base/share/rmoss_base/cmake/rmoss_baseExport-release.cmake
+[18.230s] Invoked command in '/home/rm/fzsd2025/src/build/rmoss_base' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim2026/install/vision_serial_driver:/home/rm/autoaim2026/install/vision_attacker:/home/rm/autoaim2026/install/rm_vision_bringup:/home/rm/autoaim2026/install/rm_auto_aim:/home/rm/autoaim2026/install/armor_detector:/home/rm/autoaim2026/install/vision_interfaces:/home/rm/autoaim2026/install/rm_gimbal_description:/home/rm/autoaim2026/install/hik_camera:/home/rm/autoaim2026/install/armor_tracker:/home/rm/autoaim2026/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim2026/install/armor_detector/lib:/home/rm/autoaim2026/install/vision_interfaces/lib:/home/rm/autoaim2026/install/hik_camera/lib:/home/rm/autoaim2026/install/armor_tracker/lib:/home/rm/autoaim2026/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_base

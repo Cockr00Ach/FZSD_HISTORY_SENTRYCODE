@@ -1,0 +1,16 @@
+/home/rm/fzsd2025/src/install/setcmdtree/lib/setcmdtree/setcmdtree_node
+/home/rm/fzsd2025/src/install/setcmdtree/share/ament_index/resource_index/package_run_dependencies/setcmdtree
+/home/rm/fzsd2025/src/install/setcmdtree/share/ament_index/resource_index/parent_prefix_path/setcmdtree
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/ament_prefix_path.sh
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/ament_prefix_path.dsv
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/path.sh
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/path.dsv
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.bash
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.sh
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.zsh
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.dsv
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/package.dsv
+/home/rm/fzsd2025/src/install/setcmdtree/share/ament_index/resource_index/packages/setcmdtree
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/cmake/setcmdtreeConfig.cmake
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/cmake/setcmdtreeConfig-version.cmake
+/home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/package.xml

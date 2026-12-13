@@ -1,0 +1,4 @@
+source;share/fzsd_vision_serial_driver/local_setup.bash
+source;share/fzsd_vision_serial_driver/local_setup.dsv
+source;share/fzsd_vision_serial_driver/local_setup.sh
+source;share/fzsd_vision_serial_driver/local_setup.zsh

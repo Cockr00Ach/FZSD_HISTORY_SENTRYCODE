@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_generator_py/rmoss_interfaces/msg/_rfid_status_array.py

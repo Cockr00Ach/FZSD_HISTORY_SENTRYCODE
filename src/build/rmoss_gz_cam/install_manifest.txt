@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/install/rmoss_gz_cam/lib/librmoss_gz_cam.so

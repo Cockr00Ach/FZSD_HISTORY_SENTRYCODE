@@ -1,0 +1,49 @@
+[35m[1mConsolidate compiler generated dependencies of target setcmdtree_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/setcmdtree_node.dir/src/cmdtree.cpp.o[0m
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K In function ‘[01m[Kint PreemptSituation_1(int, int, int)[m[K’:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:90:38:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K{[m[K’ token
+   90 |         else(blood > ROBOT_BLOOD_LOW)[01;31m[K [m[K[32m[K{[m[K return 2; }
+      |                                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                      [32m[K;[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:72:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kenemypreempt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   72 | static int PreemptSituation_1([01;35m[Kint enemypreempt[m[K, int ourpreempt, int blood)
+      |                               [01;35m[K~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:72:53:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kourpreempt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   72 | static int PreemptSituation_1(int enemypreempt, [01;35m[Kint ourpreempt[m[K, int blood)
+      |                                                 [01;35m[K~~~~^~~~~~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K In function ‘[01m[Kint PreemptSituation_2(int, int, int)[m[K’:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:110:38:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K{[m[K’ token
+  110 |         else(blood > ROBOT_BLOOD_LOW)[01;31m[K [m[K[32m[K{[m[K return 2; }
+      |                                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                      [32m[K;[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:94:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kenemypreempt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   94 | static int PreemptSituation_2([01;35m[Kint enemypreempt[m[K, int ourpreempt, int blood)
+      |                               [01;35m[K~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:94:53:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kourpreempt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   94 | static int PreemptSituation_2(int enemypreempt, [01;35m[Kint ourpreempt[m[K, int blood)
+      |                                                 [01;35m[K~~~~^~~~~~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K In function ‘[01m[Kint PreemptSituation_3(int, int, int)[m[K’:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:130:38:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K{[m[K’ token
+  130 |         else(blood > ROBOT_BLOOD_LOW)[01;31m[K [m[K[32m[K{[m[K return 2; }
+      |                                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                      [32m[K;[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:114:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kenemypreempt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  114 | static int PreemptSituation_3([01;35m[Kint enemypreempt[m[K, int ourpreempt, int blood)
+      |                               [01;35m[K~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:114:53:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kourpreempt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  114 | static int PreemptSituation_3(int enemypreempt, [01;35m[Kint ourpreempt[m[K, int blood)
+      |                                                 [01;35m[K~~~~^~~~~~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:131:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  131 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K In function ‘[01m[Kint PreemptSituation_2(int, int, int)[m[K’:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:111:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  111 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K In function ‘[01m[Kint PreemptSituation_1(int, int, int)[m[K’:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:91:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+   91 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+gmake[2]: *** [CMakeFiles/setcmdtree_node.dir/build.make:90：CMakeFiles/setcmdtree_node.dir/src/cmdtree.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/setcmdtree_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

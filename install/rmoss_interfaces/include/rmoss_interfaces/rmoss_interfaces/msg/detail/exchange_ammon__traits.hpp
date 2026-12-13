@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_generator_cpp/rmoss_interfaces/msg/detail/exchange_ammon__traits.hpp

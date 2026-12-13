@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/rfid_status__rosidl_typesupport_fastrtps_c.h

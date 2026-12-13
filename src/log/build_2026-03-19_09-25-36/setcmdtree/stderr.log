@@ -1,0 +1,17 @@
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K In function ‘[01m[KCmdTreeOutput CmdDecisionTree(const CmdTreeInput&)[m[K’:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:200:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  200 |     [01;35m[K}[m[K else {
+      |     [01;35m[K^[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:[m[K At global scope:
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:200:7:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  200 |     } [01;31m[Kelse[m[K {
+      |       [01;31m[K^~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:204:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kreturn[m[K’
+  204 |     [01;31m[Kreturn[m[K output;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/cmdtreeautoaim/src/setcmdtree/src/cmdtree.cpp:205:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  205 | [01;31m[K}[m[K
+      | [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/setcmdtree_node.dir/build.make:90：CMakeFiles/setcmdtree_node.dir/src/cmdtree.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/setcmdtree_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

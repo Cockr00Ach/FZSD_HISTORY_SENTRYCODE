@@ -1,0 +1,4 @@
+Invoking command in '/home/rm/fzsd20251/src/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd20251/src/build/small_gicp_relocalization -- -j16 -l16
+Invoked command in '/home/rm/fzsd20251/src/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd20251/src/build/small_gicp_relocalization -- -j16 -l16
+Invoking command in '/home/rm/fzsd20251/src/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd20251/src/build/small_gicp_relocalization
+Invoked command in '/home/rm/fzsd20251/src/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd20251/src/build/small_gicp_relocalization

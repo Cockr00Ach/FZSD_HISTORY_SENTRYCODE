@@ -1,0 +1,5 @@
+[0.008s] Invoking command in '/home/rm/fzsd2025/src/build/terrain_analysis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/terrain_analysis -- -j16 -l16
+[0.075s] [ 25%] [32mBuilding CXX object CMakeFiles/terrain_analysis_node.dir/rclcpp_components/node_main_terrain_analysis_node.cpp.o[0m
+[0.076s] [ 50%] [32mBuilding CXX object CMakeFiles/terrain_analysis.dir/src/terrain_analysis.cpp.o[0m
+[3.939s] [ 75%] [32m[1mLinking CXX executable terrain_analysis_node[0m
+[4.100s] [ 75%] Built target terrain_analysis_node

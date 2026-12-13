@@ -1,0 +1,10 @@
+[0.013s] Invoking command in '/home/rm/fzsd2025/src/build/nav2_command_handler': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/nav2_command_handler -- -j16 -l16
+[0.047s] [35m[1mConsolidate compiler generated dependencies of target nav2_command_handler_node[0m
+[0.057s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_command_handler_node.dir/src/nav2_command_handler_node.cpp.o[0m
+[0.216s] [01m[K/home/rm/fzsd2025/src/fzsd2025_sentry_nav/nav2_command_handler/src/nav2_command_handler_node.cpp:128:38:[m[K [01;31m[Kerror: [m[Kstray ‘[01m[K`[m[K’ in program
+[0.216s]   128 |       goal_pose.pose.position.y = 4.1[01;31m[K`[m[K  ;
+[0.216s]       |                                      [01;31m[K^[m[K
+[2.623s] gmake[2]: *** [CMakeFiles/nav2_command_handler_node.dir/build.make:76：CMakeFiles/nav2_command_handler_node.dir/src/nav2_command_handler_node.cpp.o] 错误 1
+[2.623s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/nav2_command_handler_node.dir/all] 错误 2
+[2.623s] gmake: *** [Makefile:146：all] 错误 2
+[2.624s] Invoked command in '/home/rm/fzsd2025/src/build/nav2_command_handler' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/nav2_command_handler -- -j16 -l16

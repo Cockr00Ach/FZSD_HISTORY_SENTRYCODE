@@ -1,0 +1,72 @@
+[0.173s] Invoking command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/ign_sim_pointcloud_tool -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool
+[0.182s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.281s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.361s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.363s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.367s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.375s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.384s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.409s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.410s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.493s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.599s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.626s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.879s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.886s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.038s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.044s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.049s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.222s] -- Found Qhull version 8.0.2
+[1.466s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.680s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.692s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.693s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.693s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/ign_sim_pointcloud_tool/include
+[1.693s] -- Configured cppcheck exclude dirs and/or files: 
+[1.694s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.694s] -- Configured cpplint exclude dirs and/or files: 
+[1.694s] -- Added test 'lint_cmake' to check CMake code style
+[1.694s] -- Added test 'xmllint' to check XML markup files
+[1.695s] -- Added test 'clang_format' to check C / C++ code style
+[1.698s] -- Configuring done
+[1.737s] -- Generating done
+[1.746s] -- Build files have been written to: /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool
+[1.762s] Invoked command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/ign_sim_pointcloud_tool -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool
+[1.765s] Invoking command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool -- -j16 -l16
+[1.808s] [35m[1mConsolidate compiler generated dependencies of target ign_sim_pointcloud_tool[0m
+[1.811s] [35m[1mConsolidate compiler generated dependencies of target ign_sim_pointcloud_tool_node[0m
+[1.829s] [ 25%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o[0m
+[1.834s] [ 50%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool_node.dir/rclcpp_components/node_main_ign_sim_pointcloud_tool_node.cpp.o[0m
+[7.562s] [ 75%] [32m[1mLinking CXX executable ign_sim_pointcloud_tool_node[0m
+[7.735s] [ 75%] Built target ign_sim_pointcloud_tool_node
+[20.847s] [100%] [32m[1mLinking CXX shared library libign_sim_pointcloud_tool.so[0m
+[21.224s] [100%] Built target ign_sim_pointcloud_tool
+[21.238s] Invoked command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool -- -j16 -l16
+[21.240s] Invoking command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool
+[21.248s] -- Install configuration: "Release"
+[21.248s] -- Execute custom install script
+[21.249s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/lib/ign_sim_pointcloud_tool/ign_sim_pointcloud_tool_node
+[21.249s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/include/ign_sim_pointcloud_tool/point_cloud_converter.hpp
+[21.249s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/environment/library_path.sh
+[21.249s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/environment/library_path.dsv
+[21.250s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/lib/libign_sim_pointcloud_tool.so
+[21.250s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ament_index/resource_index/package_run_dependencies/ign_sim_pointcloud_tool
+[21.250s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ament_index/resource_index/parent_prefix_path/ign_sim_pointcloud_tool
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/environment/ament_prefix_path.sh
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/environment/ament_prefix_path.dsv
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/environment/path.sh
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/environment/path.dsv
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/local_setup.bash
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/local_setup.sh
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/local_setup.zsh
+[21.251s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/local_setup.dsv
+[21.251s] -- Symlinking: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/package.dsv
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ament_index/resource_index/packages/ign_sim_pointcloud_tool
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ament_index/resource_index/rclcpp_components/ign_sim_pointcloud_tool
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/cmake/ament_cmake_export_dependencies-extras.cmake
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/cmake/ament_cmake_export_include_directories-extras.cmake
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/cmake/ament_cmake_export_libraries-extras.cmake
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/cmake/ign_sim_pointcloud_toolConfig.cmake
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/cmake/ign_sim_pointcloud_toolConfig-version.cmake
+[21.261s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/ign_sim_pointcloud_tool/share/ign_sim_pointcloud_tool/package.xml
+[21.264s] Invoked command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool

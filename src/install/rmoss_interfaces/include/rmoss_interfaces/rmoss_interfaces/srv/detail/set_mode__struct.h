@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_generator_c/rmoss_interfaces/srv/detail/set_mode__struct.h

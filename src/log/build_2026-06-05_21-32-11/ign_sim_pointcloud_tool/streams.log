@@ -1,0 +1,10 @@
+[0.408s] Invoking command in '/home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/ign_sim_pointcloud_tool -- -j16 -l16
+[0.620s] [ 25%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool_node.dir/rclcpp_components/node_main_ign_sim_pointcloud_tool_node.cpp.o[0m
+[0.639s] [ 50%] [32mBuilding CXX object CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o[0m
+[2.501s] gmake[2]: *** wait: 没有子进程。 停止。
+[2.501s] gmake[2]: *** 正在等待未完成的任务....
+[2.502s] gmake[2]: *** wait: 没有子进程。 停止。
+[2.502s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/ign_sim_pointcloud_tool_node.dir/all] 错误 2
+[2.519s] gmake[2]: *** [CMakeFiles/ign_sim_pointcloud_tool.dir/build.make:76: CMakeFiles/ign_sim_pointcloud_tool.dir/src/point_cloud_converter.cpp.o] 中断
+[2.519s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/ign_sim_pointcloud_tool.dir/all] 中断
+[2.519s] gmake: *** [Makefile:146: all] 中断

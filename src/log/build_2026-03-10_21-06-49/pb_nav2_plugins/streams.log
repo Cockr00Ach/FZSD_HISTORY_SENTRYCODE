@@ -1,0 +1,90 @@
+[0.005s] Invoking command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_nav2_plugins -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/pb_nav2_plugins
+[0.049s] -- The C compiler identification is GNU 11.4.0
+[0.087s] -- The CXX compiler identification is GNU 11.4.0
+[0.092s] -- Detecting C compiler ABI info
+[0.153s] -- Detecting C compiler ABI info - done
+[0.161s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.162s] -- Detecting C compile features
+[0.162s] -- Detecting C compile features - done
+[0.164s] -- Detecting CXX compiler ABI info
+[0.228s] -- Detecting CXX compiler ABI info - done
+[0.233s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.233s] -- Detecting CXX compile features
+[0.234s] -- Detecting CXX compile features - done
+[0.235s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.350s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.387s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.472s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.475s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.480s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.488s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.497s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.525s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.527s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.585s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.602s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.628s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.633s] -- Looking for pthread.h
+[0.689s] -- Looking for pthread.h - found
+[0.689s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.743s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.744s] -- Found Threads: TRUE  
+[0.915s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.916s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.916s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.393s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.409s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.410s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.411s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_nav2_plugins/include
+[1.411s] -- Configured cppcheck exclude dirs and/or files: 
+[1.412s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.412s] -- Configured cpplint exclude dirs and/or files: 
+[1.412s] -- Added test 'lint_cmake' to check CMake code style
+[1.412s] -- Added test 'xmllint' to check XML markup files
+[1.413s] -- Added test 'clang_format' to check C / C++ code style
+[1.415s] -- Configuring done
+[1.476s] -- Generating done
+[1.483s] -- Build files have been written to: /home/rm/fzsd2025/src/build/pb_nav2_plugins
+[1.491s] Invoked command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pb_nav2_plugins -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/pb_nav2_plugins
+[1.491s] Invoking command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/pb_nav2_plugins -- -j16 -l16
+[1.530s] [ 20%] [32mBuilding CXX object CMakeFiles/pb_back_up_frees_space_behavior.dir/src/behaviors/back_up_free_space.cpp.o[0m
+[7.504s] [ 40%] [32m[1mLinking CXX shared library libpb_back_up_frees_space_behavior.so[0m
+[7.719s] [ 40%] Built target pb_back_up_frees_space_behavior
+[7.734s] [ 60%] [32mBuilding CXX object CMakeFiles/layers.dir/src/layers/intensity_voxel_layer.cpp.o[0m
+[7.734s] [ 80%] [32mBuilding CXX object CMakeFiles/layers.dir/src/layers/intensity_obstacle_layer.cpp.o[0m
+[18.715s] [100%] [32m[1mLinking CXX shared library liblayers.so[0m
+[18.998s] [100%] Built target layers
+[19.007s] Invoked command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/pb_nav2_plugins -- -j16 -l16
+[19.008s] Invoking command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/pb_nav2_plugins
+[19.012s] -- Install configuration: "Release"
+[19.012s] -- Execute custom install script
+[19.012s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins//behavior_plugin.xml
+[19.018s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins//costmap_plugins.xml
+[19.025s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/include/pb_nav2_plugins/behaviors/back_up_free_space.hpp
+[19.030s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/include/pb_nav2_plugins/layers/intensity_obstacle_layer.hpp
+[19.037s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/include/pb_nav2_plugins/layers/intensity_voxel_layer.hpp
+[19.044s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/library_path.sh
+[19.050s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/library_path.dsv
+[19.055s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/lib/libpb_back_up_frees_space_behavior.so
+[19.061s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/lib/liblayers.so
+[19.068s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/ament_index/resource_index/package_run_dependencies/pb_nav2_plugins
+[19.075s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/ament_index/resource_index/parent_prefix_path/pb_nav2_plugins
+[19.079s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/ament_prefix_path.sh
+[19.085s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/ament_prefix_path.dsv
+[19.090s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/path.sh
+[19.095s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/environment/path.dsv
+[19.102s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.bash
+[19.109s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.sh
+[19.115s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.zsh
+[19.120s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/local_setup.dsv
+[19.126s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/package.dsv
+[19.131s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/ament_index/resource_index/packages/pb_nav2_plugins
+[19.136s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/ament_index/resource_index/nav2_core__pluginlib__plugin/pb_nav2_plugins
+[19.142s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/ament_index/resource_index/nav2_costmap_2d__pluginlib__plugin/pb_nav2_plugins
+[19.147s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.154s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.159s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/ament_cmake_export_libraries-extras.cmake
+[19.165s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/pb_nav2_pluginsConfig.cmake
+[19.170s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/cmake/pb_nav2_pluginsConfig-version.cmake
+[19.175s] -- Symlinking: /home/rm/fzsd2025/src/install/pb_nav2_plugins/share/pb_nav2_plugins/package.xml
+[19.181s] Invoked command in '/home/rm/fzsd2025/src/build/pb_nav2_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/pb_nav2_plugins

@@ -1,0 +1,15 @@
+setup.py
+fzsd_rm_interfaces/__init__.py
+fzsd_rm_interfaces.egg-info/PKG-INFO
+fzsd_rm_interfaces.egg-info/SOURCES.txt
+fzsd_rm_interfaces.egg-info/dependency_links.txt
+fzsd_rm_interfaces.egg-info/top_level.txt
+fzsd_rm_interfaces/msg/__init__.py
+fzsd_rm_interfaces/msg/_event_data.py
+fzsd_rm_interfaces/msg/_game_robot_hp.py
+fzsd_rm_interfaces/msg/_game_status.py
+fzsd_rm_interfaces/msg/_ground_robot_position.py
+fzsd_rm_interfaces/msg/_models.py
+fzsd_rm_interfaces/msg/_rfid_status.py
+fzsd_rm_interfaces/msg/_robot_state_info.py
+fzsd_rm_interfaces/msg/_robot_status.py

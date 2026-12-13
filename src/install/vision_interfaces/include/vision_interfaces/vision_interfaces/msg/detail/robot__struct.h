@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/vision_interfaces/rosidl_generator_c/vision_interfaces/msg/detail/robot__struct.h

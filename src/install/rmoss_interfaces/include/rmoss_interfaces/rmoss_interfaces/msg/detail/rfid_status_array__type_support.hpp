@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_generator_cpp/rmoss_interfaces/msg/detail/rfid_status_array__type_support.hpp

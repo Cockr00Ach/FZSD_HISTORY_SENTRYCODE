@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing cmdtreeautoaim.egg-info/PKG-INFO
+writing dependency_links to cmdtreeautoaim.egg-info/dependency_links.txt
+writing entry points to cmdtreeautoaim.egg-info/entry_points.txt
+writing requirements to cmdtreeautoaim.egg-info/requires.txt
+writing top-level names to cmdtreeautoaim.egg-info/top_level.txt
+reading manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+writing manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim.egg-link (link to .)
+Installing number_publisher script to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/cmdtreeautoaim
+Installing publisher script to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/cmdtreeautoaim
+
+Installed /home/rm/fzsd2025/src/build/cmdtreeautoaim
+running symlink_data
+symbolically linking /home/rm/fzsd2025/src/build/cmdtreeautoaim/resource/cmdtreeautoaim -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/share/ament_index/resource_index/packages
+symbolically linking /home/rm/fzsd2025/src/build/cmdtreeautoaim/package.xml -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/share/cmdtreeautoaim
+symbolically linking /home/rm/fzsd2025/src/build/cmdtreeautoaim/launch/cmdtree_autoaim.launch.py -> /home/rm/fzsd2025/src/install/cmdtreeautoaim/share/cmdtreeautoaim/launch

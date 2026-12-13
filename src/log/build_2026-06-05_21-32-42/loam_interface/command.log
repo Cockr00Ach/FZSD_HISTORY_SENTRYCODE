@@ -1,0 +1,1 @@
+Invoking command in '/home/rm/fzsd2025/src/build/loam_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/loam_interface -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/loam_interface

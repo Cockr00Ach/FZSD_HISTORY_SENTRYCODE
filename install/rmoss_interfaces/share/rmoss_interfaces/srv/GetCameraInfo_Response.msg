@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_cmake/srv/GetCameraInfo_Response.msg

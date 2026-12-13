@@ -1,0 +1,75 @@
+[0.189s] Invoking command in '/home/rm/fzsd2025/src/build/fzsd_rm_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd_rm_interfaces -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/fzsd_rm_interfaces
+[0.212s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.394s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.404s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.408s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.413s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.463s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.496s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.054s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.654s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.408s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.445s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.494s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.496s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.497s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.627s] -- Configuring done
+[2.871s] -- Generating done
+[2.933s] -- Build files have been written to: /home/rm/fzsd2025/src/build/fzsd_rm_interfaces
+[2.978s] Invoked command in '/home/rm/fzsd2025/src/build/fzsd_rm_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd_rm_interfaces -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/src/install/fzsd_rm_interfaces
+[2.978s] Invoking command in '/home/rm/fzsd2025/src/build/fzsd_rm_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/fzsd_rm_interfaces -- -j16 -l16
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_generator_c[0m
+[3.302s] [  1%] Built target fzsd_rm_interfaces__cpp
+[3.302s] [  1%] Built target ament_cmake_python_symlink_fzsd_rm_interfaces
+[3.302s] [ 12%] Built target fzsd_rm_interfaces__rosidl_generator_c
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_typesupport_cpp[0m
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp[0m
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_typesupport_c[0m
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_typesupport_introspection_c[0m
+[3.302s] [35m[1mConsolidate compiler generated dependencies of target fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c[0m
+[3.302s] [ 13%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/event_data__type_support.cpp.o[0m
+[3.303s] [ 14%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/ground_robot_position__type_support.cpp.o[0m
+[3.303s] [ 16%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/rfid_status__type_support.cpp.o[0m
+[3.303s] [ 17%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fzsd_rm_interfaces/msg/detail/event_data__type_support.cpp.o[0m
+[3.303s] [ 18%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_status__type_support.cpp.o[0m
+[3.303s] [ 19%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_status__type_support.cpp.o[0m
+[3.303s] [ 20%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_state_info__type_support.cpp.o[0m
+[3.303s] [ 21%] [32mBuilding CXX object CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_robot_hp__type_support.cpp.o[0m
+[3.306s] Fatal Python error: init_import_site: Failed to import the site module
+[3.306s] Python runtime state: initialized
+[3.306s] Traceback (most recent call last):
+[3.306s]   File "/usr/lib/python3.10/site.py", line 636, in <module>
+[3.307s]     main()
+[3.307s]   File "/usr/lib/python3.10/site.py", line 623, in main
+[3.307s]     known_paths = addsitepackages(known_paths)
+[3.307s]   File "/usr/lib/python3.10/site.py", line 406, in addsitepackages
+[3.307s]     addsitedir(sitedir, known_paths)
+[3.307s]   File "/usr/lib/python3.10/site.py", line 232, in addsitedir
+[3.307s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/build.make:200: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fzsd_rm_interfaces/msg/detail/event_data__type_support.cpp.o] 中断
+[3.307s]     addpackage(sitedir, name, known_paths)
+[3.307s]   File "/usr/lib/python3.10/site.py", line 192, in addpackage
+[3.307s]     exec(line)
+[3.307s]   File "<string>", line 1, in <module>
+[3.307s] KeyboardInterrupt
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c.dir/build.make:199: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fzsd_rm_interfaces/msg/detail/event_data__type_support_c.cpp.o] 中断
+[3.308s] gmake[1]: *** [CMakeFiles/Makefile2:292: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_c.dir/all] 中断
+[3.308s] gmake[1]: *** [CMakeFiles/Makefile2:239: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_fastrtps_c.dir/all] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/ament_cmake_python_build_fzsd_rm_interfaces_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_fzsd_rm_interfaces_egg] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/build.make:227: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fzsd_rm_interfaces/msg/detail/game_status__type_support.cpp.o] 中断
+[3.308s] gmake[1]: *** [CMakeFiles/Makefile2:447: CMakeFiles/ament_cmake_python_build_fzsd_rm_interfaces_egg.dir/all] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/build.make:213: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fzsd_rm_interfaces/msg/detail/game_robot_hp__type_support.cpp.o] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:257: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/models__type_support.cpp.o] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:271: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_state_info__type_support.cpp.o] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:230: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/rfid_status__type_support.cpp.o] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:202: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_status__type_support.cpp.o] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:216: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/ground_robot_position__type_support.cpp.o] 中断
+[3.308s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:174: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/event_data__type_support.cpp.o] 中断
+[3.309s] gmake[1]: *** [CMakeFiles/Makefile2:369: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_cpp.dir/all] 中断
+[3.309s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:188: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_robot_hp__type_support.cpp.o] 中断
+[3.309s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/build.make:244: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_status__type_support.cpp.o] 中断
+[3.309s] gmake[1]: *** [CMakeFiles/Makefile2:395: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/all] 中断
+[3.309s] gmake[2]: *** [CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/build.make:199: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fzsd_rm_interfaces/msg/detail/dds_fastrtps/event_data__type_support.cpp.o] 中断
+[3.309s] gmake[1]: *** [CMakeFiles/Makefile2:343: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/all] 中断
+[3.309s] gmake[1]: *** [CMakeFiles/Makefile2:266: CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_introspection_c.dir/all] 中断
+[3.309s] gmake: *** [Makefile:146: all] 中断

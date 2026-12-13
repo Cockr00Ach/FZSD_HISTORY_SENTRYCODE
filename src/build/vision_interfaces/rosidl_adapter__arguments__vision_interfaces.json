@@ -1,0 +1,8 @@
+{
+  "package_name": "vision_interfaces",
+  "non_idl_tuples": [
+    "/home/rm/fzsd2025/src/vision_interfaces:msg/Robot.msg",
+    "/home/rm/fzsd2025/src/vision_interfaces:msg/AutoAim.msg",
+    "/home/rm/fzsd2025/src/vision_interfaces:msg/GameState.msg"
+  ]
+}

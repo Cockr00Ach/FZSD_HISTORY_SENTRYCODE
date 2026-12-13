@@ -1,0 +1,15 @@
+[0.015s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_gz_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_gz_plugins -- -j16 -l16
+[0.398s] [ 16%] [32mBuilding CXX object CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o[0m
+[0.399s] [ 33%] [32mBuilding CXX object CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o[0m
+[0.403s] [ 50%] [32mBuilding CXX object CMakeFiles/MecanumDrive2.dir/plugins/mecanum_drive2/MecanumDrive2.cc.o[0m
+[2.508s] gmake[2]: *** [CMakeFiles/LightBarController.dir/build.make:76: CMakeFiles/LightBarController.dir/plugins/light_bar_controller/LightBarController.cc.o] 中断
+[2.518s] gmake[2]: *** wait: 没有子进程。 停止。
+[2.518s] gmake[2]: *** 正在等待未完成的任务....
+[2.518s] gmake[2]: *** wait: 没有子进程。 停止。
+[2.518s] gmake[1]: *** [CMakeFiles/Makefile2:141：CMakeFiles/MecanumDrive2.dir/all] 错误 2
+[2.526s] gmake[2]: *** [CMakeFiles/ProjectileShooter.dir/build.make:76: CMakeFiles/ProjectileShooter.dir/plugins/projectile_shooter/ProjectileShooter.cc.o] 中断
+[2.526s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ProjectileShooter.dir/all] 中断
+[2.526s] gmake[1]: *** wait: 没有子进程。 停止。
+[2.526s] gmake[1]: *** 正在等待未完成的任务....
+[2.526s] gmake[1]: *** wait: 没有子进程。 停止。
+[2.526s] gmake: *** [Makefile:146：all] 错误 2

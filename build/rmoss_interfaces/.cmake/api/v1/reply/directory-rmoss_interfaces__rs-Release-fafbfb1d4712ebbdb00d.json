@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rmoss_interfaces__rs",
+		"source" : "/home/rm/fzsd2025/build/rmoss_interfaces/rmoss_interfaces__rs"
+	}
+}

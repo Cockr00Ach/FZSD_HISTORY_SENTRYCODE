@@ -1,0 +1,467 @@
+[0.000000] (-) TimerEvent: {}
+[0.000194] (-) JobUnselected: {'identifier': 'cmdtreeautoaim'}
+[0.000243] (-) JobUnselected: {'identifier': 'fzsd2025_robot_description'}
+[0.000525] (-) JobUnselected: {'identifier': 'fzsd_rm_interfaces'}
+[0.000555] (-) JobUnselected: {'identifier': 'fzsd_vision_serial_driver'}
+[0.000582] (-) JobUnselected: {'identifier': 'ign_sim_pointcloud_tool'}
+[0.000608] (-) JobUnselected: {'identifier': 'livox_ros_driver2'}
+[0.000633] (-) JobUnselected: {'identifier': 'loam_interface'}
+[0.000658] (-) JobUnselected: {'identifier': 'nav2_command_handler'}
+[0.000682] (-) JobUnselected: {'identifier': 'pb2025_nav_bringup'}
+[0.000706] (-) JobUnselected: {'identifier': 'pb2025_sentry_nav'}
+[0.000729] (-) JobUnselected: {'identifier': 'pb_nav2_plugins'}
+[0.000753] (-) JobUnselected: {'identifier': 'pb_omni_pid_pursuit_controller'}
+[0.000776] (-) JobUnselected: {'identifier': 'pb_teleop_twist_joy'}
+[0.000800] (-) JobUnselected: {'identifier': 'point_lio'}
+[0.000824] (-) JobUnselected: {'identifier': 'pointcloud_to_laserscan'}
+[0.000849] (-) JobUnselected: {'identifier': 'rmoss_base'}
+[0.000872] (-) JobUnselected: {'identifier': 'rmoss_cam'}
+[0.001031] (-) JobUnselected: {'identifier': 'rmoss_core'}
+[0.001057] (-) JobUnselected: {'identifier': 'rmoss_gz_base'}
+[0.001082] (-) JobUnselected: {'identifier': 'rmoss_gz_bridge'}
+[0.001106] (-) JobUnselected: {'identifier': 'rmoss_gz_cam'}
+[0.001129] (-) JobUnselected: {'identifier': 'rmoss_gz_plugins'}
+[0.001153] (-) JobUnselected: {'identifier': 'rmoss_gz_resources'}
+[0.001176] (-) JobUnselected: {'identifier': 'rmoss_interfaces'}
+[0.001198] (-) JobUnselected: {'identifier': 'rmoss_projectile_motion'}
+[0.001221] (-) JobUnselected: {'identifier': 'rmoss_util'}
+[0.001421] (-) JobUnselected: {'identifier': 'rmu_gazebo_simulator'}
+[0.001491] (-) JobUnselected: {'identifier': 'sdformat_tools'}
+[0.001520] (-) JobUnselected: {'identifier': 'sensor_scan_generation'}
+[0.001546] (-) JobUnselected: {'identifier': 'setcmdtree'}
+[0.001570] (-) JobUnselected: {'identifier': 'small_gicp'}
+[0.001593] (-) JobUnselected: {'identifier': 'small_gicp_relocalization'}
+[0.001617] (-) JobUnselected: {'identifier': 'terrain_analysis'}
+[0.001644] (fake_vel_transform) JobQueued: {'identifier': 'fake_vel_transform', 'dependencies': OrderedDict()}
+[0.001673] (fake_vel_transform) JobStarted: {'identifier': 'fake_vel_transform'}
+[0.018407] (fake_vel_transform) JobProgress: {'identifier': 'fake_vel_transform', 'progress': 'cmake'}
+[0.019914] (fake_vel_transform) JobProgress: {'identifier': 'fake_vel_transform', 'progress': 'build'}
+[0.020937] (fake_vel_transform) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rm/fzsd2025/build/fake_vel_transform', '--', '-j16', '-l16'], 'cwd': '/home/rm/fzsd2025/build/fake_vel_transform', 'env': OrderedDict([('LANGUAGE', 'zh_CN:en'), ('USER', 'rm'), ('SSH_CLIENT', '10.205.24.103 50288 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rm/fzsd2025/install/terrain_analysis/lib:/home/rm/fzsd2025/install/small_gicp_relocalization/lib:/home/rm/fzsd2025/install/sensor_scan_generation/lib:/home/rm/fzsd2025/install/rmoss_cam/lib:/home/rm/fzsd2025/install/rmoss_util/lib:/home/rm/fzsd2025/install/rmoss_projectile_motion/lib:/home/rm/fzsd2025/install/rmoss_gz_base/lib:/home/rm/fzsd2025/install/rmoss_base/lib:/home/rm/fzsd2025/install/rmoss_interfaces/lib:/home/rm/fzsd2025/install/pointcloud_to_laserscan/lib:/home/rm/fzsd2025/install/pb_teleop_twist_joy/lib:/home/rm/fzsd2025/install/pb_omni_pid_pursuit_controller/lib:/home/rm/fzsd2025/install/pb_nav2_plugins/lib:/home/rm/fzsd2025/install/loam_interface/lib:/home/rm/fzsd2025/install/livox_ros_driver2/lib:/home/rm/fzsd2025/install/ign_sim_pointcloud_tool/lib:/home/rm/fzsd2025/install/fzsd_rm_interfaces/lib:/home/rm/fzsd2025/install/fake_vel_transform/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/rm'), ('OLDPWD', '/home/rm'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/rm/fzsd2025/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rm'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/rm/fzsd2025/install/sdformat_tools/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('PAPERSIZE', 'a4'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('IGN_FILE_PATH', '/home/rm/fzsd2025/install/fzsd2025_robot_description/share/fzsd2025_robot_description/resource/models'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('AMENT_PREFIX_PATH', '/home/rm/fzsd2025/install/pb2025_nav_bringup:/home/rm/fzsd2025/install/terrain_analysis:/home/rm/fzsd2025/install/small_gicp_relocalization:/home/rm/fzsd2025/install/pb2025_sentry_nav:/home/rm/fzsd2025/install/sensor_scan_generation:/home/rm/fzsd2025/install/fzsd2025_robot_description:/home/rm/fzsd2025/install/sdformat_tools:/home/rm/fzsd2025/install/rmoss_core:/home/rm/fzsd2025/install/rmoss_cam:/home/rm/fzsd2025/install/rmoss_util:/home/rm/fzsd2025/install/rmoss_projectile_motion:/home/rm/fzsd2025/install/rmoss_gz_base:/home/rm/fzsd2025/install/rmoss_base:/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/home/rm/fzsd2025/install/pointcloud_to_laserscan:/home/rm/fzsd2025/install/point_lio:/home/rm/fzsd2025/install/pb_teleop_twist_joy:/home/rm/fzsd2025/install/pb_omni_pid_pursuit_controller:/home/rm/fzsd2025/install/pb_nav2_plugins:/home/rm/fzsd2025/install/nav2_command_handler:/home/rm/fzsd2025/install/loam_interface:/home/rm/fzsd2025/install/livox_ros_driver2:/home/rm/fzsd2025/install/ign_sim_pointcloud_tool:/home/rm/fzsd2025/install/fzsd_rm_interfaces:/home/rm/fzsd2025/install/fake_vel_transform:/home/rm/fzsd2025/install/cmdtreeautoaim:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('IGN_GAZEBO_SYSTEM_PLUGIN_PATH', '/home/rm/fzsd2025/install/rmoss_gz_plugins/plugins'), ('LC_NAME', 'zh_CN.UTF-8'), ('IGN_GAZEBO_RESOURCE_PATH', '/home/rm/fzsd2025/install/fzsd2025_robot_description/share/fzsd2025_robot_description/resource/models:/home/rm/fzsd2025/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('PWD', '/home/rm/fzsd2025/build/fake_vel_transform'), ('SDF_PATH', '/home/rm/fzsd2025/install/fzsd2025_robot_description/share/fzsd2025_robot_description/resource/models:/home/rm/fzsd2025/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models'), ('SSH_CONNECTION', '10.205.24.103 50288 10.205.27.239 22'), ('MESA_GL_VERSION_OVERRIDE', '3.3'), ('PYTHONPATH', '/home/rm/fzsd2025/build/sdformat_tools:/home/rm/fzsd2025/install/sdformat_tools/lib/python3.10/site-packages:/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:/home/rm/fzsd2025/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/rm/fzsd2025/install/fzsd_rm_interfaces/local/lib/python3.10/dist-packages:/home/rm/fzsd2025/build/cmdtreeautoaim:/home/rm/fzsd2025/install/cmdtreeautoaim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/rm/fzsd2025/install/pb2025_nav_bringup:/home/rm/fzsd2025/install/terrain_analysis:/home/rm/fzsd2025/install/small_gicp_relocalization:/home/rm/fzsd2025/install/pb2025_sentry_nav:/home/rm/fzsd2025/install/sensor_scan_generation:/home/rm/fzsd2025/install/fzsd2025_robot_description:/home/rm/fzsd2025/install/rmoss_core:/home/rm/fzsd2025/install/rmoss_cam:/home/rm/fzsd2025/install/rmoss_util:/home/rm/fzsd2025/install/rmoss_projectile_motion:/home/rm/fzsd2025/install/rmoss_gz_base:/home/rm/fzsd2025/install/rmoss_base:/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/home/rm/fzsd2025/install/pointcloud_to_laserscan:/home/rm/fzsd2025/install/point_lio:/home/rm/fzsd2025/install/pb_teleop_twist_joy:/home/rm/fzsd2025/install/pb_omni_pid_pursuit_controller:/home/rm/fzsd2025/install/pb_nav2_plugins:/home/rm/fzsd2025/install/nav2_command_handler:/home/rm/fzsd2025/install/loam_interface:/home/rm/fzsd2025/install/livox_ros_driver2:/home/rm/fzsd2025/install/ign_sim_pointcloud_tool:/home/rm/fzsd2025/install/fzsd_rm_interfaces:/home/rm/fzsd2025/install/fake_vel_transform:/home/rm/fzsd2025/install/sdformat_tools:/home/rm/fzsd2025/install/cmdtreeautoaim:/opt/ros/humble')]), 'shell': False}
+[0.099477] (-) TimerEvent: {}
+[0.135386] (fake_vel_transform) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target fake_vel_transform_node\n'}
+[0.135605] (fake_vel_transform) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target fake_vel_transform\n'}
+[0.176968] (fake_vel_transform) StdoutLine: {'line': b'[ 50%] Built target fake_vel_transform_node\n'}
+[0.180762] (fake_vel_transform) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/fake_vel_transform.dir/src/fake_vel_transform.cpp.o\n'}
+[0.199583] (-) TimerEvent: {}
+[0.299765] (-) TimerEvent: {}
+[0.399945] (-) TimerEvent: {}
+[0.500130] (-) TimerEvent: {}
+[0.600291] (-) TimerEvent: {}
+[0.700477] (-) TimerEvent: {}
+[0.800692] (-) TimerEvent: {}
+[0.900926] (-) TimerEvent: {}
+[1.001144] (-) TimerEvent: {}
+[1.101357] (-) TimerEvent: {}
+[1.201562] (-) TimerEvent: {}
+[1.301768] (-) TimerEvent: {}
+[1.401999] (-) TimerEvent: {}
+[1.502196] (-) TimerEvent: {}
+[1.602401] (-) TimerEvent: {}
+[1.702603] (-) TimerEvent: {}
+[1.802798] (-) TimerEvent: {}
+[1.903000] (-) TimerEvent: {}
+[2.003296] (-) TimerEvent: {}
+[2.103518] (-) TimerEvent: {}
+[2.203730] (-) TimerEvent: {}
+[2.303973] (-) TimerEvent: {}
+[2.404180] (-) TimerEvent: {}
+[2.504384] (-) TimerEvent: {}
+[2.604586] (-) TimerEvent: {}
+[2.704789] (-) TimerEvent: {}
+[2.805029] (-) TimerEvent: {}
+[2.905246] (-) TimerEvent: {}
+[3.005650] (-) TimerEvent: {}
+[3.105865] (-) TimerEvent: {}
+[3.206284] (-) TimerEvent: {}
+[3.306520] (-) TimerEvent: {}
+[3.406735] (-) TimerEvent: {}
+[3.506942] (-) TimerEvent: {}
+[3.607146] (-) TimerEvent: {}
+[3.707366] (-) TimerEvent: {}
+[3.807569] (-) TimerEvent: {}
+[3.907782] (-) TimerEvent: {}
+[4.007994] (-) TimerEvent: {}
+[4.108203] (-) TimerEvent: {}
+[4.208420] (-) TimerEvent: {}
+[4.308613] (-) TimerEvent: {}
+[4.408813] (-) TimerEvent: {}
+[4.509044] (-) TimerEvent: {}
+[4.609245] (-) TimerEvent: {}
+[4.709443] (-) TimerEvent: {}
+[4.809683] (-) TimerEvent: {}
+[4.909886] (-) TimerEvent: {}
+[5.010122] (-) TimerEvent: {}
+[5.110564] (-) TimerEvent: {}
+[5.210766] (-) TimerEvent: {}
+[5.310978] (-) TimerEvent: {}
+[5.411189] (-) TimerEvent: {}
+[5.511406] (-) TimerEvent: {}
+[5.611616] (-) TimerEvent: {}
+[5.711856] (-) TimerEvent: {}
+[5.812063] (-) TimerEvent: {}
+[5.912325] (-) TimerEvent: {}
+[6.012719] (-) TimerEvent: {}
+[6.112939] (-) TimerEvent: {}
+[6.213302] (-) TimerEvent: {}
+[6.313734] (-) TimerEvent: {}
+[6.414067] (-) TimerEvent: {}
+[6.514309] (-) TimerEvent: {}
+[6.614626] (-) TimerEvent: {}
+[6.714970] (-) TimerEvent: {}
+[6.815246] (-) TimerEvent: {}
+[6.915507] (-) TimerEvent: {}
+[7.015812] (-) TimerEvent: {}
+[7.116100] (-) TimerEvent: {}
+[7.216303] (-) TimerEvent: {}
+[7.316494] (-) TimerEvent: {}
+[7.416717] (-) TimerEvent: {}
+[7.516968] (-) TimerEvent: {}
+[7.617197] (-) TimerEvent: {}
+[7.717411] (-) TimerEvent: {}
+[7.817597] (-) TimerEvent: {}
+[7.917782] (-) TimerEvent: {}
+[8.018036] (-) TimerEvent: {}
+[8.118330] (-) TimerEvent: {}
+[8.218599] (-) TimerEvent: {}
+[8.318780] (-) TimerEvent: {}
+[8.419027] (-) TimerEvent: {}
+[8.519212] (-) TimerEvent: {}
+[8.619499] (-) TimerEvent: {}
+[8.719698] (-) TimerEvent: {}
+[8.819883] (-) TimerEvent: {}
+[8.920080] (-) TimerEvent: {}
+[9.020278] (-) TimerEvent: {}
+[9.120466] (-) TimerEvent: {}
+[9.220654] (-) TimerEvent: {}
+[9.320845] (-) TimerEvent: {}
+[9.421030] (-) TimerEvent: {}
+[9.521216] (-) TimerEvent: {}
+[9.621422] (-) TimerEvent: {}
+[9.721636] (-) TimerEvent: {}
+[9.821867] (-) TimerEvent: {}
+[9.922081] (-) TimerEvent: {}
+[10.022322] (-) TimerEvent: {}
+[10.122539] (-) TimerEvent: {}
+[10.222751] (-) TimerEvent: {}
+[10.322961] (-) TimerEvent: {}
+[10.423256] (-) TimerEvent: {}
+[10.523550] (-) TimerEvent: {}
+[10.623766] (-) TimerEvent: {}
+[10.723975] (-) TimerEvent: {}
+[10.824269] (-) TimerEvent: {}
+[10.924554] (-) TimerEvent: {}
+[11.024762] (-) TimerEvent: {}
+[11.124964] (-) TimerEvent: {}
+[11.225186] (-) TimerEvent: {}
+[11.325403] (-) TimerEvent: {}
+[11.425604] (-) TimerEvent: {}
+[11.525804] (-) TimerEvent: {}
+[11.626011] (-) TimerEvent: {}
+[11.726232] (-) TimerEvent: {}
+[11.826613] (-) TimerEvent: {}
+[11.926829] (-) TimerEvent: {}
+[12.027038] (-) TimerEvent: {}
+[12.127268] (-) TimerEvent: {}
+[12.227486] (-) TimerEvent: {}
+[12.327698] (-) TimerEvent: {}
+[12.427913] (-) TimerEvent: {}
+[12.528124] (-) TimerEvent: {}
+[12.628301] (-) TimerEvent: {}
+[12.728502] (-) TimerEvent: {}
+[12.828707] (-) TimerEvent: {}
+[12.928921] (-) TimerEvent: {}
+[13.029157] (-) TimerEvent: {}
+[13.129339] (-) TimerEvent: {}
+[13.229580] (-) TimerEvent: {}
+[13.329867] (-) TimerEvent: {}
+[13.430185] (-) TimerEvent: {}
+[13.530513] (-) TimerEvent: {}
+[13.630768] (-) TimerEvent: {}
+[13.730974] (-) TimerEvent: {}
+[13.831191] (-) TimerEvent: {}
+[13.931406] (-) TimerEvent: {}
+[14.031616] (-) TimerEvent: {}
+[14.131823] (-) TimerEvent: {}
+[14.232028] (-) TimerEvent: {}
+[14.332244] (-) TimerEvent: {}
+[14.432457] (-) TimerEvent: {}
+[14.532660] (-) TimerEvent: {}
+[14.632867] (-) TimerEvent: {}
+[14.733073] (-) TimerEvent: {}
+[14.833624] (-) TimerEvent: {}
+[14.933835] (-) TimerEvent: {}
+[15.033999] (-) TimerEvent: {}
+[15.134206] (-) TimerEvent: {}
+[15.234428] (-) TimerEvent: {}
+[15.334636] (-) TimerEvent: {}
+[15.434846] (-) TimerEvent: {}
+[15.535064] (-) TimerEvent: {}
+[15.635316] (-) TimerEvent: {}
+[15.735523] (-) TimerEvent: {}
+[15.835740] (-) TimerEvent: {}
+[15.935946] (-) TimerEvent: {}
+[16.036189] (-) TimerEvent: {}
+[16.136402] (-) TimerEvent: {}
+[16.236608] (-) TimerEvent: {}
+[16.336812] (-) TimerEvent: {}
+[16.437021] (-) TimerEvent: {}
+[16.537266] (-) TimerEvent: {}
+[16.637464] (-) TimerEvent: {}
+[16.737694] (-) TimerEvent: {}
+[16.837902] (-) TimerEvent: {}
+[16.938112] (-) TimerEvent: {}
+[17.038300] (-) TimerEvent: {}
+[17.138501] (-) TimerEvent: {}
+[17.238729] (-) TimerEvent: {}
+[17.338936] (-) TimerEvent: {}
+[17.439170] (-) TimerEvent: {}
+[17.539528] (-) TimerEvent: {}
+[17.639842] (-) TimerEvent: {}
+[17.740141] (-) TimerEvent: {}
+[17.840741] (-) TimerEvent: {}
+[17.941139] (-) TimerEvent: {}
+[18.041459] (-) TimerEvent: {}
+[18.141670] (-) TimerEvent: {}
+[18.241898] (-) TimerEvent: {}
+[18.342152] (-) TimerEvent: {}
+[18.442388] (-) TimerEvent: {}
+[18.542591] (-) TimerEvent: {}
+[18.642815] (-) TimerEvent: {}
+[18.743054] (-) TimerEvent: {}
+[18.843298] (-) TimerEvent: {}
+[18.943510] (-) TimerEvent: {}
+[19.043722] (-) TimerEvent: {}
+[19.143922] (-) TimerEvent: {}
+[19.244127] (-) TimerEvent: {}
+[19.344299] (-) TimerEvent: {}
+[19.444502] (-) TimerEvent: {}
+[19.544733] (-) TimerEvent: {}
+[19.644949] (-) TimerEvent: {}
+[19.745210] (-) TimerEvent: {}
+[19.845466] (-) TimerEvent: {}
+[19.945666] (-) TimerEvent: {}
+[20.045863] (-) TimerEvent: {}
+[20.146064] (-) TimerEvent: {}
+[20.246298] (-) TimerEvent: {}
+[20.346567] (-) TimerEvent: {}
+[20.446866] (-) TimerEvent: {}
+[20.547402] (-) TimerEvent: {}
+[20.647795] (-) TimerEvent: {}
+[20.748071] (-) TimerEvent: {}
+[20.848315] (-) TimerEvent: {}
+[20.948517] (-) TimerEvent: {}
+[21.048720] (-) TimerEvent: {}
+[21.148922] (-) TimerEvent: {}
+[21.249118] (-) TimerEvent: {}
+[21.349301] (-) TimerEvent: {}
+[21.449500] (-) TimerEvent: {}
+[21.549731] (-) TimerEvent: {}
+[21.649963] (-) TimerEvent: {}
+[21.750162] (-) TimerEvent: {}
+[21.850378] (-) TimerEvent: {}
+[21.950585] (-) TimerEvent: {}
+[22.050784] (-) TimerEvent: {}
+[22.150988] (-) TimerEvent: {}
+[22.251212] (-) TimerEvent: {}
+[22.351432] (-) TimerEvent: {}
+[22.451646] (-) TimerEvent: {}
+[22.551855] (-) TimerEvent: {}
+[22.652071] (-) TimerEvent: {}
+[22.752286] (-) TimerEvent: {}
+[22.852496] (-) TimerEvent: {}
+[22.952703] (-) TimerEvent: {}
+[23.052920] (-) TimerEvent: {}
+[23.153154] (-) TimerEvent: {}
+[23.253356] (-) TimerEvent: {}
+[23.353568] (-) TimerEvent: {}
+[23.453771] (-) TimerEvent: {}
+[23.554218] (-) TimerEvent: {}
+[23.654441] (-) TimerEvent: {}
+[23.754673] (-) TimerEvent: {}
+[23.854881] (-) TimerEvent: {}
+[23.955087] (-) TimerEvent: {}
+[24.055297] (-) TimerEvent: {}
+[24.155479] (-) TimerEvent: {}
+[24.255718] (-) TimerEvent: {}
+[24.355919] (-) TimerEvent: {}
+[24.456126] (-) TimerEvent: {}
+[24.556306] (-) TimerEvent: {}
+[24.656514] (-) TimerEvent: {}
+[24.756716] (-) TimerEvent: {}
+[24.856919] (-) TimerEvent: {}
+[24.957149] (-) TimerEvent: {}
+[25.057389] (-) TimerEvent: {}
+[25.157587] (-) TimerEvent: {}
+[25.257817] (-) TimerEvent: {}
+[25.358016] (-) TimerEvent: {}
+[25.458271] (-) TimerEvent: {}
+[25.558473] (-) TimerEvent: {}
+[25.658703] (-) TimerEvent: {}
+[25.758908] (-) TimerEvent: {}
+[25.859117] (-) TimerEvent: {}
+[25.959300] (-) TimerEvent: {}
+[26.059506] (-) TimerEvent: {}
+[26.159705] (-) TimerEvent: {}
+[26.259962] (-) TimerEvent: {}
+[26.360164] (-) TimerEvent: {}
+[26.460368] (-) TimerEvent: {}
+[26.560566] (-) TimerEvent: {}
+[26.660765] (-) TimerEvent: {}
+[26.761139] (-) TimerEvent: {}
+[26.861363] (-) TimerEvent: {}
+[26.961569] (-) TimerEvent: {}
+[27.061778] (-) TimerEvent: {}
+[27.161981] (-) TimerEvent: {}
+[27.262209] (-) TimerEvent: {}
+[27.362411] (-) TimerEvent: {}
+[27.462614] (-) TimerEvent: {}
+[27.562824] (-) TimerEvent: {}
+[27.663045] (-) TimerEvent: {}
+[27.763343] (-) TimerEvent: {}
+[27.863656] (-) TimerEvent: {}
+[27.964002] (-) TimerEvent: {}
+[28.064246] (-) TimerEvent: {}
+[28.164443] (-) TimerEvent: {}
+[28.264716] (-) TimerEvent: {}
+[28.364923] (-) TimerEvent: {}
+[28.465157] (-) TimerEvent: {}
+[28.565374] (-) TimerEvent: {}
+[28.665588] (-) TimerEvent: {}
+[28.765806] (-) TimerEvent: {}
+[28.866117] (-) TimerEvent: {}
+[28.966501] (-) TimerEvent: {}
+[29.066799] (-) TimerEvent: {}
+[29.167045] (-) TimerEvent: {}
+[29.267377] (-) TimerEvent: {}
+[29.367810] (-) TimerEvent: {}
+[29.468193] (-) TimerEvent: {}
+[29.568479] (-) TimerEvent: {}
+[29.668715] (-) TimerEvent: {}
+[29.768974] (-) TimerEvent: {}
+[29.869240] (-) TimerEvent: {}
+[29.969478] (-) TimerEvent: {}
+[30.069714] (-) TimerEvent: {}
+[30.169953] (-) TimerEvent: {}
+[30.270170] (-) TimerEvent: {}
+[30.370389] (-) TimerEvent: {}
+[30.470613] (-) TimerEvent: {}
+[30.570814] (-) TimerEvent: {}
+[30.671018] (-) TimerEvent: {}
+[30.771247] (-) TimerEvent: {}
+[30.871471] (-) TimerEvent: {}
+[30.971687] (-) TimerEvent: {}
+[31.071892] (-) TimerEvent: {}
+[31.172129] (-) TimerEvent: {}
+[31.272302] (-) TimerEvent: {}
+[31.372517] (-) TimerEvent: {}
+[31.472728] (-) TimerEvent: {}
+[31.572932] (-) TimerEvent: {}
+[31.673133] (-) TimerEvent: {}
+[31.773305] (-) TimerEvent: {}
+[31.873512] (-) TimerEvent: {}
+[31.973723] (-) TimerEvent: {}
+[32.073929] (-) TimerEvent: {}
+[32.174164] (-) TimerEvent: {}
+[32.274367] (-) TimerEvent: {}
+[32.374593] (-) TimerEvent: {}
+[32.474809] (-) TimerEvent: {}
+[32.575044] (-) TimerEvent: {}
+[32.675266] (-) TimerEvent: {}
+[32.775470] (-) TimerEvent: {}
+[32.875684] (-) TimerEvent: {}
+[32.975890] (-) TimerEvent: {}
+[33.076100] (-) TimerEvent: {}
+[33.176302] (-) TimerEvent: {}
+[33.276513] (-) TimerEvent: {}
+[33.376713] (-) TimerEvent: {}
+[33.476944] (-) TimerEvent: {}
+[33.577217] (-) TimerEvent: {}
+[33.677502] (-) TimerEvent: {}
+[33.777711] (-) TimerEvent: {}
+[33.877916] (-) TimerEvent: {}
+[33.978116] (-) TimerEvent: {}
+[34.078352] (-) TimerEvent: {}
+[34.178559] (-) TimerEvent: {}
+[34.278765] (-) TimerEvent: {}
+[34.378972] (-) TimerEvent: {}
+[34.479204] (-) TimerEvent: {}
+[34.579409] (-) TimerEvent: {}
+[34.679652] (-) TimerEvent: {}
+[34.779960] (-) TimerEvent: {}
+[34.880299] (-) TimerEvent: {}
+[34.980643] (-) TimerEvent: {}
+[35.080914] (-) TimerEvent: {}
+[35.181152] (-) TimerEvent: {}
+[35.281419] (-) TimerEvent: {}
+[35.381641] (-) TimerEvent: {}
+[35.482022] (-) TimerEvent: {}
+[35.582346] (-) TimerEvent: {}
+[35.682565] (-) TimerEvent: {}
+[35.782770] (-) TimerEvent: {}
+[35.882969] (-) TimerEvent: {}
+[35.983169] (-) TimerEvent: {}
+[36.083389] (-) TimerEvent: {}
+[36.183596] (-) TimerEvent: {}
+[36.283855] (-) TimerEvent: {}
+[36.384057] (-) TimerEvent: {}
+[36.484374] (-) TimerEvent: {}
+[36.584583] (-) TimerEvent: {}
+[36.684792] (-) TimerEvent: {}
+[36.784998] (-) TimerEvent: {}
+[36.885212] (-) TimerEvent: {}
+[36.985430] (-) TimerEvent: {}
+[37.085640] (-) TimerEvent: {}
+[37.185851] (-) TimerEvent: {}
+[37.286079] (-) TimerEvent: {}
+[37.386345] (-) TimerEvent: {}
+[37.486551] (-) TimerEvent: {}
+[37.586774] (-) TimerEvent: {}
+[37.686984] (-) TimerEvent: {}
+[37.787186] (-) TimerEvent: {}
+[37.887406] (-) TimerEvent: {}
+[37.987614] (-) TimerEvent: {}
+[38.087820] (-) TimerEvent: {}
+[38.188029] (-) TimerEvent: {}
+[38.288244] (-) TimerEvent: {}
+[38.388470] (-) TimerEvent: {}
+[38.488886] (-) TimerEvent: {}
+[38.526738] (fake_vel_transform) StdoutLine: {'line': b'[100%] Linking CXX shared library libfake_vel_transform.so\n'}
+[38.588997] (-) TimerEvent: {}
+[38.689199] (-) TimerEvent: {}
+[38.789431] (-) TimerEvent: {}
+[38.889643] (-) TimerEvent: {}
+[38.942329] (fake_vel_transform) StdoutLine: {'line': b'[100%] Built target fake_vel_transform\n'}
+[38.957697] (fake_vel_transform) CommandEnded: {'returncode': 0}
+[38.958857] (fake_vel_transform) JobProgress: {'identifier': 'fake_vel_transform', 'progress': 'install'}
+[38.972566] (fake_vel_transform) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rm/fzsd2025/build/fake_vel_transform'], 'cwd': '/home/rm/fzsd2025/build/fake_vel_transform', 'env': OrderedDict([('LANGUAGE', 'zh_CN:en'), ('USER', 'rm'), ('SSH_CLIENT', '10.205.24.103 50288 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rm/fzsd2025/install/terrain_analysis/lib:/home/rm/fzsd2025/install/small_gicp_relocalization/lib:/home/rm/fzsd2025/install/sensor_scan_generation/lib:/home/rm/fzsd2025/install/rmoss_cam/lib:/home/rm/fzsd2025/install/rmoss_util/lib:/home/rm/fzsd2025/install/rmoss_projectile_motion/lib:/home/rm/fzsd2025/install/rmoss_gz_base/lib:/home/rm/fzsd2025/install/rmoss_base/lib:/home/rm/fzsd2025/install/rmoss_interfaces/lib:/home/rm/fzsd2025/install/pointcloud_to_laserscan/lib:/home/rm/fzsd2025/install/pb_teleop_twist_joy/lib:/home/rm/fzsd2025/install/pb_omni_pid_pursuit_controller/lib:/home/rm/fzsd2025/install/pb_nav2_plugins/lib:/home/rm/fzsd2025/install/loam_interface/lib:/home/rm/fzsd2025/install/livox_ros_driver2/lib:/home/rm/fzsd2025/install/ign_sim_pointcloud_tool/lib:/home/rm/fzsd2025/install/fzsd_rm_interfaces/lib:/home/rm/fzsd2025/install/fake_vel_transform/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/rm'), ('OLDPWD', '/home/rm'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/rm/fzsd2025/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rm'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/rm/fzsd2025/install/sdformat_tools/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('PAPERSIZE', 'a4'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('IGN_FILE_PATH', '/home/rm/fzsd2025/install/fzsd2025_robot_description/share/fzsd2025_robot_description/resource/models'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('AMENT_PREFIX_PATH', '/home/rm/fzsd2025/install/pb2025_nav_bringup:/home/rm/fzsd2025/install/terrain_analysis:/home/rm/fzsd2025/install/small_gicp_relocalization:/home/rm/fzsd2025/install/pb2025_sentry_nav:/home/rm/fzsd2025/install/sensor_scan_generation:/home/rm/fzsd2025/install/fzsd2025_robot_description:/home/rm/fzsd2025/install/sdformat_tools:/home/rm/fzsd2025/install/rmoss_core:/home/rm/fzsd2025/install/rmoss_cam:/home/rm/fzsd2025/install/rmoss_util:/home/rm/fzsd2025/install/rmoss_projectile_motion:/home/rm/fzsd2025/install/rmoss_gz_base:/home/rm/fzsd2025/install/rmoss_base:/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/home/rm/fzsd2025/install/pointcloud_to_laserscan:/home/rm/fzsd2025/install/point_lio:/home/rm/fzsd2025/install/pb_teleop_twist_joy:/home/rm/fzsd2025/install/pb_omni_pid_pursuit_controller:/home/rm/fzsd2025/install/pb_nav2_plugins:/home/rm/fzsd2025/install/nav2_command_handler:/home/rm/fzsd2025/install/loam_interface:/home/rm/fzsd2025/install/livox_ros_driver2:/home/rm/fzsd2025/install/ign_sim_pointcloud_tool:/home/rm/fzsd2025/install/fzsd_rm_interfaces:/home/rm/fzsd2025/install/fake_vel_transform:/home/rm/fzsd2025/install/cmdtreeautoaim:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('IGN_GAZEBO_SYSTEM_PLUGIN_PATH', '/home/rm/fzsd2025/install/rmoss_gz_plugins/plugins'), ('LC_NAME', 'zh_CN.UTF-8'), ('IGN_GAZEBO_RESOURCE_PATH', '/home/rm/fzsd2025/install/fzsd2025_robot_description/share/fzsd2025_robot_description/resource/models:/home/rm/fzsd2025/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('PWD', '/home/rm/fzsd2025/build/fake_vel_transform'), ('SDF_PATH', '/home/rm/fzsd2025/install/fzsd2025_robot_description/share/fzsd2025_robot_description/resource/models:/home/rm/fzsd2025/install/rmoss_gz_resources/share/rmoss_gz_resources/resource/models'), ('SSH_CONNECTION', '10.205.24.103 50288 10.205.27.239 22'), ('MESA_GL_VERSION_OVERRIDE', '3.3'), ('PYTHONPATH', '/home/rm/fzsd2025/build/sdformat_tools:/home/rm/fzsd2025/install/sdformat_tools/lib/python3.10/site-packages:/home/rm/fzsd2025/install/rmoss_interfaces/local/lib/python3.10/dist-packages:/home/rm/fzsd2025/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/rm/fzsd2025/install/fzsd_rm_interfaces/local/lib/python3.10/dist-packages:/home/rm/fzsd2025/build/cmdtreeautoaim:/home/rm/fzsd2025/install/cmdtreeautoaim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/rm/fzsd2025/install/pb2025_nav_bringup:/home/rm/fzsd2025/install/terrain_analysis:/home/rm/fzsd2025/install/small_gicp_relocalization:/home/rm/fzsd2025/install/pb2025_sentry_nav:/home/rm/fzsd2025/install/sensor_scan_generation:/home/rm/fzsd2025/install/fzsd2025_robot_description:/home/rm/fzsd2025/install/rmoss_core:/home/rm/fzsd2025/install/rmoss_cam:/home/rm/fzsd2025/install/rmoss_util:/home/rm/fzsd2025/install/rmoss_projectile_motion:/home/rm/fzsd2025/install/rmoss_gz_base:/home/rm/fzsd2025/install/rmoss_base:/home/rm/fzsd2025/install/rmoss_interfaces:/home/rm/fzsd2025/install/rmoss_gz_resources:/home/rm/fzsd2025/install/rmoss_gz_plugins:/home/rm/fzsd2025/install/pointcloud_to_laserscan:/home/rm/fzsd2025/install/point_lio:/home/rm/fzsd2025/install/pb_teleop_twist_joy:/home/rm/fzsd2025/install/pb_omni_pid_pursuit_controller:/home/rm/fzsd2025/install/pb_nav2_plugins:/home/rm/fzsd2025/install/nav2_command_handler:/home/rm/fzsd2025/install/loam_interface:/home/rm/fzsd2025/install/livox_ros_driver2:/home/rm/fzsd2025/install/ign_sim_pointcloud_tool:/home/rm/fzsd2025/install/fzsd_rm_interfaces:/home/rm/fzsd2025/install/fake_vel_transform:/home/rm/fzsd2025/install/sdformat_tools:/home/rm/fzsd2025/install/cmdtreeautoaim:/opt/ros/humble')]), 'shell': False}
+[38.986379] (fake_vel_transform) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[38.987781] (fake_vel_transform) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[38.988474] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/lib/fake_vel_transform/fake_vel_transform_node\n'}
+[38.989705] (-) TimerEvent: {}
+[38.990041] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/include/fake_vel_transform/fake_vel_transform.hpp\n'}
+[38.990406] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/environment/library_path.sh\n'}
+[38.990629] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/environment/library_path.dsv\n'}
+[38.991084] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/lib/libfake_vel_transform.so\n'}
+[38.992110] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/launch/fake_vel_transform_launch.py\n'}
+[38.992454] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/ament_index/resource_index/package_run_dependencies/fake_vel_transform\n'}
+[38.992920] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/ament_index/resource_index/parent_prefix_path/fake_vel_transform\n'}
+[38.993188] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/environment/ament_prefix_path.sh\n'}
+[38.993439] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/environment/ament_prefix_path.dsv\n'}
+[38.993750] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/environment/path.sh\n'}
+[38.993956] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/environment/path.dsv\n'}
+[38.994207] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/local_setup.bash\n'}
+[38.994561] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/local_setup.sh\n'}
+[38.994816] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/local_setup.zsh\n'}
+[38.995014] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/local_setup.dsv\n'}
+[38.995182] (fake_vel_transform) StdoutLine: {'line': b'-- Symlinking: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/package.dsv\n'}
+[39.009699] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/ament_index/resource_index/packages/fake_vel_transform\n'}
+[39.010090] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/ament_index/resource_index/rclcpp_components/fake_vel_transform\n'}
+[39.010631] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[39.010779] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[39.010894] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[39.010948] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/cmake/fake_vel_transformConfig.cmake\n'}
+[39.011005] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/cmake/fake_vel_transformConfig-version.cmake\n'}
+[39.011062] (fake_vel_transform) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rm/fzsd2025/install/fake_vel_transform/share/fake_vel_transform/package.xml\n'}
+[39.012964] (fake_vel_transform) CommandEnded: {'returncode': 0}
+[39.047754] (fake_vel_transform) JobEnded: {'identifier': 'fake_vel_transform', 'rc': 0}
+[39.048194] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/fzsd_rm_interfaces/rosidl_typesupport_introspection_c/fzsd_rm_interfaces/msg/detail/robot_state_info__rosidl_typesupport_introspection_c.h

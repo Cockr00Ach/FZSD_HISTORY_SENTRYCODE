@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/rosidl_typesupport_fastrtps_c/rmoss_interfaces/msg/detail/referee_cmd__rosidl_typesupport_fastrtps_c.h

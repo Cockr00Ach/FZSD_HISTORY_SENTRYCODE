@@ -1,0 +1,18 @@
+[0.363s] Invoking command in '/home/rm/fzsd2025/src/build/cmdtreeautoaim': PYTHONPATH=/home/rm/fzsd2025/src/build/cmdtreeautoaim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/src/build/cmdtreeautoaim/build --no-deps symlink_data
+[0.494s] running develop
+[0.570s] running egg_info
+[0.571s] writing cmdtreeautoaim.egg-info/PKG-INFO
+[0.571s] writing dependency_links to cmdtreeautoaim.egg-info/dependency_links.txt
+[0.571s] writing entry points to cmdtreeautoaim.egg-info/entry_points.txt
+[0.571s] writing requirements to cmdtreeautoaim.egg-info/requires.txt
+[0.571s] writing top-level names to cmdtreeautoaim.egg-info/top_level.txt
+[0.572s] reading manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+[0.572s] writing manifest file 'cmdtreeautoaim.egg-info/SOURCES.txt'
+[0.573s] running build_ext
+[0.573s] Creating /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages/cmdtreeautoaim.egg-link (link to .)
+[0.574s] Installing number_publisher script to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/cmdtreeautoaim
+[0.574s] Installing publisher script to /home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/cmdtreeautoaim
+[0.574s] 
+[0.574s] Installed /home/rm/fzsd2025/src/build/cmdtreeautoaim
+[0.574s] running symlink_data
+[0.589s] Invoked command in '/home/rm/fzsd2025/src/build/cmdtreeautoaim' returned '0': PYTHONPATH=/home/rm/fzsd2025/src/build/cmdtreeautoaim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/cmdtreeautoaim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/src/build/cmdtreeautoaim/build --no-deps symlink_data

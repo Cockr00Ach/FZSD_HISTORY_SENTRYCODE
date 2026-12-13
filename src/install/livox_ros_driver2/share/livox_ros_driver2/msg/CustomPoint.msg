@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/fzsd2025_sentry_nav/livox_ros_driver2/msg/CustomPoint.msg

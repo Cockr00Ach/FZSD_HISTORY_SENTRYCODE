@@ -1,0 +1,100 @@
+[0.003s] Invoking command in '/home/rm/fzsd2025/build/pointcloud_to_laserscan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pointcloud_to_laserscan -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/pointcloud_to_laserscan
+[0.044s] -- The C compiler identification is GNU 11.4.0
+[0.083s] -- The CXX compiler identification is GNU 11.4.0
+[0.087s] -- Detecting C compiler ABI info
+[0.144s] -- Detecting C compiler ABI info - done
+[0.149s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.150s] -- Detecting C compile features
+[0.150s] -- Detecting C compile features - done
+[0.152s] -- Detecting CXX compiler ABI info
+[0.217s] -- Detecting CXX compiler ABI info - done
+[0.223s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.223s] -- Detecting CXX compile features
+[0.223s] -- Detecting CXX compile features - done
+[0.225s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.343s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.393s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.510s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.513s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.519s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.528s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.538s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.567s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.569s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.633s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.657s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.686s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.691s] -- Looking for pthread.h
+[0.743s] -- Looking for pthread.h - found
+[0.743s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.793s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.794s] -- Found Threads: TRUE  
+[0.920s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.927s] In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/pointcloud_to_laserscan` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.
+[0.930s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.931s] -- Configured cppcheck include dirs: /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pointcloud_to_laserscan/include
+[0.931s] -- Configured cppcheck exclude dirs and/or files: 
+[0.931s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.931s] -- Configured cpplint exclude dirs and/or files: 
+[0.931s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.932s] -- Added test 'lint_cmake' to check CMake code style
+[0.932s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.932s] -- Added test 'uncrustify' to check C / C++ code style
+[0.932s] -- Configured uncrustify additional arguments: 
+[0.933s] -- Added test 'xmllint' to check XML markup files
+[0.934s] -- Configuring done
+[0.954s] -- Generating done
+[0.960s] -- Build files have been written to: /home/rm/fzsd2025/build/pointcloud_to_laserscan
+[0.968s] Invoked command in '/home/rm/fzsd2025/build/pointcloud_to_laserscan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rm/fzsd2025/src/fzsd2025_sentry_nav/pointcloud_to_laserscan -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/fzsd2025/install/pointcloud_to_laserscan
+[0.968s] Invoking command in '/home/rm/fzsd2025/build/pointcloud_to_laserscan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/pointcloud_to_laserscan -- -j16 -l16
+[0.999s] [ 10%] Building CXX object CMakeFiles/laserscan_to_pointcloud_node.dir/rclcpp_components/node_main_laserscan_to_pointcloud_node.cpp.o
+[1.000s] [ 20%] Building CXX object CMakeFiles/pointcloud_to_laserscan_node.dir/rclcpp_components/node_main_pointcloud_to_laserscan_node.cpp.o
+[1.003s] [ 30%] Building CXX object CMakeFiles/laserscan_to_pointcloud.dir/src/laserscan_to_pointcloud_node.cpp.o
+[3.433s] [ 40%] Linking CXX executable laserscan_to_pointcloud_node
+[3.438s] [ 50%] Linking CXX executable pointcloud_to_laserscan_node
+[3.528s] [ 50%] Built target laserscan_to_pointcloud_node
+[3.537s] [ 50%] Built target pointcloud_to_laserscan_node
+[10.921s] [ 60%] Linking CXX shared library liblaserscan_to_pointcloud.so
+[11.036s] [ 60%] Built target laserscan_to_pointcloud
+[11.051s] [ 70%] Building CXX object CMakeFiles/pointcloud_to_laserscan.dir/src/pointcloud_to_laserscan_node.cpp.o
+[20.354s] [ 80%] Linking CXX shared library libpointcloud_to_laserscan.so
+[20.498s] [ 80%] Built target pointcloud_to_laserscan
+[20.514s] [ 90%] Building CXX object CMakeFiles/dummy_pointcloud_publisher.dir/src/dummy_pointcloud_publisher.cpp.o
+[23.721s] [100%] Linking CXX executable dummy_pointcloud_publisher
+[23.813s] [100%] Built target dummy_pointcloud_publisher
+[23.820s] Invoked command in '/home/rm/fzsd2025/build/pointcloud_to_laserscan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/build/pointcloud_to_laserscan -- -j16 -l16
+[23.821s] Invoking command in '/home/rm/fzsd2025/build/pointcloud_to_laserscan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/pointcloud_to_laserscan
+[23.825s] -- Install configuration: "Release"
+[23.826s] -- Execute custom install script
+[23.826s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/laserscan_to_pointcloud_node
+[23.831s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node
+[23.835s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/include/pointcloud_to_laserscan/laserscan_to_pointcloud_node.hpp
+[23.841s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/include/pointcloud_to_laserscan/pointcloud_to_laserscan_node.hpp
+[23.846s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/include/pointcloud_to_laserscan/visibility_control.h
+[23.851s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/library_path.sh
+[23.857s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/library_path.dsv
+[23.862s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/lib/liblaserscan_to_pointcloud.so
+[23.867s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/lib/libpointcloud_to_laserscan.so
+[23.873s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/dummy_pointcloud_publisher
+[23.879s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch/sample_laserscan_to_pointcloud_launch.py
+[23.885s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch/sample_pointcloud_to_laserscan_launch.py
+[23.890s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/ament_index/resource_index/package_run_dependencies/pointcloud_to_laserscan
+[23.896s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/ament_index/resource_index/parent_prefix_path/pointcloud_to_laserscan
+[23.903s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/ament_prefix_path.sh
+[23.909s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/ament_prefix_path.dsv
+[23.915s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/path.sh
+[23.920s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/path.dsv
+[23.926s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.bash
+[23.931s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.sh
+[23.936s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.zsh
+[23.942s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.dsv
+[23.946s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/package.dsv
+[23.953s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/ament_index/resource_index/packages/pointcloud_to_laserscan
+[23.957s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/ament_index/resource_index/rclcpp_components/pointcloud_to_laserscan
+[23.962s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.966s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.972s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/ament_cmake_export_libraries-extras.cmake
+[23.978s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/pointcloud_to_laserscanConfig.cmake
+[23.983s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/pointcloud_to_laserscanConfig-version.cmake
+[23.986s] -- Symlinking: /home/rm/fzsd2025/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/package.xml
+[23.992s] Invoked command in '/home/rm/fzsd2025/build/pointcloud_to_laserscan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/build/pointcloud_to_laserscan

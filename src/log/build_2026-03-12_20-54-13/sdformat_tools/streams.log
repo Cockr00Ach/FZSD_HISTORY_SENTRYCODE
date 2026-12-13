@@ -1,0 +1,18 @@
+[0.414s] Invoking command in '/home/rm/fzsd2025/src/build/sdformat_tools': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/src/build/sdformat_tools/build --no-deps symlink_data
+[0.604s] running develop
+[0.700s] running egg_info
+[0.700s] writing sdformat_tools.egg-info/PKG-INFO
+[0.700s] writing dependency_links to sdformat_tools.egg-info/dependency_links.txt
+[0.700s] writing entry points to sdformat_tools.egg-info/entry_points.txt
+[0.700s] writing requirements to sdformat_tools.egg-info/requires.txt
+[0.701s] writing top-level names to sdformat_tools.egg-info/top_level.txt
+[0.701s] reading manifest file 'sdformat_tools.egg-info/SOURCES.txt'
+[0.702s] writing manifest file 'sdformat_tools.egg-info/SOURCES.txt'
+[0.702s] running build_ext
+[0.703s] Creating /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat-tools.egg-link (link to .)
+[0.703s] Installing sdf2urdf script to /home/rm/fzsd2025/src/install/sdformat_tools/bin
+[0.703s] Installing xmacro4sdf script to /home/rm/fzsd2025/src/install/sdformat_tools/bin
+[0.703s] 
+[0.703s] Installed /home/rm/fzsd2025/src/build/sdformat_tools
+[0.703s] running symlink_data
+[0.727s] Invoked command in '/home/rm/fzsd2025/src/build/sdformat_tools' returned '0': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/fzsd2025/src/build/sdformat_tools/build --no-deps symlink_data

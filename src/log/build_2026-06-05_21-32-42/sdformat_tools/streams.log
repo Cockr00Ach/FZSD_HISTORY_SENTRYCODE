@@ -1,0 +1,48 @@
+[0.840s] Invoking command in '/home/rm/fzsd2025/src/build/sdformat_tools': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/rm/fzsd2025/src/build/sdformat_tools/build
+[1.284s] running develop
+[1.583s] Removing /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat-tools.egg-link (link to .)
+[1.697s] Invoked command in '/home/rm/fzsd2025/src/build/sdformat_tools' returned '0': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/rm/fzsd2025/src/build/sdformat_tools/build
+[1.698s] Invoking command in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/sdformat_tools': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sdformat_tools build --build-base /home/rm/fzsd2025/src/build/sdformat_tools/build install --record /home/rm/fzsd2025/src/build/sdformat_tools/install.log --single-version-externally-managed install_data --force
+[3.310s] running egg_info
+[3.310s] writing ../../build/sdformat_tools/sdformat_tools.egg-info/PKG-INFO
+[3.310s] writing dependency_links to ../../build/sdformat_tools/sdformat_tools.egg-info/dependency_links.txt
+[3.310s] writing entry points to ../../build/sdformat_tools/sdformat_tools.egg-info/entry_points.txt
+[3.311s] writing requirements to ../../build/sdformat_tools/sdformat_tools.egg-info/requires.txt
+[3.311s] writing top-level names to ../../build/sdformat_tools/sdformat_tools.egg-info/top_level.txt
+[3.311s] reading manifest file '../../build/sdformat_tools/sdformat_tools.egg-info/SOURCES.txt'
+[3.311s] reading manifest template 'MANIFEST.in'
+[3.311s] adding license file 'LICENSE'
+[3.311s] writing manifest file '../../build/sdformat_tools/sdformat_tools.egg-info/SOURCES.txt'
+[3.311s] running build
+[3.311s] running build_py
+[3.311s] creating /home/rm/fzsd2025/src/build/sdformat_tools/build
+[3.311s] creating /home/rm/fzsd2025/src/build/sdformat_tools/build/lib
+[3.312s] creating /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools
+[3.312s] copying sdformat_tools/xmacro4sdf.py -> /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools
+[3.312s] copying sdformat_tools/sdf_util.py -> /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools
+[3.312s] copying sdformat_tools/__init__.py -> /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools
+[3.312s] copying sdformat_tools/sdf2urdf.py -> /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools
+[3.312s] copying sdformat_tools/urdf_generator.py -> /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools
+[3.312s] running install
+[3.312s] running install_lib
+[3.312s] creating /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools
+[3.312s] copying /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools/xmacro4sdf.py -> /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools
+[3.313s] copying /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools/sdf_util.py -> /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools
+[3.313s] copying /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools/__init__.py -> /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools
+[3.313s] copying /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools/sdf2urdf.py -> /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools
+[3.313s] copying /home/rm/fzsd2025/src/build/sdformat_tools/build/lib/sdformat_tools/urdf_generator.py -> /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools
+[3.313s] byte-compiling /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools/xmacro4sdf.py to xmacro4sdf.cpython-310.pyc
+[3.313s] byte-compiling /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools/sdf_util.py to sdf_util.cpython-310.pyc
+[3.313s] byte-compiling /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools/__init__.py to __init__.cpython-310.pyc
+[3.313s] byte-compiling /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools/sdf2urdf.py to sdf2urdf.cpython-310.pyc
+[3.313s] byte-compiling /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools/urdf_generator.py to urdf_generator.cpython-310.pyc
+[3.313s] running install_data
+[3.314s] copying resource/sdformat_tools -> /home/rm/fzsd2025/src/install/sdformat_tools/share/ament_index/resource_index/packages
+[3.314s] copying package.xml -> /home/rm/fzsd2025/src/install/sdformat_tools/share/sdformat_tools
+[3.314s] running install_egg_info
+[3.314s] Copying ../../build/sdformat_tools/sdformat_tools.egg-info to /home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages/sdformat_tools-0.0.1-py3.10.egg-info
+[3.314s] running install_scripts
+[3.314s] Installing sdf2urdf script to /home/rm/fzsd2025/src/install/sdformat_tools/bin
+[3.314s] Installing xmacro4sdf script to /home/rm/fzsd2025/src/install/sdformat_tools/bin
+[3.314s] writing list of installed files to '/home/rm/fzsd2025/src/build/sdformat_tools/install.log'
+[3.351s] Invoked command in '/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/sdformat_tools' returned '0': PYTHONPATH=/home/rm/fzsd2025/src/build/sdformat_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/fzsd2025/src/install/sdformat_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sdformat_tools build --build-base /home/rm/fzsd2025/src/build/sdformat_tools/build install --record /home/rm/fzsd2025/src/build/sdformat_tools/install.log --single-version-externally-managed install_data --force

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rm/fzsd2025/src/build/rmoss_gz_plugins/libMecanumDrive2.so" "/home/rm/fzsd2025/src/build/rmoss_gz_plugins/libProjectileShooter.so" "/home/rm/fzsd2025/src/build/rmoss_gz_plugins/libLightBarController.so" "TARGETS" "MecanumDrive2" "ProjectileShooter" "LightBarController" "DESTINATION" "plugins")

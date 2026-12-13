@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/nav2_command_handler/ament_cmake_environment_hooks/local_setup.zsh

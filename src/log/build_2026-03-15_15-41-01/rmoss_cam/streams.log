@@ -1,0 +1,62 @@
+[0.013s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_cam': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_util/lib:/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_cam -- -j16 -l16
+[0.054s] [  7%] Built target gtest_main
+[0.056s] [ 14%] Built target usb_cam
+[0.057s] [ 22%] Built target virtual_cam
+[0.062s] [ 29%] Built target gtest
+[0.063s] [ 37%] Built target image_task_demo
+[0.065s] [ 48%] Built target rmoss_cam
+[0.087s] [ 59%] Built target virtual_cam_component
+[0.087s] [ 66%] Built target test_cam_client
+[0.088s] [ 74%] Built target test_cam_server
+[0.089s] [ 85%] Built target usb_cam_component
+[0.094s] [ 92%] Built target image_task_demo_component
+[0.110s] [100%] Built target benchmark_test
+[0.124s] Invoked command in '/home/rm/fzsd2025/src/build/rmoss_cam' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_util/lib:/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/fzsd2025/src/build/rmoss_cam -- -j16 -l16
+[0.127s] Invoking command in '/home/rm/fzsd2025/src/build/rmoss_cam': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_util/lib:/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_cam
+[0.134s] -- Install configuration: "Release"
+[0.134s] -- Execute custom install script
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/lib/rmoss_cam/usb_cam
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/lib/rmoss_cam/virtual_cam
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/lib/rmoss_cam/image_task_demo
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/cam_client.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/cam_interface.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/cam_server.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/image_task_demo_node.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/usb_cam.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/usb_cam_node.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/virtual_cam.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/include/rmoss_cam/virtual_cam_node.hpp
+[0.134s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/lib/rmoss_cam/benchmark_test
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/launch/benchmark.launch.py
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/launch/composition.launch.py
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/launch/usb_cam.launch.py
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/launch/virtual_image_cam.launch.py
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/resource/image_cam_calibration.yaml
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/resource/test.jpg
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/config/cam_params.yaml
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/scripts/task_client.py
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/ament_index/resource_index/package_run_dependencies/rmoss_cam
+[0.136s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/ament_index/resource_index/parent_prefix_path/rmoss_cam
+[0.137s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/environment/ament_prefix_path.sh
+[0.137s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/environment/ament_prefix_path.dsv
+[0.137s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/environment/path.sh
+[0.138s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/environment/path.dsv
+[0.138s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/local_setup.bash
+[0.139s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/local_setup.sh
+[0.139s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/local_setup.zsh
+[0.139s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/local_setup.dsv
+[0.139s] -- Symlinking: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/package.dsv
+[0.143s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/ament_index/resource_index/packages/rmoss_cam
+[0.144s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/ament_index/resource_index/rclcpp_components/rmoss_cam
+[0.144s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/cmake/ament_cmake_export_targets-extras.cmake
+[0.144s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.144s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/cmake/rmoss_camConfig.cmake
+[0.144s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/cmake/rmoss_camConfig-version.cmake
+[0.145s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/package.xml
+[0.145s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_cam/lib/librmoss_cam.so
+[0.146s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_cam/lib/libusb_cam_component.so
+[0.146s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_cam/lib/libvirtual_cam_component.so
+[0.147s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_cam/lib/libimage_task_demo_component.so
+[0.148s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/cmake/export_rmoss_camExport.cmake
+[0.148s] -- Up-to-date: /home/rm/fzsd2025/src/install/rmoss_cam/share/rmoss_cam/cmake/export_rmoss_camExport-release.cmake
+[0.160s] Invoked command in '/home/rm/fzsd2025/src/build/rmoss_cam' returned '0': AMENT_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/fzsd2025/src/install/rmoss_util:/home/rm/fzsd2025/src/install/rmoss_interfaces:/home/rm/autoaim/install/vision_serial_driver:/home/rm/autoaim/install/vision_attacker:/home/rm/autoaim/install/vision_interfaces:/home/rm/autoaim/install/rm_vision_bringup:/home/rm/autoaim/install/rm_gimbal_description:/home/rm/autoaim/install/rm_auto_aim:/home/rm/autoaim/install/hik_camera:/home/rm/autoaim/install/armor_tracker:/home/rm/autoaim/install/armor_detector:/home/rm/autoaim/install/auto_aim_interfaces:/home/rm/pcd2pgm/install/pcd2pgm:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/fzsd2025/src/install/rmoss_util/lib:/home/rm/fzsd2025/src/install/rmoss_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/home/rm/autoaim/install/vision_interfaces/lib:/home/rm/autoaim/install/hik_camera/lib:/home/rm/autoaim/install/armor_tracker/lib:/home/rm/autoaim/install/armor_detector/lib:/home/rm/autoaim/install/auto_aim_interfaces/lib:/home/rm/pcd2pgm/install/pcd2pgm/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/rm/fzsd2025/src/install/rmoss_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/fzsd2025/src/build/rmoss_cam

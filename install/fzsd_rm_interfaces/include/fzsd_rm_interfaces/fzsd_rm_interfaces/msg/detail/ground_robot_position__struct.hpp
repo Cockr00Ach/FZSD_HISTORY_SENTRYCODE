@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/fzsd_rm_interfaces/rosidl_generator_cpp/fzsd_rm_interfaces/msg/detail/ground_robot_position__struct.hpp

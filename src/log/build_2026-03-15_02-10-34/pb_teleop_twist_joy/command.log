@@ -1,0 +1,4 @@
+Invoking command in '/home/rm/fzsd20251/src/build/pb_teleop_twist_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd20251/src/build/pb_teleop_twist_joy -- -j16 -l16
+Invoked command in '/home/rm/fzsd20251/src/build/pb_teleop_twist_joy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd20251/src/build/pb_teleop_twist_joy -- -j16 -l16
+Invoking command in '/home/rm/fzsd20251/src/build/pb_teleop_twist_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd20251/src/build/pb_teleop_twist_joy
+Invoked command in '/home/rm/fzsd20251/src/build/pb_teleop_twist_joy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd20251/src/build/pb_teleop_twist_joy

@@ -1,0 +1,33 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/event_data__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/event_data__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_robot_hp__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_robot_hp__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_status__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_status__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/ground_robot_position__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/ground_robot_position__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/models__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/models__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/rfid_status__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/rfid_status__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_state_info__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_state_info__type_support.cpp.o.d"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_status__type_support.cpp.o"
+  "CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_status__type_support.cpp.o.d"
+  "libfzsd_rm_interfaces__rosidl_typesupport_cpp.pdb"
+  "libfzsd_rm_interfaces__rosidl_typesupport_cpp.so"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/event_data__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_robot_hp__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/game_status__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/ground_robot_position__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/models__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/rfid_status__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_state_info__type_support.cpp"
+  "rosidl_typesupport_cpp/fzsd_rm_interfaces/msg/robot_status__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/fzsd_rm_interfaces__rosidl_typesupport_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

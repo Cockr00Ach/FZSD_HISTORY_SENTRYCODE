@@ -1,0 +1,33 @@
+[0.025s] Invoking command in '/home/rm/fzsd2025/src/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/small_gicp_relocalization -- -j16 -l16
+[0.066s] [ 50%] Built target small_gicp_relocalization_node
+[0.078s] [100%] Built target small_gicp_relocalization
+[0.089s] Invoked command in '/home/rm/fzsd2025/src/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/small_gicp_relocalization -- -j16 -l16
+[0.091s] Invoking command in '/home/rm/fzsd2025/src/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/small_gicp_relocalization
+[0.094s] -- Install configuration: "Release"
+[0.094s] -- Execute custom install script
+[0.095s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/lib/small_gicp_relocalization/small_gicp_relocalization_node
+[0.095s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/include/small_gicp_relocalization/small_gicp_relocalization.hpp
+[0.096s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/library_path.sh
+[0.096s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/library_path.dsv
+[0.096s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/lib/libsmall_gicp_relocalization.so
+[0.097s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/launch/small_gicp_relocalization_launch.py
+[0.097s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/ament_index/resource_index/package_run_dependencies/small_gicp_relocalization
+[0.097s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/ament_index/resource_index/parent_prefix_path/small_gicp_relocalization
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/ament_prefix_path.sh
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/ament_prefix_path.dsv
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/path.sh
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/environment/path.dsv
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.bash
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.sh
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.zsh
+[0.098s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/local_setup.dsv
+[0.099s] -- Symlinking: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/package.dsv
+[0.105s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/ament_index/resource_index/packages/small_gicp_relocalization
+[0.105s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/ament_index/resource_index/rclcpp_components/small_gicp_relocalization
+[0.105s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.106s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.106s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/ament_cmake_export_libraries-extras.cmake
+[0.106s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/small_gicp_relocalizationConfig.cmake
+[0.106s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/cmake/small_gicp_relocalizationConfig-version.cmake
+[0.106s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/small_gicp_relocalization/share/small_gicp_relocalization/package.xml
+[0.121s] Invoked command in '/home/rm/fzsd2025/src/build/small_gicp_relocalization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/small_gicp_relocalization

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/home/rm/fzsd2025/src/build/rmoss_interfaces/ament_cmake_python/rmoss_interfaces/setup.py", line 1, in <module>
+gmake[1]: *** [CMakeFiles/Makefile2:590: rmoss_interfaces__py/CMakeFiles/rmoss_interfaces__py.dir/all] 中断
+    from setuptools import find_packages
+  File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 16, in <module>
+    import setuptools.version
+  File "/usr/lib/python3/dist-packages/setuptools/version.py", line 1, in <module>
+    import pkg_resources
+  File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 77, in <module>
+    __import__('pkg_resources.extern.packaging.specifiers')
+  File "/usr/lib/python3/dist-packages/pkg_resources/_vendor/packaging/specifiers.py", line 24, in <module>
+    from .utils import canonicalize_version
+  File "/usr/lib/python3/dist-packages/pkg_resources/_vendor/packaging/utils.py", line 8, in <module>
+    from .tags import Tag, parse_tag
+  File "/usr/lib/python3/dist-packages/pkg_resources/_vendor/packaging/tags.py", line 5, in <module>
+    import logging
+  File "/usr/lib/python3.10/logging/__init__.py", line 26, in <module>
+    import sys, os, time, io, re, traceback, warnings, weakref, collections.abc
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 984, in get_code
+  File "<frozen importlib._bootstrap_external>", line 610, in _classify_pyc
+  File "<frozen importlib._bootstrap_external>", line 87, in _unpack_uint32
+KeyboardInterrupt
+gmake[2]: *** [CMakeFiles/ament_cmake_python_build_rmoss_interfaces_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_rmoss_interfaces_egg] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:447: CMakeFiles/ament_cmake_python_build_rmoss_interfaces_egg.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

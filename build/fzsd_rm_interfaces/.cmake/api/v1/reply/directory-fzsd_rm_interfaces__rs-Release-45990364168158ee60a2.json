@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "fzsd_rm_interfaces__rs",
+		"source" : "/home/rm/fzsd2025/build/fzsd_rm_interfaces/fzsd_rm_interfaces__rs"
+	}
+}

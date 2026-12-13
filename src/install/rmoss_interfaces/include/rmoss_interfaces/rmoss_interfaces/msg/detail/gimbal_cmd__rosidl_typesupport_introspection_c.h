@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/src/build/rmoss_interfaces/rosidl_typesupport_introspection_c/rmoss_interfaces/msg/detail/gimbal_cmd__rosidl_typesupport_introspection_c.h

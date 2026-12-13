@@ -1,0 +1,11 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/loam_interface_node.dir/rclcpp_components/node_main_loam_interface_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o[0m
+gmake[2]: *** [CMakeFiles/loam_interface.dir/build.make:76: CMakeFiles/loam_interface.dir/src/loam_interface.cpp.o] 中断
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/loam_interface.dir/all] 中断
+gmake[1]: *** wait: 没有子进程。 停止。
+gmake[1]: *** 正在等待未完成的任务....
+gmake[1]: *** wait: 没有子进程。 停止。
+gmake: *** [Makefile:146：all] 错误 2

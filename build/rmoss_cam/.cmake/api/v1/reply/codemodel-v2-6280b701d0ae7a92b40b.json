@@ -1,0 +1,230 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-54edd8bd5fd7210bcbc6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						5,
+						6,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"build" : "test",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-test-Release-451c0598f41488bb20b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "test",
+					"targetIndexes" : 
+					[
+						7,
+						8
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-Release-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "rmoss_cam",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "benchmark_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-benchmark_test-Release-7eced5f084518f8426e3.json",
+					"name" : "benchmark_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-Release-9ac77c3b0d44ecdac48d.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-Release-da65e2f8266480ef3735.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "image_task_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-image_task_demo-Release-19785e8c24978eaa4ffa.json",
+					"name" : "image_task_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "image_task_demo_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-image_task_demo_component-Release-d08ace372fd6213a8869.json",
+					"name" : "image_task_demo_component",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_cam::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_cam-Release-881a8566b7fa177b3064.json",
+					"name" : "rmoss_cam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmoss_cam_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmoss_cam_uninstall-Release-dc3fbe0d823ffcdfbad3.json",
+					"name" : "rmoss_cam_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_cam_client::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_cam_client-Release-58e4b6edcdc78d6dcb66.json",
+					"name" : "test_cam_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_cam_server::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_cam_server-Release-cdd86a070c020aea1bfa.json",
+					"name" : "test_cam_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-073a734df46bcf92d5c7.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "usb_cam::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-usb_cam-Release-39eb09464795d29e6fbc.json",
+					"name" : "usb_cam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "usb_cam_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-usb_cam_component-Release-61a49ee1359789be8f47.json",
+					"name" : "usb_cam_component",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "virtual_cam::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-virtual_cam-Release-090e060ee7bbd9268d44.json",
+					"name" : "virtual_cam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "virtual_cam_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-virtual_cam_component-Release-ac5e645a031f8857ca97.json",
+					"name" : "virtual_cam_component",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rm/fzsd2025/build/rmoss_cam",
+		"source" : "/home/rm/fzsd2025/src/fzsd2025_gazebo_simulator/rmoss_core/rmoss_cam"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

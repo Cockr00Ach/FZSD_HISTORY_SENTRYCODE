@@ -1,0 +1,5 @@
+[0.010s] Invoking command in '/home/rm/fzsd2025/src/build/small_gicp_relocalization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/small_gicp_relocalization -- -j16 -l16
+[0.086s] [ 25%] [32mBuilding CXX object CMakeFiles/small_gicp_relocalization_node.dir/rclcpp_components/node_main_small_gicp_relocalization_node.cpp.o[0m
+[0.086s] [ 50%] [32mBuilding CXX object CMakeFiles/small_gicp_relocalization.dir/src/small_gicp_relocalization.cpp.o[0m
+[4.485s] [ 75%] [32m[1mLinking CXX executable small_gicp_relocalization_node[0m
+[4.591s] [ 75%] Built target small_gicp_relocalization_node

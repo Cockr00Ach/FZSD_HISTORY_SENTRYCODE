@@ -1,0 +1,1 @@
+/home/rm/fzsd2025/build/rmoss_interfaces/ament_cmake_core/rmoss_interfacesConfig-version.cmake

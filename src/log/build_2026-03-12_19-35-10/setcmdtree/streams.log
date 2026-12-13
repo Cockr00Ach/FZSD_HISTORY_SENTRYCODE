@@ -1,0 +1,23 @@
+[0.050s] Invoking command in '/home/rm/fzsd2025/src/build/setcmdtree': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/setcmdtree -- -j16 -l16
+[0.085s] [100%] Built target setcmdtree_node
+[0.094s] Invoked command in '/home/rm/fzsd2025/src/build/setcmdtree' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rm/fzsd2025/src/build/setcmdtree -- -j16 -l16
+[0.095s] Invoking command in '/home/rm/fzsd2025/src/build/setcmdtree': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/setcmdtree
+[0.100s] -- Install configuration: "Release"
+[0.100s] -- Execute custom install script
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/lib/setcmdtree/setcmdtree_node
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/ament_index/resource_index/package_run_dependencies/setcmdtree
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/ament_index/resource_index/parent_prefix_path/setcmdtree
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/ament_prefix_path.sh
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/ament_prefix_path.dsv
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/path.sh
+[0.100s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/environment/path.dsv
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.bash
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.sh
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.zsh
+[0.101s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/local_setup.dsv
+[0.101s] -- Symlinking: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/package.dsv
+[0.108s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/ament_index/resource_index/packages/setcmdtree
+[0.108s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/cmake/setcmdtreeConfig.cmake
+[0.108s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/cmake/setcmdtreeConfig-version.cmake
+[0.108s] -- Up-to-date symlink: /home/rm/fzsd2025/src/install/setcmdtree/share/setcmdtree/package.xml
+[0.110s] Invoked command in '/home/rm/fzsd2025/src/build/setcmdtree' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rm/fzsd2025/src/build/setcmdtree

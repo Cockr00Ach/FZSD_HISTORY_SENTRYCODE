@@ -1,0 +1,6 @@
+msg/AutoAim.idl
+msg/AutoAim.msg
+msg/GameState.idl
+msg/GameState.msg
+msg/Robot.idl
+msg/Robot.msg
